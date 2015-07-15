@@ -242,7 +242,7 @@ and explicitly flagged as "shorter than 1km". Notice the difference!
 
 
 ## How to contact developers? ##
-If you think you found a bug, please check the [ReportingBugs](ReportingBugs.md) wiki page
+If you think you found a bug, please check the [ReportingBugs](ReportingBugs) wiki page
 for some instructions.
 You may now reach us via Twitter: `@GeoToad_` (note the underscore at
 the end of the twitter name!)

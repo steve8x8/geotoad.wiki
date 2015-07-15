@@ -6,7 +6,7 @@
 
 
 ## Important News ##
-  * Watch the [CurrentVersion wiki page](CurrentVersion.md) for news about releases!
+  * Watch the [CurrentVersion wiki page](CurrentVersion) for news about releases!
 
 ---
 

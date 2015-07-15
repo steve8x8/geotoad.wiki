@@ -8,15 +8,15 @@ Some hints for reporting bugs. Updated 2015-05-08.
 If it doesn't, there's a variety of possible reasons.
 Please check the list below:
 
-## Are you using the [stable version](CurrentVersion.md)? ##
+## Are you using the [stable version](CurrentVersion)? ##
 
   * If NOT, please do NOT submit an issue report. Problems in Git may be transient.
   * Contact Steve8x8 at his GoogleMail account instead.
   * (See below for details which may help to isolate and reproduce the issue.)
 
-## Have you upgraded to the [latest release](CurrentVersion.md)? ##
+## Have you upgraded to the [latest release](CurrentVersion)? ##
 
-  * Check the [CurrentVersion](CurrentVersion.md) wiki page.
+  * Check the [CurrentVersion](CurrentVersion) wiki page.
   * It may take up to 3 days to notice, but GeoToad will tell you about available updates.
 
 ## There is nothing available for my OS. ##
@@ -27,7 +27,7 @@ Please check the list below:
 
 ## Yes, I've got the latest version. It used to work, but now it's dead, Jim. ##
 
-[Updates to the GC web site](GCmaintenances.md) may cause certain patterns not to match any longer.
+[Updates to the GC web site](GCmaintenances) may cause certain patterns not to match any longer.
 And, of course, there are "real" bugs which slipped through despite heavy testing.
 
 To make it work for you again, we therefore need some input to be able to identify the problem.
