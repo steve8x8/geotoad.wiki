@@ -1,20 +1,19 @@
-Amphibians are fun -- but amphibians with a GPS unit are out of this world.
+# Version 3.23.1 #
 
-# Latest version: 3.23.0 - see CurrentVersion #
-
-# After release 3.23.0, GeoToad will move to GitHub. #
+## GeoToad now lives on GitHub. ##
   * Google Drive downloads will stay functional as long as possible.
   * [All versions](https://drive.google.com/folderview?id=0B214JJmar6j-cmc3aVBZRzVDV2s&usp=sharing)
 
 
-# Important News #
+## Important News ##
   * Watch the [CurrentVersion wiki page](CurrentVersion.md) for news about releases!
-
 
 ---
 
+> Amphibians are fun -- but amphibians with a GPS unit are out of this world.
+![](geotoad.jpeg)
 
-# What is it? #
+## What is it? ##
 
 GeoToad is a tool for serious [geocachers](http://www.geocaching.com). It lets you make advanced queries to find the perfect caches to hit on your day out, and export them to any imaginable format. Here is what it can do:
 
@@ -23,9 +22,9 @@ GeoToad is a tool for serious [geocachers](http://www.geocaching.com). It lets y
   * Integrated with [GPSBabel](http://www.gpsbabel.org/) to output to [Google Earth](http://earth.google.com/) (KML), and dozens of other formats.
   * Optional automatic waypoint names like "`TheBookOfMozilla`" instead of "`GCABE4`"
   * Runs on Windows, Mac OS X, Linux, and other UNIX flavors!
-  * It's Opensource!
+  * It's OpenSource!
 
 GeoToad has been around since 2002, and is written using the [Ruby Programming Language](http://www.ruby-lang.org/). We're looking for new people to join in and help develop, debug, and maintain the code. Patches welcome!
 
-!# Screenshot (of an older version) #
-![http://geotoad.googlecode.com/files/geotoad-3.14.1-Mac.png](http://geotoad.googlecode.com/files/geotoad-3.14.1-Mac.png)
+~~Screenshot (of an older version)~~
+![](http://geotoad.googlecode.com/files/geotoad-3.14.1-Mac.png)

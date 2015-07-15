@@ -97,6 +97,26 @@ _**(current year on top; history at bottom)**_
 2015-05-13:
   * **`Tucson.Main.release-20150512.Release_293`**
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332071)
+  * _release notes get completely decoupled from releases and hotfixes...
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332197) 2015-05-18
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332224) 2015-05-19
+  * **`Tucson.Main.release-20150527.Release_295`** (no release notes)
+  * **`Tucson.Main.release-20150602.Release_301`** (no release notes)
+  * **`Tucson.Main.release-20150603.Release_303`** (no release notes)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332613) 2015-06-05
+  * **`Tucson.Main.hotfix-20150608.Release_308`** (no release notes)
+  * **`Tucson.Main.release-20150611.Release_310`** (no release notes)
+  * **`Tucson.Main.release-20150616.Release_312`**
+  * **`Tucson.Main.release-20150622.Release_315`**
+  * **`Tucson.Main.hotfix-20150629.Release_323`**
+
+---
+
+2015-07-08:
+  * **`Tucson.Main.release-20150706.Release_328`**
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359)
+  * **`Tucson.Main.release-20150708.Release_332`** (waypoint coord representation bugfix)
+  * **`Tucson.Main.release-20150713.Release_335`**
 
 ---
 

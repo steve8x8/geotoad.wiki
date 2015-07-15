@@ -1,6 +1,24 @@
-version=3.23.0
+version=3.23.1
 
-# "April Fools" (don't get fooled by this) release (Apr 24, 2015) #
+# "May be July" release (Jul 15, 2015) #
+
+# What's new in 3.23.1? #
+  * nicknamed "May be July": planned for May, released in July...
+
+## Issues addressed: ##
+  * first release from GitHub
+  * adjusted pointers to Wiki, download space, etc.
+  * GSAK templates from c:geo (TBC)
+  * some minor bugfixes, but no new features
+
+## Remarks: ##
+  * Windows Installer still uses Ruby 2.0 (limitation imposed by build VM running XP)
+  * Tested with Debian Jessie and Ruby 2.1.5
+
+## Download location: ##
+  * https://drive.google.com/open?id=0B214JJmar6j-fmJ5cDFjTzQ1VUJ2OUJ0c2xqSzl1S09oejQ4Q1Z3ZXAwVDIwdWRGUWF0TzQ
+
+----
 
 # What's new in 3.23.0? #
   * nicknamed "April Fools"
@@ -51,8 +69,6 @@ version=3.23.0
   * Minor stuff
 
 ---
-
-# "Autumn Fall" release (Oct 17, 2014) #
 
 # What's new in 3.22.0? #
   * Nicknamed "Autumn Fall"

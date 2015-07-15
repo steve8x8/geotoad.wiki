@@ -1,4 +1,4 @@
-# GeoToad 3.23.0 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2015 #
+# GeoToad 3.23.1 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2015 #
 
 
 ## About GeoToad ##

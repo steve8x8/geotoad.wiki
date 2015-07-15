@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.23.1",
+        "changes": "Minor update. Moved to GitHub. Some bug fixes. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://drive.google.com/folderview?id=0B214JJmar6j-fmJ5cDFjTzQ1VUJ2OUJ0c2xqSzl1S09oejQ4Q1Z3ZXAwVDIwdWRGUWF0TzQ&usp=sharing#list",
+        "published": "2015-07-15T10:00:00+00:00"
+      },
+      {
         "version": "3.23.0",
         "changes": "Major update. The usual feature additions and bug fixes. See Wiki:CurrentVersion for more.",
         "scope": "major release",
