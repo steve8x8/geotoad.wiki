@@ -117,6 +117,7 @@ _**(current year on top; history at bottom)**_
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359)
   * **`Tucson.Main.release-20150708.Release_332`** (waypoint coord representation bugfix)
   * **`Tucson.Main.release-20150713.Release_335`**
+  * **`Tucson.Main.release-20150720.Release_337`**
 
 ---
 
