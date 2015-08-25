@@ -28,8 +28,10 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20150121.Release_236`**
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=329255)
   * **`Tucson.Main.release-20150128.Release_237`**
+  * **`Tucson.Main.release-20150217.Release_240`**
   * **`Tucson.Main.release-20150217.Release_243`**
   * **`Tucson.Main.release-20150224.1.Release_245`**
+  * **`Tucson.Main.release-20150305.Release_246`**
   * **`Tucson.Main.release-20150305.Release_247`**
 
 ---
@@ -108,6 +110,7 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20150611.Release_310`** (no release notes)
   * **`Tucson.Main.release-20150616.Release_312`**
   * **`Tucson.Main.release-20150622.Release_315`**
+  * **`Tucson.Main.release-20150629.Release_322`**
   * **`Tucson.Main.hotfix-20150629.Release_323`**
 
 ---
@@ -115,9 +118,20 @@ _**(current year on top; history at bottom)**_
 2015-07-08:
   * **`Tucson.Main.release-20150706.Release_328`**
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359)
+  * **`Tucson.Main.release-20150706.Release_329`**
   * **`Tucson.Main.release-20150708.Release_332`** (waypoint coord representation bugfix)
-  * **`Tucson.Main.release-20150713.Release_335`**
+  * **`Tucson.Main.release-20150710.Release_333`**
+  * **`Tucson.Main.release-20150713.Release_335`** (2015 roadtrip?)
   * **`Tucson.Main.release-20150720.Release_337`**
+  * **`Tucson.Main.release-20150729.Release_341`**
+  * **`Tucson.Main.release-20150803.Release_343`**
+
+---
+
+2015-08-19:
+  * **`(???)`**
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391)
+  * **`Tucson.Main.release-20150820.Release_349`**
 
 ---
 
