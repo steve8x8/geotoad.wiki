@@ -2,3 +2,4 @@ patchcurrent.sh
 convertwiki.sh
 *.txt
 *.wiki
+*.new
