@@ -1,15 +1,16 @@
 # GeoToad - Version 3.23.1 #
 
 ## GeoToad now lives on GitHub. ##
+  * `git clone https://github.com/steve8x8/geotoad`
   * Google Drive downloads will stay functional as long as possible.
-  * [All versions](https://drive.google.com/folderview?id=0B214JJmar6j-cmc3aVBZRzVDV2s&usp=sharing#list)
+  * [All versions](https://goo.gl/rZrZKB)
 
 ## Important News ##
   * Watch the [CurrentVersion wiki page](CurrentVersion) for news about releases!
 
 ### Work in Progress ###
   * Work in Progress will be infrequently uploaded [here](http://geotoad.faehrwiese.selfhost.me/work-in-progress/).
-  * The `patches` contain only the distributable part of my own patches.
+  * The __`patches`__ contain only the distributable part of my own patches.
   * There may be __`pmopatches`__ some day (when I have found out how to not offend GC and PM-owners).
 
 ---

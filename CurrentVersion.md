@@ -16,7 +16,7 @@ version=3.23.1
   * Tested with Debian Jessie and Ruby 2.1.5
 
 ## Download location: ##
-  * https://drive.google.com/open?id=0B214JJmar6j-fmJ5cDFjTzQ1VUJ2OUJ0c2xqSzl1S09oejQ4Q1Z3ZXAwVDIwdWRGUWF0TzQ
+  * https://goo.gl/v9wwIl
 
 ----
 
