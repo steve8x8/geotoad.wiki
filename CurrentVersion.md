@@ -1,6 +1,31 @@
-version=3.23.1
+version=3.24.0
 
-# "May be July" release (Jul 15, 2015) #
+# "Enceladus" release (Aug 28, 2015) #
+
+# What's new in 3.24.0? #
+  * nicknamed "Enceladus" (226th anniversary of discovery)
+
+## Issues addressed: ##
+  * Issue 272: Option -W to fetch trackable logs
+  * GSAK/c:geo templates/output (cont'd)
+  * Issue 316: Calculate distance from home location
+  * Issue 320: Override default filename extensions
+  * Issue 321: Include location-less waypoints in GPX output
+  * Issue 323: Conditional output (e.g. for "wherigo" template)
+  * Issue 324: Fix TUI crash on output format selection (input still unchecked!)
+  * build tools rewritten
+  * progress meter output shortened
+  * man page reformatted
+  * some minor bugfixes, cleanups
+
+## Remarks: ##
+  * Windows Installer still uses Ruby 2.0
+  * Tested with Debian Jessie and Ruby 2.1.5
+
+## Download location: ##
+  * https://goo.gl/ekcHbZ
+
+----
 
 # What's new in 3.23.1? #
   * nicknamed "May be July": planned for May, released in July...

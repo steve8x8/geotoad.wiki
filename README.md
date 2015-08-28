@@ -1,4 +1,4 @@
-# GeoToad 3.23.1 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2015 #
+# GeoToad 3.24.0 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2015 #
 
 
 ## About GeoToad ##
@@ -30,7 +30,7 @@ You will then see a screen that looks similar to this:
 ```
 
 ==============================================================================
-:::                // GeoToad 3.23.1 Text User Interface //                :::
+:::                // GeoToad 3.24.0 Text User Interface //                :::
 ==============================================================================
 (1)  GC.com login [REQUIRED         ] | (2)  search type          [location  ]
 (3)  location     [Dead Sea         ] | (4)  distance maximum (km)  [      25]
@@ -113,7 +113,8 @@ syntax: geotoad [options] <search:search2:search3>
  -O                     exclude Premium Member Only caches
  -Q                     select only Premium Member Only caches
  -P                     HTTP proxy server, http://username:pass@host:port/
- -M                     download my cache logs (/my/logs.aspx)
+ -M                     download my cache logs (/my/logs.aspx?s=1)
+ -W                     download my trackable logs (/my/logs.aspx?s=2)
  -X                     emergency switch: disable early filtering
  -C                     selectively clear local browser cache
  -U                     use unbuffered output
