@@ -125,13 +125,9 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20150720.Release_337`**
   * **`Tucson.Main.release-20150729.Release_341`**
   * **`Tucson.Main.release-20150803.Release_343`**
-
----
-
-2015-08-19:
-  * **`(???)`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391) (2015-08-19)
   * **`Tucson.Main.release-20150820.Release_349`**
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334660) (2015-09-01)
 
 ---
 
