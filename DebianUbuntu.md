@@ -10,19 +10,18 @@
 ### What we need ###
 
    * A full-fledged "standard structured" repository would be overkill for a single package.
-   * --Use the existing download space together with a specially crafted Packages.gz file.--
-   * Packages.gz describes the recent version deb package and has to be replaced at release time.
+   * `Packages.gz` describes the recent version deb package and has to be replaced at release time.
 
 ### What doesn't work ###
 
    * GoogleDrive makes it very hard to reference single files for download.
-   * A Packages.gz file there could not be maintained.
+   * A `Packages.gz` file there could not be maintained.
    * A "simple" HTML redirect doesn't work since APT doesn't follow it.
 
 ### A workaround ###
 
    * Use "emergency download mirror" `http://geotoad.faehrwiese.selfhost.me/downloads/`
-   * Disadvantage: may not always be reachable
+   * Disadvantage: may not always be reachable, and disappear completely
 
 ### How to merge the GeoToad repository into your installation ###
 
@@ -31,7 +30,7 @@
 deb [trusted=yes] http://geotoad.faehrwiese.selfhost.me/downloads/ ./
 ```
    * Remove the `[trusted=yes]` part if you want to be queried.
-   * Run 'apt-get update`, then `apt-get install geotoad` (or `upgrade`)
+   * Run `apt-get update`, then `apt-get install geotoad` (or `upgrade`)
 
 ## A final word of warning ##
 
