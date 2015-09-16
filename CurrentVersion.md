@@ -12,7 +12,7 @@ version=3.24.0
   * Issue 320: Override default filename extensions
   * Issue 321: Include location-less waypoints in GPX output
   * Issue 323: Conditional output (e.g. for "wherigo" template)
-  * Issue 324: Fix TUI crash on output format selection (input still unchecked!)
+  * Issue 324: Fix TUI crash on output format selection
   * build tools rewritten
   * progress meter output shortened
   * man page reformatted
