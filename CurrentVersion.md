@@ -1,6 +1,18 @@
-version=3.24.0
+version=3.24.1
 
-# "Enceladus" release (Aug 28, 2015) #
+# "Fall 2015 Equinox" release (Sep 23, 2015) #
+
+# What's new in 3.24.1? #
+  * nicknamed "Fall 2015 Equinox"
+
+## Issues addressed: ##
+  * Issue 322: Harden  and verify SSL
+  * some minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/W9ws6Z
+
+----
 
 # What's new in 3.24.0? #
   * nicknamed "Enceladus" (226th anniversary of discovery)
