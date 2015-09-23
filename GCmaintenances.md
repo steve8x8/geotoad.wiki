@@ -12,6 +12,8 @@ Site updates are usually scheduled on Tuesdays around noon Pacific local time.
 There are exceptions to the rule.
 Buggy updates get fixed without additional notice, by new server builds.
 
+Release notes often are decoupled from server updates.
+
 See also [Release Notes in GroundSpeak Forums](http://forums.groundspeak.com/GC/index.php?showforum=89)
 
 _**(current year on top; history at bottom)**_
@@ -20,114 +22,79 @@ _**(current year on top; history at bottom)**_
 
 2015-01-14:
   * **`Tucson.Main.release-20150113.Release_234`**
-  * _(no release notes, see 20141202 release)_
-
----
-
-2015-01-22:
+    * _(no release notes, see 20141202 release)_
   * **`Tucson.Main.release-20150121.Release_236`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=329255)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=329255) 2015-01-21
   * **`Tucson.Main.release-20150128.Release_237`**
   * **`Tucson.Main.release-20150217.Release_240`**
   * **`Tucson.Main.release-20150217.Release_243`**
   * **`Tucson.Main.release-20150224.1.Release_245`**
   * **`Tucson.Main.release-20150305.Release_246`**
   * **`Tucson.Main.release-20150305.Release_247`**
-
----
-
-2015-03-11:
   * **`Tucson.Main.release-20150309.1.Release_251`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330358)
-  * _new Search page (country, state searches are now PM only?)_
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330358) 2015-03-11
+    * _new Search page (country, state searches are now PM only?)_
   * **`Tucson.Main.release-20150316.Release_255`**
   * **`Tucson.Main.release-20150316.Release_260`**
-
----
-
-2015-03-25:
   * **`Tucson.Main.release-20150325.1.Release_265`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330746)
-  * _"scripts aren't working anymore" - "bad luck"_
-
----
-
-2015-03-30:
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330746) 2015-03-25
+    * _"scripts aren't working anymore" - "bad luck"_
   * **`Tucson.Main.release-20150330.1.Release_270`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330903)
-  * _"seek" (old search page) is back for "a bit longer"_
-
----
-
-2015-04-07:
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330903) 2015-03-30
+    * _"seek" (old search page) is back for "a bit longer"_
   * **`Tucson.Main.release-20150407.Release_272`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331094)
-  * _message center hopefully not replacing "send email to"_
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331094) 2015-04-07
+    * _message center hopefully not replacing "send email to"_
   * **`Tucson.Main.release-20150407.Release_273`**
-
----
-
-2015-04-14:
-  * "site update on Tuesday, April 14, 2015 at approximately 3pm PDT"
+  * **"site update on Tuesday, April 14, 2015 at approximately 3pm PDT"**
   * **`Tucson.Main.release-20150414.Release_276`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331329)
-  * _week 2 of Message Center beta_
-
----
-
-2015-04-23:
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331329) 2015-04-14
+    * _week 2 of Message Center beta_
   * **`Tucson.Main.release-20150423.1.Release_277`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331554)
-  * _(distance calculation/display changed?)_
-
----
-
-2015-04-28:
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331554) 2015-04-23
+    * _(distance calculation/display changed?)_
   * **`Tucson.Main.release-20150428.Release_279`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331698)
-  * _fixed distance display_
-
----
-
-2015-05-05:
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331698) 2015-04-28
+    * _fixed distance display_
   * **`Tucson.Main.release-20150505.Release_283`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331908)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331908) 2015-05-05
   * **`Tucson.Main.release-20150505.Release_290`**
-
----
-
-2015-05-13:
   * **`Tucson.Main.release-20150512.Release_293`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332071)
-  * _release notes get completely decoupled from releases and hotfixes...
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332071) 2015-05-13
+    * _now release notes get decoupled from releases and hotfixes...
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332197) 2015-05-18
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332224) 2015-05-19
-  * **`Tucson.Main.release-20150527.Release_295`** (no release notes)
-  * **`Tucson.Main.release-20150602.Release_301`** (no release notes)
-  * **`Tucson.Main.release-20150603.Release_303`** (no release notes)
+  * **`Tucson.Main.release-20150527.Release_295`**
+  * **`Tucson.Main.release-20150602.Release_301`**
+  * **`Tucson.Main.release-20150603.Release_303`**
   * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332613) 2015-06-05
-  * **`Tucson.Main.hotfix-20150608.Release_308`** (no release notes)
-  * **`Tucson.Main.release-20150611.Release_310`** (no release notes)
+  * **`Tucson.Main.hotfix-20150608.Release_308`**
+  * **`Tucson.Main.release-20150611.Release_310`**
   * **`Tucson.Main.release-20150616.Release_312`**
   * **`Tucson.Main.release-20150622.Release_315`**
   * **`Tucson.Main.release-20150629.Release_322`**
   * **`Tucson.Main.hotfix-20150629.Release_323`**
-
----
-
-2015-07-08:
   * **`Tucson.Main.release-20150706.Release_328`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359) 2015-07-07
   * **`Tucson.Main.release-20150706.Release_329`**
-  * **`Tucson.Main.release-20150708.Release_332`** (waypoint coord representation bugfix)
+  * **`Tucson.Main.release-20150708.Release_332`**
+    * _waypoint coord representation bugfix_
   * **`Tucson.Main.release-20150710.Release_333`**
-  * **`Tucson.Main.release-20150713.Release_335`** (2015 roadtrip?)
+  * **`Tucson.Main.release-20150713.Release_335`**
+    * _2015 roadtrip?_
   * **`Tucson.Main.release-20150720.Release_337`**
   * **`Tucson.Main.release-20150729.Release_341`**
   * **`Tucson.Main.release-20150803.Release_343`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391) (2015-08-19)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391) 2015-08-19
   * **`Tucson.Main.release-20150820.Release_349`**
-  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334660) (2015-09-01)
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334660) 2015-09-01
+  * **`Tucson.Main.release-20150903.1.Release_364`**
+  * **`Tucson.Main.release-20150903.geocode.Release_365`**
+    * _"there are xxx caches near your location"_
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334834) 2015-09-08
+    * _GS now doing reviewer work, despite lack of local knowledge?_
+  * **`Tucson.Main.release-20150909.1.Release_368`**
+  * **`Tucson.Main.release-20150915.Release_376`**
 
 ---
 
