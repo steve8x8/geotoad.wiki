@@ -10,6 +10,13 @@ version=3.24.2
   * Issue 330: HTTP redirection levels
   * Require Ruby >= 1.9.1, recommend Ruby >= 2.1.5
 
+## Remarks: ##
+  * Windows Installer still uses Ruby 2.0
+  * Tested with Debian Jessie and Ruby 2.1.5
+
+## Download location: ##
+  * https://goo.gl/u3Omhm
+
 ----
 
 # What's new in 3.24.1? #
@@ -39,10 +46,6 @@ version=3.24.2
   * progress meter output shortened
   * man page reformatted
   * some minor bugfixes, cleanups
-
-## Remarks: ##
-  * Windows Installer still uses Ruby 2.0
-  * Tested with Debian Jessie and Ruby 2.1.5
 
 ## Download location: ##
   * https://goo.gl/ekcHbZ
