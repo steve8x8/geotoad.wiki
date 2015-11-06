@@ -101,6 +101,14 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20151020.Release_394`**
   * **`Tucson.Main.release-20151021.Release_399`**
   * **`Tucson.Main.release-20151021.Release_400`**
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=335623) 2015-10-23
+  * **`Tucson.Main.release-20151023.Release_405`** 0700UTC
+  * **`Tucson.Main.release-20151023.Release_402`** 1300UTC (yes, retrograde!)
+  * **`Tucson.Main.release-20151026.Release_406`**
+  * **`Tucson.Main.release-20151028.Release_409`**
+  * **`Tucson.Main.release-20151029.Release_412`** (adding another redirect level, issue 330)
+  * **`Tucson.Main.release-20151102.Release_413`**
+  * **`Tucson.Main.release-20151104.Release_418`**
 
 ---
 

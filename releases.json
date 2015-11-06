@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.24.2",
+        "changes": "Minor update. Possible Windows fix. Ruby 2.1 recommended. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://goo.gl/u3Omhm",
+        "published": "2015-11-04T10:00:00+00:00"
+      },
+      {
         "version": "3.24.1",
         "changes": "Minor update. Some small additions, some bug fixes. See Wiki:CurrentVersion for more.",
         "scope": "minor release",

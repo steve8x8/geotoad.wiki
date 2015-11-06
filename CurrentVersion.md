@@ -1,6 +1,16 @@
-version=3.24.1
+version=3.24.2
 
-# "Fall 2015 Equinox" release (Sep 23, 2015) #
+# "Soft cell" release (Nov 04, 2015) #
+
+# What's new in 3.24.2? #
+  * nicknamed "Soft cell"
+
+## Issues addressed: ##
+  * Issue 322/329: Soften SSL (don't verify for Windows)
+  * Issue 330: HTTP redirection levels
+  * Require Ruby >= 1.9.1, recommend Ruby >= 2.1.5
+
+----
 
 # What's new in 3.24.1? #
   * nicknamed "Fall 2015 Equinox"
