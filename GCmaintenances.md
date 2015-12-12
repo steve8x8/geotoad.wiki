@@ -109,6 +109,22 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20151029.Release_412`** (adding another redirect level, issue 330)
   * **`Tucson.Main.release-20151102.Release_413`**
   * **`Tucson.Main.release-20151104.Release_418`**
+  * **`Tucson.Main.release-20151109.Release_423`**
+  * **`Tucson.Main.release-20151111.1.Release_432`**
+  * **`Tucson.Main.release-20151117.Release_453`**
+  * **`Tucson.Main.release-20151118.1.Release_458`**
+  * **`Tucson.Main.release-integrated-pipeline-mode.Release_459`** "Nick TESTING" (2015-11-19 UTC)
+  * **`Tucson.Main.release-20151119.Release_471`** (no longer shown in login/default.aspx, 2015-11-20 UTC)
+  * **`Tucson.Main.hotfix-20151123.Release_488`**
+  * **`Tucson.Main.release-20151130.Release_510`**
+  * **`Tucson.Main.release-20151201.Release_514`**
+  * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=336202) 2015-12-01
+  * _"security fixes" destroying profile page layout, table separator lines, ...
+  * **`Tucson.Main.release-20151201-normalize.Release_520`**
+  * **`Tucson.Main.release-20151202.Release_525`**
+  * **`Tucson.Main.release-20151203.Release_531`**
+  * **`Tucson.Main.release-20151204.Release_535`**
+  * **`Tucson.Main.release-20151207.Release_543`**
 
 ---
 
