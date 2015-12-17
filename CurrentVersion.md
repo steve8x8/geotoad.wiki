@@ -1,6 +1,27 @@
-version=3.24.2
+version=3.25.0
 
-# "Soft cell" release (Nov 04, 2015) #
+# "Santa lacing his boots" release (last one in 2015) #
+
+# What's new in 3.25.0? #
+  * nicknamed "Santa lacing his boots"
+
+## Issues addressed: ##
+  * Template overhaul: twitter, vcf
+  * "Generated on" parsing restored
+  * Additional login detection
+  * More consistent status handling
+  * HTTPS support for Windows (needs installation of PEM file)
+  * some minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/5D6u97
+
+## Important note for Windows Installer: ##
+  * still uses Ruby 2.0
+  * attempts to install a set of CA root certificates
+  * if there are problems, please use tarball and ruby-installer instead
+
+----
 
 # What's new in 3.24.2? #
   * nicknamed "Soft cell"
