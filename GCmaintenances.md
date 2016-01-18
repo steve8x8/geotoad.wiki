@@ -21,6 +21,8 @@ _**(current year on top; history at bottom)**_
 ### 2016 ###
 
   * **`Tucson.Main.release-20160105.Release_593`**
+  * **`Tucson.Main.release-20160113.Release_622`**
+  * _Issue 322: due to PMO cache_details redesign_
 
 ---
 
