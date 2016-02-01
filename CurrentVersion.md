@@ -1,6 +1,18 @@
-version=3.25.0
+version=3.25.1
 
-# "Santa lacing his boots" release (last one in 2015) #
+# "Ground Oddity" #
+
+# What's new in 3.25.1? #
+## Issues addressed: ##
+  * Use HTTPS throughout.
+    (Windows users will hate this. Check the manual page!)
+  * Issue 332: parse redesigned PMO cache_details page
+  * some minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/0XuFki
+
+----
 
 # What's new in 3.25.0? #
   * nicknamed "Santa lacing his boots"

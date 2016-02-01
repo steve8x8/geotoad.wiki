@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.25.1",
+        "changes": "Minor update. Ruby 2.1 recommended, avoid installer. Some more HTTPS support for Windows. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://goo.gl/0XuFki",
+        "published": "2016-01-29T10:00:00+00:00"
+      },
+      {
         "version": "3.25.0",
         "changes": "Major update. Ruby 2.1 recommended, avoid installer. Some more HTTPS support for Windows. See Wiki:CurrentVersion for more.",
         "scope": "major release",

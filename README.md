@@ -1,4 +1,4 @@
-# GeoToad 3.25.0 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2015 #
+# GeoToad 3.25.1 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2016 #
 
 
 ## About GeoToad ##
@@ -9,7 +9,9 @@ GPX (also variants suited for GSAK, or your road nav device) and HTML.
 
 ## System Requirements ##
   * Windows
-    * Windows 98 or Higher
+    * Windows 98 or Higher with
+      * a sufficiently recent Ruby version
+      * a SSL certificate chain required for HTTPS (also provided with GeoToad)
   * Mac OS
     * Mac OS X 10.4 or Higher
   * Other Operating Systems
@@ -30,7 +32,7 @@ You will then see a screen that looks similar to this:
 ```
 
 ==============================================================================
-:::                // GeoToad 3.25.0 Text User Interface //                :::
+:::                // GeoToad 3.25.1 Text User Interface //                :::
 ==============================================================================
 (1)  GC.com login [REQUIRED         ] | (2)  search type          [location  ]
 (3)  location     [Dead Sea         ] | (4)  distance maximum (km)  [      25]
