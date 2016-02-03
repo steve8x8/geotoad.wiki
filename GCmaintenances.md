@@ -24,6 +24,9 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160113.Release_622`**
   * _Issue 322: due to PMO cache_details redesign_
   * **`Tucson.Main.release-20160122.Release_643`** (2016-01-25)
+  * **`Tucson.Main.release-20160202.Release_668`**
+    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337146)
+    * _"we are removing support for HTML and UBB code in logs in favor of Markdown"_
 
 ---
 
