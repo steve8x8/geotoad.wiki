@@ -27,6 +27,9 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160202.Release_668`**
     * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337146)
     * _"we are removing support for HTML and UBB code in logs in favor of Markdown"_
+  * **`Tucson.Main.release-2016-02-03-keyboard.Release_675`**
+  * **`Tucson.Main.release-20160204.Release_681`**
+  * **`Tucson.Main.release-20160205.Release_689`**
 
 ---
 

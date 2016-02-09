@@ -1,8 +1,20 @@
-version=3.25.1
+version=3.25.2
 
-# "Ground Oddity" #
+# "Hasi Palau" release #
+
+# What's new in 3.25.2? #
+## Issues addressed: ##
+  * Issue 334: Fix overambitious rewriting of WID
+  * some minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/abvRVs
+
+----
 
 # What's new in 3.25.1? #
+  * nicknamed "Ground Oddity"
+
 ## Issues addressed: ##
   * Use HTTPS throughout.
     (Windows users will hate this. Check the manual page!)
