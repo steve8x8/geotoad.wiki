@@ -9,7 +9,7 @@
    "releases": [
       {
         "version": "3.25.2",
-        "changes": "Minor, bug-fix update. See Wiki:CurrentVersion for more.",
+        "changes": "Minor update, to fix a bug. See Wiki:CurrentVersion for more.",
         "scope": "bugfix release",
         "state": "mature",
         "download": "https://goo.gl/abvRVs",
