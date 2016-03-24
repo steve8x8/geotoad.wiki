@@ -1,4 +1,4 @@
-# GeoToad - Version 3.25.2 #
+# GeoToad - Version 3.25.3 #
 
 ## GeoToad now lives on GitHub. ##
   * `git clone https://github.com/steve8x8/geotoad`

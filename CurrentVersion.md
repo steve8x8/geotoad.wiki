@@ -1,8 +1,22 @@
-version=3.25.2
+version=3.25.3
 
-# "Hasi Palau" release #
+# "Bunny hop" release #
+
+Happy Easter everyone! Find the Easter Egg!
+
+# What's new in 3.25.3? #
+## Issues addressed: ##
+  * some "last resort" additions (coordinates, waypoints)
+  * some minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/2uenuE
+
+----
 
 # What's new in 3.25.2? #
+  * nicknamed "Hasi Palau"
+
 ## Issues addressed: ##
   * Issue 334: Fix overambitious rewriting of WID
   * some minor bugfixes, cleanups
