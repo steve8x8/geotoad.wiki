@@ -52,6 +52,28 @@ _**(current year on top; history at bottom)**_
     * _"Geocaching® app"_
   * **`Tucson.Main.release-20160310.1.Release_795`**
   * **`Tucson.Main.release-20160318.1.Release_816`**
+    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=338059)
+  * **`Tucson.Main.hotfix-20160325.Release_846`** (2016-03-28 2100UTC)
+  * **`Tucson.Main.release-20160325.Release_844`** (2016-03-29 0000UTC, retrograde)
+  * **`Tucson.Main.release-20160330.Release_855`**
+  * **`Tucson.Main.release-20160330.Release_858`**
+    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=338229)
+  * **`Tucson.Main.hotfix-20160404.Release_872`**
+  * **`Tucson.Main.release-20160405.1.Release_874`**
+  * **`Tucson.Main.release-20160406.Release_876`**
+  * **`Tucson.Main.release-20160407.1.Release_884`**
+  * **`Tucson.Main.release-20160412.Release_886`**
+  * **`Tucson.Main.release-20160412.Release_889`**
+  * **`Tucson.Main.release-secure-cookie-20160414.Release_896`**
+  * __"scheduled site maintenance on April 19, 2016 from 5:00pm to 7:00pm PST"__
+  * **`Tucson.Main.release-secure-cookie-20160418.Release_900`**
+  * **`Tucson.Main.release-spoof-fix-20160419.Release_904`**
+  * **`Tucson.Main.release-20160420-cookie-expire.Release_907`**
+  * **`Tucson.Main.release-20160421.Release_910`**
+    * _Issue 335: mapping WID to GUID fails_
+    * _Issue 336: first login attempt fails_
+    * _Issue 337: added more date formats_ (maybe earlier?)
+  * **`Tucson.Main.release-2016-4-20-https.Release_917`**
 
 ---
 
