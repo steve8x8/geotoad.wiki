@@ -74,6 +74,10 @@ _**(current year on top; history at bottom)**_
     * _Issue 336: first login attempt fails_
     * _Issue 337: added more date formats_ (maybe earlier?)
   * **`Tucson.Main.release-2016-4-20-https.Release_917`**
+  * **`Tucson.Main.release-20160504.Release_926`**
+  * **`Tucson.Main.release-20160504.1.Release_928`**
+  * **`Tucson.Main.release-20160505.Release_935`** (revoked)
+  * **`Tucson.Main.hotfix-20160506.Release_938`**
 
 ---
 

@@ -11,7 +11,7 @@ version=3.25.4
   * Archived caches no longer shown by default, use "--includeArchived" option
   * Occasional minor bugfixes, cleanups
 
-"" Download location: ##
+## Download location: ##
   * https://goo.gl/aMYDcm
 
 ----
