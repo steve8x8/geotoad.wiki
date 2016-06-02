@@ -3,12 +3,12 @@ version=3.25.4
 # "May the 4th be with you" release (May 04, 2016) #
 
 # What's new in 3.25.4? #
-  * nicknamed "May the 4th be with you" (...)
+  * nicknamed "May the 4th be with you"
 
 ## Issues addressed: ##
   * Issue 335: New mapping of WIDs to GUIDs
   * Issue 337: Some support for new (discouraged) date formats
-  * Archived caches no longer shown by default, use "--includeArchived" option
+  * Archived caches not shown by default, use "--includeArchived" option
   * Occasional minor bugfixes, cleanups
 
 ## Download location: ##

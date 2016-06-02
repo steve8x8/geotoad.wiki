@@ -78,6 +78,13 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160504.1.Release_928`**
   * **`Tucson.Main.release-20160505.Release_935`** (revoked)
   * **`Tucson.Main.hotfix-20160506.Release_938`**
+  * **`Tucson.Main.release-20160509.Release_947`**
+  * **`Tucson.Main.release-20160510.Release_953`**
+  * **`Tucson.Main.release-20160518.Release_958`**
+  * **`Tucson.Main.release-20160518.1.Release_961`**
+  * **`Tucson.Main.release-20160525.Release_967`**
+    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=339351)
+  * **`Tucson.Main.release-20160601.Release_973`**
 
 ---
 
