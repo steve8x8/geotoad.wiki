@@ -52,12 +52,12 @@ _**(current year on top; history at bottom)**_
     * _"Geocaching® app"_
   * **`Tucson.Main.release-20160310.1.Release_795`**
   * **`Tucson.Main.release-20160318.1.Release_816`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=338059)
+    * [Release Notes Mar 23, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338059)
   * **`Tucson.Main.hotfix-20160325.Release_846`** (2016-03-28 2100UTC)
   * **`Tucson.Main.release-20160325.Release_844`** (2016-03-29 0000UTC, retrograde)
   * **`Tucson.Main.release-20160330.Release_855`**
   * **`Tucson.Main.release-20160330.Release_858`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=338229)
+    * [Release Notes Mar 31, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338229)
   * **`Tucson.Main.hotfix-20160404.Release_872`**
   * **`Tucson.Main.release-20160405.1.Release_874`**
   * **`Tucson.Main.release-20160406.Release_876`**
@@ -83,8 +83,38 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160518.Release_958`**
   * **`Tucson.Main.release-20160518.1.Release_961`**
   * **`Tucson.Main.release-20160525.Release_967`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=339351)
-  * **`Tucson.Main.release-20160601.Release_973`**
+    * [Release Notes May 26, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339351)
+  * **`Tucson.Main.release-20160601.Release_973`** (but reverted to 967 on Jun 2)
+  * **`Tucson.Main.release-20160603.Release_980`**
+  * **`Tucson.Main.feature-configRelativeUrls.Release_983`** (rolled out over 3 days)
+  * **`Tucson.Main.release-20160607.Release_986`**
+  * **`Tucson.Main.release-20160608.Release_990`**
+    * [Release Notes for iPhone App, Jun 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339621)
+    * [Release Notes for Android App, Jun 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339622)
+  * **`Tucson.Main.feature-mergeNewLogin.Release_996`** (seen once on Jun 10, revoked)
+  * **`Tucson.Main.feature-mergeNewLogin.Release_998`**
+  * **`Tucson.Main.release-20160620.Release_1003`**
+  * **`Tucson.Main.release-20160622.Release_1009`**
+  * **`Tucson.Main.release-20160624.1.Release_1011`**
+  * **`Tucson.Main.release-20160628.1.Release_1024`**
+    * [Release Notes for Website and Classic iPhone App, Jun 28, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339955)
+  * **`Tucson.Main.release-20160628.Release_1022`** (again, rolled back)
+  * **`Tucson.Main.release-20160629.1.Release_1029`**
+  * **`Tucson.Main.release-20160630.1.Release_1036`**
+  * **`Tucson.Main.release-20160630.Release_1037`**
+  * **`Tucson.Main.release-20160705.Release_1048`**
+  * **`Tucson.Main.release-20160708.1.Release_1059`**
+    * [Release Notes Jul 8, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340138)
+    * _map support (Google for PM, Leaflet otherwise)_
+  * **`Tucson.Main.release-20160710.1.Release_1065`**
+  * **`Tucson.Main.release-20160712.2.Release_1073`**
+  * **`Tucson.Main.release-20160713.2.Release_1086`**
+  * **`Tucson.Main.release-20160714.2.Release_1095`**
+  * **`Tucson.Main.release-20160714.3.Release_1097`**
+  * **`Tucson.Main.release-20160720.Release_1114`**
+  * **`Tucson.Main.release-20160721.3.Release_1123`**
+  * **`Tucson.Main.release-20160726.1.Release_1137`**
+    * [Release Notes for iPhone App, Jul 27, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340477)
 
 ---
 
