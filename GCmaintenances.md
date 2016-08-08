@@ -1,5 +1,17 @@
 # Site maintenance log #
 
+## Table of Contents: ##
+  * [Introduction](#introduction)
+  * [Details](#details)
+    * [2016](#2016)
+  * [Past years](#past-years)
+    * [2010](#2010)
+    * [2011](#2011)
+    * [2012](#2012)
+    * [2013](#2013)
+    * [2014](#2014)
+    * [2015](#2015)
+
 ## Introduction ##
 
 Announced (via their web page, Twitter, and GS forums) and silent gc.com maintenances, and resulting problems.
@@ -115,6 +127,7 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160721.3.Release_1123`**
   * **`Tucson.Main.release-20160726.1.Release_1137`**
     * [Release Notes for iPhone App, Jul 27, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340477)
+  * **`Tucson.Main.feature-namedconnectionstrings.Release_1148`** (2016-08-03)
 
 ---
 
@@ -768,7 +781,7 @@ _**(current year on top; history at bottom)**_
 
 ---
 
-## 2015 ##
+### 2015 ###
 
   * **`Tucson.Main.release-20150113.Release_234`**
     * _(no release notes, see 20141202 release)_

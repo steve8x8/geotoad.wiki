@@ -1,5 +1,11 @@
 # GeoToad 3.25.4 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2016 #
 
+## Table of Contents: ##
+  * [About GeoToad](#about-geotoad)
+  * [System Requirements](#system-requirements)
+  * [Getting Started](#getting-started)
+  * [Command-Line Syntax](#command-line-syntax)
+  * [Command-Line Examples](#command-line-examples)
 
 ## About GeoToad ##
 GeoToad is an open-source query tool to query the geocaching.com website.

@@ -1,5 +1,11 @@
 # GeoToad - Version 3.25.4 #
 
+## Table of Contents: ##
+  * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
+  * [Important News](#important-news)
+    * [Work in Progress](#work-in-progress)
+  * [What is it?](#what-is-it)
+
 ## GeoToad now lives on GitHub. ##
   * `git clone https://github.com/steve8x8/geotoad`
   * Google Drive downloads will stay functional as long as possible.

@@ -1,6 +1,16 @@
 # Questions and Answers: #
 
-
+## Table of Contents: ##
+  * [How do you enable friendly waypoint id names?](#how-do-you-enable-friendly-waypoint-id-names)
+  * [Geocaching Swiss Army Knife complains about the GPX format. How do I make them compatible?](#geocaching-swiss-army-knife-complains-about-the-gpx-format-how-do-i-make-them-compatible)
+  * [What software can you use the GPX files in?](#what-software-can-you-use-the-gpx-files-in)
+  * [Why is there no GUI for GeoToad?](#why-is-there-no-gui-for-geotoad)
+  * [So what about that "Fav Factor"?](#so-what-about-that-fav-factor)
+  * [geotoad.exe gets relative paths wrong in Windows](#geotoadexe-gets-relative-paths-wrong-in-windows)
+  * [I cannot login with a name containing an umlaut](#i-cannot-login-with-a-name-containing-an-umlaut)
+  * [What about country and state searches?](#what-about-country-and-state-searches)
+  * [Is there a list of attribute IDs somewhere?](#is-there-a-list-of-attribute-ids-somewhere)
+  * [How to contact developers?](#how-to-contact-developers)
 
 ## How do you enable friendly waypoint id names? ##
 These synthesized names are a feature named EasyName.
@@ -104,8 +114,8 @@ This crash (which may have been fixed by now?) was related to funfactors
 which were replaced by favorite counts.
 As a workaround, we suggest to make sure GeoToad is run from its own directory.
 
-## I cannot login with a name containing an umlaut ("ÜbercacherXY") ##
-You're probably using Windows.
+## I cannot login with a name containing an umlaut ##
+... e.g. "ÜbercacherXY" ...: You're probably using Windows.
 (For unixoid systems, check your _locale_ setting `$LANG` for **`UTF-8`**.)
 
 It seems to be impossible to use UTF-8 in a Windows cmd.exe environment;
