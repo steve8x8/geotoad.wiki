@@ -5,6 +5,7 @@
   * [Some examples](#some-examples)
     * [Second way: tell GeoToad what to do](#second-way:-tell-geotoad-what-to-do)
     * [First way: describe the details of the output format](#first-way:-describe-the-details-of-the-output-format)
+  * [Conditional output](#conditional-output)
 
 ## How to write your own template files ##
 

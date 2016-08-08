@@ -4,7 +4,7 @@
   * [Are you using the [stable version](CurrentVersion)?](#are-you-using-the-[stable-version]currentversion)
   * [Have you upgraded to the [latest release](CurrentVersion)?](#have-you-upgraded-to-the-[latest-release]currentversion)
   * [There is nothing available for my OS.](#there-is-nothing-available-for-my-os)
-  * [Yes, I've got the latest version. It used to work, but now it's dead, Jim.](#yes-i've-got-the-latest-version-it-used-to-work-but-now-it's-dead-jim)
+  * [Yes, I've got the latest version. It used to work, but now it's dead, Jim.](#yes-ive-got-the-latest-version-it-used-to-work-but-now-its-dead-jim)
   * [GeoToad seems to work, but the output file is rejected (by the device, or other software).](#geotoad-seems-to-work-but-the-output-file-is-rejected-by-the-device-or-other-software)
 
 Some hints for reporting bugs. Updated 2015-05-08.
