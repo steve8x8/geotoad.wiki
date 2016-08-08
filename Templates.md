@@ -103,6 +103,7 @@ There are several flavours of variables, all set in `<%` and `%>` brackets:
   * "out.var"
   * "outText.var"
   * "outEntity.var"
+
 All `wp...` strings refer to data directly read from search and cache pages (to `@wpHash[]` in `lib/search.rb` and `lib/details.rb`,
 while a lot of `out...` strings are defined as `@outVars[]` inside `lib/output.rb`.
 A built-in "interpreter" performs the necessary replacements.
@@ -197,6 +198,8 @@ and two versions of output suited for SMS notifications:
 We leave as an exercise to the reader to sketch the resulting output for both formats!
 
 ---
+
+## Conditional output ##
 
 Issue 323 asked for an addition 'conditionWP' which may be used to select WIDs for output.
 The syntax uses the `<%...%>` style to setup a condition that may be eval()uated.
