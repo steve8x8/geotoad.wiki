@@ -1,8 +1,8 @@
-VERSION
-patchcurrent.sh
-convertwiki.sh
 *.txt
-*.wiki
-*.new
+*.OLD
+*.TMP
+*.NEW
+VERSION
+*.URL
 */
 /.*

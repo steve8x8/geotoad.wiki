@@ -1,6 +1,22 @@
-version=3.25.4
+version=3.25.5
 
-# "May the 4th be with you" release (May 04, 2016) #
+# "Geocaching Vacation 2016" release (Aug 10, 2016) #
+
+# What's new in 3.25.5
+  * nicknamed "Geocaching Vacation 2016"
+  + there is no Windows Installer this time
+
+## Issues addressed: ##
+  * Extend "gcvisits" template (your*, similar to myfinds)
+  * Issue 336, 339: Fix login detection
+  * Skip empty search arguments
+  * Filter archived and disabled caches before fetching details
+  * Occasional minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/gsSXor
+
+----
 
 # What's new in 3.25.4? #
   * nicknamed "May the 4th be with you"
