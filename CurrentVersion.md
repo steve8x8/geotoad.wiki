@@ -1,8 +1,23 @@
-version=3.25.5
+version=3.26.0
 
-# "Geocaching Vacation 2016" release (Aug 10, 2016) #
+# "Fall 2016" release (Oct 06, 2016) #
 
-# What's new in 3.25.5
+# What's new in 3.26.0? #
+  * nicknamed "Fall 2016" - summer is gone :(((
+  * again, no Windows Installer
+  * HomeBrew support by [Vitor Galvao's project](https://github.com/vitorgalvao/homebrew-geotoad)
+
+## Issues addressed: ##
+  * Issue 339: Final login failure handling
+  * Issue 342: c:geo output format to contain working links
+  * Minor bugfixes, cleanups
+
+## Download location: ##
+  * https://goo.gl/7w2uas
+
+----
+
+# What's new in 3.25.5? #
   * nicknamed "Geocaching Vacation 2016"
   + there is no Windows Installer this time
 

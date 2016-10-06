@@ -1,4 +1,4 @@
-# GeoToad - Version 3.25.5 #
+# GeoToad - Version 3.26.0 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
@@ -12,7 +12,7 @@
   * [All versions](https://goo.gl/rZrZKB)
 
 ## Important News ##
-  * Although the Windows installer still comes with Ruby 2.0, you are encouraged to upgrade (and use the tarball instead).
+  * For now, there is no Windows installer anymore (install Ruby >= 2.1, and use the tarball instead).
   * Ruby <2.0 is considered obsolete and will cause warnings or even errors.
   * TLSv1 is no longer accepted, TLSv1_2 is required.
   * It is required (for Windows users at least) to install a root certificate chain for HTTPS to work properly (see manual page).
