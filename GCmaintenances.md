@@ -128,6 +128,27 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20160726.1.Release_1137`**
     * [Release Notes for iPhone App, Jul 27, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340477)
   * **`Tucson.Main.feature-namedconnectionstrings.Release_1148`** (2016-08-03)
+  * **`Tucson.Main.release-20160819.2.Release_1177`**
+  * **`Tucson.Main.release-20160822.1.Release_1183`**
+  * **`Tucson.Main.release-20160824.1.Release_1188`**
+  * **`Tucson.Main.release-20160825.2.Release_1197`**
+  * **`Tucson.Main.release-20160826.1.Release_1202`**
+  * **`Tucson.Main.release-20160831.1.Release_1214`**
+  * **`Tucson.Main.release-20160906.1.Release_1234`**
+  * **`Tucson.Main.release-20160907.1.Release_1239`**
+  * **`Tucson.Main.release-20160912.1.Release_1256`**
+  * **`Tucson.Main.release-20160913.1.Release_1259`**
+    * [Release Notes, Sep 14, 2026](http://forums.groundspeak.com/GC/index.php?showtopic=341393)
+    * map styles (via Leaflet, with lots of tile sources)
+  * **`Tucson.Main.release-20160916.1.Release_1268`**
+    * downtime 1.5 hours on September 29th, 2016 2:00-3:30pm PDT
+  * **`Tucson.Main.release-20160928.1.Release_1295`**
+  * **`Tucson.Main.release-20160929.1.Release_1304`**
+  * **`Tucson.Main.release-20160929.2.Release_1308`**
+  * **`Tucson.Main.release-20160930.1.Release_1311`**
+  * **`Tucson.Main.feature-securityfixtrackable.Release_1323`**
+  * **`Tucson.Main.feature-securityfixes.Release_1327`**
+  * **`Tucson.Main.release-20161005.Release_1333`**
 
 ---
 
