@@ -12,6 +12,7 @@
   * [All versions](https://goo.gl/rZrZKB)
 
 ## Important News ##
+  * Vitor Galvao has added [HomeBrew support](https://github.com/vitorgalvao/homebrew-geotoad)
   * For now, there is no Windows installer anymore (install Ruby >= 2.1, and use the tarball instead).
   * Ruby <2.0 is considered obsolete and will cause warnings or even errors.
   * TLSv1 is no longer accepted, TLSv1_2 is required.
