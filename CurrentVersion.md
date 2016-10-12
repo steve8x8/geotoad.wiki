@@ -1,6 +1,20 @@
-version=3.26.0
+version=3.26.1*
 
-# "Fall 2016" release (Oct 06, 2016) #
+# "Free Fall 2016" release (Oct 12, 2016) #
+
+# What's new in 3.26.1? #
+  * nicknamed "Free Fall 2016"
+  * maintenance release to fix a single issue
+  + older versions will not work any longer!
+
+## Issues addressed: ##
+  * Issue 343: Login fails due to changed element structure
+
+## Download location: ##
+  * https://goo.gl/MgWCQf
+
+----
+
 
 # What's new in 3.26.0? #
   * nicknamed "Fall 2016" - summer is gone :(((

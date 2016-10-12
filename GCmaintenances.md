@@ -149,6 +149,11 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.feature-securityfixtrackable.Release_1323`**
   * **`Tucson.Main.feature-securityfixes.Release_1327`**
   * **`Tucson.Main.release-20161005.Release_1333`**
+  * **`Tucson.Main.release-20161006.Release_1337`**
+  * **`Tucson.Main.release-20161006.1.Release_1339`**
+  * **`Tucson.Main.release-20161007.Release_1347`**
+  * **`Tucson.Main.release-20161010.Release_1354`**
+    * breaks login
 
 ---
 
