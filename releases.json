@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.26.2",
+        "changes": "Support for bookmark lists added. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://goo.gl/rXjjTa",
+        "published": "2016-12-14T09:00:00+00:00"
+      },
+      {
         "version": "3.26.1",
         "changes": "Maintenance release. See Wiki:CurrentVersion for more.",
         "scope": "minor release",

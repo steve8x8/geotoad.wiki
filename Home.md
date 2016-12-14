@@ -1,4 +1,4 @@
-# GeoToad - Version 3.26.1 #
+# GeoToad - Version 3.26.2 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)

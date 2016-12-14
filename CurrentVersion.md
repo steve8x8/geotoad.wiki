@@ -1,11 +1,25 @@
-version=3.26.1*
+version=3.26.2
 
-# "Free Fall 2016" release (Oct 12, 2016) #
+# "..." release (Dec 14, 2016) #
+
+# What's new in 3.26.2? #
+  * nicknamed "..." (running out of nicknanes for now)
+  * last release for 2016
+
+## Issues addressed: ##
+  * Issue 344: Implementation of 'bookmark' query, first attempt
+  * Issue 345: Don't keep invalid preferences
+
+## Download location: ##
+  * https://goo.gl/rXjjTa
+
+----
+
 
 # What's new in 3.26.1? #
   * nicknamed "Free Fall 2016"
   * maintenance release to fix a single issue
-  + older versions will not work any longer!
+  * older versions will not work any longer!
 
 ## Issues addressed: ##
   * Issue 343: Login fails due to changed element structure
