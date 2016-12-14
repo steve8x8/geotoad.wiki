@@ -153,7 +153,29 @@ _**(current year on top; history at bottom)**_
   * **`Tucson.Main.release-20161006.1.Release_1339`**
   * **`Tucson.Main.release-20161007.Release_1347`**
   * **`Tucson.Main.release-20161010.Release_1354`**
-    * breaks login
+    * _breaks login (issue 343) - fixed with release 3.26.1_
+  * **`Tucson.Main.release-20161012.Release_1367`**
+  * **`Tucson.Main.release-20161014.1.Release_1374`**
+  * **`Tucson.Main.release-20161019.1.Release_1385`**
+  * **`Tucson.Main.feature-anycpu.Release_1390`** (2016-10-21)
+    * [Release Notes Oct 21, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341846)
+    * _corrected coordinates (can they be accessed in cdpf?)
+  * **`Tucson.Main.release-20161024.1.Release_1400`**
+    * [Release Notes Oct 24, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341886)
+    * _My Lists_
+  * **`Tucson.Main.release-20161109.2.Release_1436`**
+  * **`Tucson.Main.release-20161110.Release_1442`**
+    * _login broken again - apparently unrelated (and limited to a few hours)_
+  * **`Tucson.Main.feature-logviageocachedetails.Release_1439`** (alternating with 1442 since 20161111)
+  * **`Tucson.Main.feature-logviageocachedetails.Release_1452`** (2016-11-15)
+  * **`Tucson.Main.feature-logviageocachedetails.Release_1453`** (2016-11-16)
+  * **`Tucson.Main.feature-fieldnotes.Release_1456`** (2016-11-17)
+  * **`Tucson.Main.feature-fieldnotesinvalidtime.Release_1462`** (2016-11-18)
+  * **`Tucson.Main.release-20161129.1.Release_1480`**
+  * **`Tucson.Main.feature-mapicons.Release_1502`** (2016-12-05)
+  * **`Tucson.Main.release-20161205.Release_1504`**
+    * [Release Notes Dec 5, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=342292)
+  * **`Tucson.Main.hotfix-20161207_revert_secure_qs.Release_1520`**
 
 ---
 
