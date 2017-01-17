@@ -34,8 +34,6 @@ _** sort order: latest first **_
 ### 2017 ###
 
   * ...
-  * (?)
-    * [Release Notes for App, Jan 13, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=342697)
 
 ---
 
@@ -46,7 +44,7 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20161215.Release_1543`**
   * **`Tucson.Main.hotfix-20161207_revert_secure_qs.Release_1520`**
   * **`Tucson.Main.release-20161205.Release_1504`**
-    * [Release Notes Dec 5, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=342292)
+    * [Release Notes - December 5, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=342292)
   * **`Tucson.Main.feature-mapicons.Release_1502`** (2016-12-05)
   * **`Tucson.Main.release-20161129.1.Release_1480`**
   * **`Tucson.Main.feature-fieldnotesinvalidtime.Release_1462`** (2016-11-18)
@@ -55,19 +53,19 @@ _** sort order: latest first **_
   * **`Tucson.Main.feature-logviageocachedetails.Release_1452`** (2016-11-15)
   * **`Tucson.Main.feature-logviageocachedetails.Release_1439`** (alternating with 1442 since 20161111)
   * **`Tucson.Main.release-20161110.Release_1442`**
-    * _login broken again - apparently unrelated (and limited to a few hours)_
+      * _login broken again - apparently unrelated (and limited to a few hours)_
   * **`Tucson.Main.release-20161109.2.Release_1436`**
   * **`Tucson.Main.release-20161024.1.Release_1400`**
-    * [Release Notes Oct 24, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341886)
-    * _My Lists_
+    * [Release Notes - October 24, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341886)
+      * _My Lists_
   * **`Tucson.Main.feature-anycpu.Release_1390`** (2016-10-21)
-    * [Release Notes Oct 21, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341846)
-    * _corrected coordinates (can they be accessed in cdpf?)
+    * [Release Notes - October 21, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341846)
+      * _corrected coordinates (can they be accessed in cdpf?)
   * **`Tucson.Main.release-20161019.1.Release_1385`**
   * **`Tucson.Main.release-20161014.1.Release_1374`**
   * **`Tucson.Main.release-20161012.Release_1367`**
   * **`Tucson.Main.release-20161010.Release_1354`**
-    * _breaks login (issue 343) - fixed with release 3.26.1_
+      * _breaks login (issue 343) - fixed with release 3.26.1_
   * **`Tucson.Main.release-20161007.Release_1347`**
   * **`Tucson.Main.release-20161006.1.Release_1339`**
   * **`Tucson.Main.release-20161006.Release_1337`**
@@ -81,8 +79,8 @@ _** sort order: latest first **_
     * downtime 1.5 hours on September 29th, 2016 2:00-3:30pm PDT
   * **`Tucson.Main.release-20160916.1.Release_1268`**
   * **`Tucson.Main.release-20160913.1.Release_1259`**
-    * [Release Notes, Sep 14, 2026](http://forums.groundspeak.com/GC/index.php?showtopic=341393)
-    * map styles (via Leaflet, with lots of tile sources)
+    * [Release Notes - September 14, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=341393)
+      * map styles (via Leaflet, with lots of tile sources)
   * **`Tucson.Main.release-20160912.1.Release_1256`**
   * **`Tucson.Main.release-20160907.1.Release_1239`**
   * **`Tucson.Main.release-20160906.1.Release_1234`**
@@ -93,8 +91,6 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20160822.1.Release_1183`**
   * **`Tucson.Main.release-20160819.2.Release_1177`**
   * **`Tucson.Main.feature-namedconnectionstrings.Release_1148`** (2016-08-03)
-  * (?)
-    * [Release Notes for iPhone App, Jul 27, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340477)
   * **`Tucson.Main.release-20160726.1.Release_1137`**
   * **`Tucson.Main.release-20160721.3.Release_1123`**
   * **`Tucson.Main.release-20160720.Release_1114`**
@@ -104,31 +100,26 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20160712.2.Release_1073`**
   * **`Tucson.Main.release-20160710.1.Release_1065`**
   * **`Tucson.Main.release-20160708.1.Release_1059`**
-    * [Release Notes Jul 8, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340138)
-    * _map support (Google for PM, Leaflet otherwise)_
+    * [Release Notes - July 8, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340138)
+      * _map support (Google for PM, Leaflet otherwise)_
   * **`Tucson.Main.release-20160705.Release_1048`**
   * **`Tucson.Main.release-20160630.Release_1037`**
   * **`Tucson.Main.release-20160630.1.Release_1036`**
   * **`Tucson.Main.release-20160629.1.Release_1029`**
   * **`Tucson.Main.release-20160628.Release_1022`** (again, rolled back)
-  * (?)
-    * [Release Notes for Website and Classic iPhone App, Jun 28, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339955)
   * **`Tucson.Main.release-20160628.1.Release_1024`**
   * **`Tucson.Main.release-20160624.1.Release_1011`**
   * **`Tucson.Main.release-20160622.Release_1009`**
   * **`Tucson.Main.release-20160620.Release_1003`**
   * **`Tucson.Main.feature-mergeNewLogin.Release_998`**
   * **`Tucson.Main.feature-mergeNewLogin.Release_996`** (seen once on Jun 10, revoked)
-  * (?)
-    * [Release Notes for Android App, Jun 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339622)
-    * [Release Notes for iPhone App, Jun 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339621)
   * **`Tucson.Main.release-20160608.Release_990`**
   * **`Tucson.Main.release-20160607.Release_986`**
   * **`Tucson.Main.feature-configRelativeUrls.Release_983`** (rolled out over 3 days)
   * **`Tucson.Main.release-20160603.Release_980`**
   * **`Tucson.Main.release-20160601.Release_973`** (but reverted to 967 on Jun 2)
   * **`Tucson.Main.release-20160525.Release_967`**
-    * [Release Notes May 26, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339351)
+    * [Release Notes - May 26, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339351)
   * **`Tucson.Main.release-20160518.1.Release_961`**
   * **`Tucson.Main.release-20160518.Release_958`**
   * **`Tucson.Main.release-20160510.Release_953`**
@@ -139,9 +130,9 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20160504.Release_926`**
   * **`Tucson.Main.release-2016-4-20-https.Release_917`**
   * **`Tucson.Main.release-20160421.Release_910`**
-    * _Issue 335: mapping WID to GUID fails_
-    * _Issue 336: first login attempt fails_
-    * _Issue 337: added more date formats_ (maybe earlier?)
+      * _Issue 335: mapping WID to GUID fails_
+      * _Issue 336: first login attempt fails_
+      * _Issue 337: added more date formats_ (maybe earlier?)
   * **`Tucson.Main.release-20160420-cookie-expire.Release_907`**
   * **`Tucson.Main.release-spoof-fix-20160419.Release_904`**
   * **`Tucson.Main.release-secure-cookie-20160418.Release_900`**
@@ -154,17 +145,16 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20160405.1.Release_874`**
   * **`Tucson.Main.hotfix-20160404.Release_872`**
   * **`Tucson.Main.release-20160330.Release_858`**
-    * [Release Notes Mar 31, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338229)
+    * [Release Notes - March 31, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338229)
   * **`Tucson.Main.release-20160330.Release_855`**
   * **`Tucson.Main.release-20160325.Release_844`** (2016-03-29 0000UTC, retrograde)
   * **`Tucson.Main.hotfix-20160325.Release_846`** (2016-03-28 2100UTC)
   * (?)
-    * [Release Notes Mar 23, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338059)
+    * [Release Notes - March 23, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=338059)
   * **`Tucson.Main.release-20160318.1.Release_816`**
   * **`Tucson.Main.release-20160310.1.Release_795`**
   * **`Tucson.Main.release-20160309.Release_790`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337779)
-    * _"Geocaching® app"_
+    * [Release Notes - March 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=337779)
   * **`Tucson.Main.release-20160307.2.Release_784`**
   * **`Tucson.Main.release-20160307.1.Release_781`**
   * **`Tucson.Main.release-20160307.Release_777`**
@@ -173,22 +163,22 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20160301.Release_755`**
   * **`Tucson.Main.release-20160223.2.Release_736`**
   * **`Tucson.Main.release-20160223.1.Release_734`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337497)
+    * [Release Notes - February 23, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=337497)
   * **`Tucson.Main.release-20160222.1.Release_729`**
   * **`Tucson.Main.release-20160210.Release_701`**
   * **`Tucson.Main.release-20160210.1.Release_697`**
   * **`Tucson.Main.release-20160209.1.Release_695`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337254)
-    * _"conversion tool"_ (one log at a time)
+    * [Release Notes - February 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=337254)
+      * _"conversion tool"_ (one log at a time)
   * **`Tucson.Main.release-20160205.Release_689`**
   * **`Tucson.Main.release-20160204.Release_681`**
   * **`Tucson.Main.release-2016-02-03-keyboard.Release_675`**
   * **`Tucson.Main.release-20160202.Release_668`**
-    * [Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=337146)
-    * _"we are removing support for HTML and UBB code in logs in favor of Markdown"_
+    * [Release Notes - February 2, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=337146)
+      * _"we are removing support for HTML and UBB code in logs in favor of Markdown"_
   * **`Tucson.Main.release-20160122.Release_643`** (2016-01-25)
   * **`Tucson.Main.release-20160113.Release_622`**
-    * _Issue 322: due to PMO cache_details redesign_
+      * _Issue 322: due to PMO cache_details redesign_
   * **`Tucson.Main.release-20160105.Release_593`**
 
 ---
@@ -203,11 +193,12 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20151202.Release_525`**
   * **`Tucson.Main.release-20151201-normalize.Release_520`**
   * **`Tucson.Main.release-20151201.Release_514`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=336202) 2015-12-01
-    * _"security fixes" destroying profile page layout, table separator lines, ...
+    * [Release Notes - December 1, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=336202)
+      * _"security fixes" destroying profile page layout, table separator lines, ..._
   * **`Tucson.Main.release-20151130.Release_510`**
   * **`Tucson.Main.hotfix-20151123.Release_488`**
-  * **`Tucson.Main.release-20151119.Release_471`** (no longer shown in login/default.aspx, 2015-11-20 UTC)
+  * **`Tucson.Main.release-20151119.Release_471`** (2015-11-20 UTC)
+      * _server version no longer shown in login/default.aspx_
   * **`Tucson.Main.release-integrated-pipeline-mode.Release_459`** "Nick TESTING" (2015-11-19 UTC)
   * **`Tucson.Main.release-20151118.1.Release_458`**
   * **`Tucson.Main.release-20151117.Release_453`**
@@ -215,12 +206,13 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20151109.Release_423`**
   * **`Tucson.Main.release-20151104.Release_418`**
   * **`Tucson.Main.release-20151102.Release_413`**
-  * **`Tucson.Main.release-20151029.Release_412`** (adding another redirect level, issue 330)
+  * **`Tucson.Main.release-20151029.Release_412`**
+      * _adding another redirect level, issue 330_
   * **`Tucson.Main.release-20151028.Release_409`**
   * **`Tucson.Main.release-20151026.Release_406`**
   * **`Tucson.Main.release-20151023.Release_402`** 1300UTC (yes, retrograde!)
   * **`Tucson.Main.release-20151023.Release_405`** 0700UTC
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=335623) 2015-10-23
+    * [Release Notes - October 23, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=335623)
   * **`Tucson.Main.release-20151021.Release_400`**
   * **`Tucson.Main.release-20151021.Release_399`**
   * **`Tucson.Main.release-20151020.Release_394`**
@@ -229,69 +221,69 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20150929.Release_380`**
   * **`Tucson.Main.release-20150915.Release_376`**
   * **`Tucson.Main.release-20150909.1.Release_368`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334834) 2015-09-08
-    * _GS now doing reviewer work, despite lack of local knowledge?_
+    * [Release Notes - September 8, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=334834)
+      * _GS now doing reviewer work, despite lack of local knowledge?_
   * **`Tucson.Main.release-20150903.geocode.Release_365`**
-    * _"there are xxx caches near your location"_
+      * _"there are xxx caches near your location"_
   * **`Tucson.Main.release-20150903.1.Release_364`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334660) 2015-09-01
+    * [Release Notes - September 1, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=334660)
   * **`Tucson.Main.release-20150820.Release_349`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=334391) 2015-08-19
+    * [Release Notes - August 19, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=334391)
   * **`Tucson.Main.release-20150803.Release_343`**
   * **`Tucson.Main.release-20150729.Release_341`**
   * **`Tucson.Main.release-20150720.Release_337`**
   * **`Tucson.Main.release-20150713.Release_335`**
-    * _2015 roadtrip?_
+      * _2015 roadtrip?_
   * **`Tucson.Main.release-20150710.Release_333`**
   * **`Tucson.Main.release-20150708.Release_332`**
-    * _waypoint coord representation bugfix_
+      * _waypoint coord representation bugfix_
   * **`Tucson.Main.release-20150706.Release_329`**
   * **`Tucson.Main.release-20150706.Release_328`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=333359) 2015-07-07
+    * [Release Notes - July 7, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=333359)
   * **`Tucson.Main.hotfix-20150629.Release_323`**
   * **`Tucson.Main.release-20150629.Release_322`**
   * **`Tucson.Main.release-20150622.Release_315`**
   * **`Tucson.Main.release-20150616.Release_312`**
   * **`Tucson.Main.release-20150611.Release_310`**
   * **`Tucson.Main.hotfix-20150608.Release_308`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332613) 2015-06-05
+    * [Release Notes - June 5, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=332613)
   * **`Tucson.Main.release-20150603.Release_303`**
   * **`Tucson.Main.release-20150602.Release_301`**
   * **`Tucson.Main.release-20150527.Release_295`**
   * (?)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332224) 2015-05-19
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332197) 2015-05-18
+    * [Release Notes - May 19, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=332224)
+    * [Release Notes - May 18, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=332197)
     * _now release notes get decoupled from releases and hotfixes...
   * **`Tucson.Main.release-20150512.Release_293`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=332071) 2015-05-13
+    * [Release Notes - May 13, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=332071)
   * **`Tucson.Main.release-20150505.Release_290`**
   * **`Tucson.Main.release-20150505.Release_283`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331908) 2015-05-05
+    * [Release Notes - May 5, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=331908)
   * **`Tucson.Main.release-20150428.Release_279`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331698) 2015-04-28
-    * _fixed distance display_
+    * [Release Notes - April 28, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=331698)
+      * _fixed distance display_
   * **`Tucson.Main.release-20150423.1.Release_277`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331554) 2015-04-23
-    * _(distance calculation/display changed?)_
+    * [Release Notes - April 23, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=331554)
+      * _(distance calculation/display changed?)_
   * **`Tucson.Main.release-20150414.Release_276`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331329) 2015-04-14
+    * [Release Notes - April 14, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=331329)
     * **"site update on Tuesday, April 14, 2015 at approximately 3pm PDT"**
-    * _week 2 of Message Center beta_
+      * _week 2 of Message Center beta_
   * **`Tucson.Main.release-20150407.Release_273`**
   * **`Tucson.Main.release-20150407.Release_272`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=331094) 2015-04-07
-    * _message center hopefully not replacing "send email to"_
+    * [Release Notes - April 7, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=331094)
+      * _message center hopefully not replacing "send email to"_
   * **`Tucson.Main.release-20150330.1.Release_270`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330903) 2015-03-30
-    * _"seek" (old search page) is back for "a bit longer"_
+    * [Release Notes - March 30, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=330903)
+      * _"seek" (old search page) is back for "a bit longer"_
   * **`Tucson.Main.release-20150325.1.Release_265`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330746) 2015-03-25
-    * _"scripts aren't working anymore" - "bad luck"_
+    * [Release Notes - March 25, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=330746)
+      * _"scripts aren't working anymore" - "bad luck"_
   * **`Tucson.Main.release-20150316.Release_260`**
   * **`Tucson.Main.release-20150316.Release_255`**
   * **`Tucson.Main.release-20150309.1.Release_251`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=330358) 2015-03-11
-    * _new Search page (country, state searches are now PM only?)_
+    * [Release Notes - March 11, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=330358)
+      * _new Search page (country, state searches are now PM only?)_
   * **`Tucson.Main.release-20150305.Release_247`**
   * **`Tucson.Main.release-20150305.Release_246`**
   * **`Tucson.Main.release-20150224.1.Release_245`**
@@ -299,9 +291,8 @@ _** sort order: latest first **_
   * **`Tucson.Main.release-20150217.Release_240`**
   * **`Tucson.Main.release-20150128.Release_237`**
   * **`Tucson.Main.release-20150121.Release_236`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=329255) 2015-01-21
+    * [Release Notes - January 21, 2015](http://forums.groundspeak.com/GC/index.php?showtopic=329255)
   * **`Tucson.Main.release-20150113.Release_234`**
-    * _(no release notes, see 20141202 release)_
 
 ---
 
@@ -309,201 +300,199 @@ _** sort order: latest first **_
 
   * **`Tucson.Main.release-20141211.Release_227`**
   * **`Tucson.Main.release-20141202.Release_221`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=328229)
+    * [Release Notes - December 2, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=328229)
   * **`Tucson.Main.release-20141111.Release_217`** (2014-11-12)
   * **`Tucson.Main.release-20141028.Release_214`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=327446)
-    * _/myaccount becomes /account again_
+    * [Release Notes - October 28, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=327446)
+      * _/myaccount becomes /account again_
   * **`Tucson.Main.release-20141014.Release_208`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=326959)
-    * _"New Account Settings features replace Your Account Details"_
-    * _breaks access to account preferences (Issue 309), fixed in 3.22.0_
-    * _adds new date formats (Issue 310)_
+    * [Release Notes - October 14, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=326959)
+      * _"New Account Settings features replace Your Account Details"_
+      * _breaks access to account preferences (Issue 309), fixed in 3.22.0_
+      * _adds new date formats (Issue 310)_
   * **`Tucson.Main.release-20140930.Release_204`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=326545)
+    * [Release Notes - September 30, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=326545)
   * **`Tucson.Main.release-20140910.Release_196`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=326055)
-  * **`Tucson.Main.release-20140826.Release_186`** (seen 2014-08-26)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=325539)
-    * _new account settings page_
-    * _"Traditional Geocache" instead of "... Cache" in addition to "Mystery Cache"
+    * [Release Notes - September 11, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=326055)
+  * **`Tucson.Main.release-20140826.Release_186`**
+    * [Release Notes - August 26, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=325539)
+      * _new account settings page_
+      * _"Traditional Geocache" instead of "... Cache" in addition to "Mystery Cache"
   * **`Tucson.Main.develop.Debug_478`** (seen 2014-08-26)
   * **`Tucson.Main.release-20140812.Release_175`**
-    * _(undocumented changes in HTML e-mails, reported in RN forum thread)_
+      * _(undocumented changes in HTML e-mails, reported in RN forum thread)_
   * **`Tucson.Main.release-20140729.Release_167`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=324565)
-    * _"strong foundation for future improvements"_ (whatever that means)
+    * [Release Notes - July 29, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=324565)
+      * _"strong foundation for future improvements"_ (whatever that means)
   * (?)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=324356)
-    * _changes to mail notifications only, server responses unaffected_
-  * **`Tucson.Main.release-20140715.Release_156`** (2014-07-16)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=324166)
-    * _PMO error fixed_
+    * [Release Notes - July 23, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=324356)
+      * _changes to mail notifications only, server responses unaffected_
+  * **`Tucson.Main.release-20140715.Release_156`**
+    * [Release Notes - July 16, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=324166)
+      * _PMO error fixed_
   * **`Tucson.Main.hotfix-20140705.Release_150`** (2014-07-06)
   * **`Tucson.Main.release-20140630.Release_146`** (2014-07-03)
   * **`Tucson.Main.release-20140626.Release_144`** (2014-06-26)
   * **`Tucson.Main.release-20140616.Release_142`** (2014-06-21)
   * **`Tucson.Main.release-20140616.Release_135`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=323369)
-    * _revert renaming of "Unknown" to "Mystery", PM PQ enhancements_
-    * _in the past month, Russian and Finnish were added._
-    * _new bug/feature: switch to uncommon language (Spanish etc), find nearest caches, click on PMO -> error 500_
+    * [Release Notes - June 18, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=323369)
+      * _revert renaming of "Unknown" to "Mystery", PM PQ enhancements_
+      * _in the past month, Russian and Finnish were added._
+      * _new bug/feature: switch to uncommon language (Spanish etc), find nearest caches, click on PMO -> error 500_
   * **`Tucson.Main.release-20140610.Release_123`** (2014-06-11)
   * **`Tucson.Main.release-20140603.Release_119`** (2014-06-05)
   * **`Tucson.Main.release-20140603.Release_113`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=322935)
-    * _"stats, bug squashes"_
-    * _uses term "Mystery Cache", even in GPX download_
-  * **`Tucson.Main.develop.Release_100`** (2014-05-30, no RN)
-  * **`Tucson.Main.hotfix-20140521.Release_96`** (2014-05-22, no RN)
-  * **`Tucson.Main.release-20140520.Release_93`** (2014-05-21, no RN)
+    * [Release Notes - June 4, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=322935)
+      * _"stats, bug squashes"_
+      * _uses term "Mystery Cache", even in GPX download_
+  * **`Tucson.Main.develop.Release_100`** (2014-05-30)
+  * **`Tucson.Main.hotfix-20140521.Release_96`** (2014-05-22)
+  * **`Tucson.Main.release-20140520.Release_93`** (2014-05-21)
   * **`Tucson.Main.hotfix-20140513.Release_86`** (2014-05-15)
   * **`Tucson.Main.release-20140513.Release_75`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=322309)
-    * _"a solid round of text changes, site updates and bug extermination"_
-    * _multi stages renamed to "physical" and "virtual"_
+    * [Release Notes - May 13, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=322309)
+      * _"a solid round of text changes, site updates and bug extermination"_
+      * _multi stages renamed to "physical" and "virtual"_
   * **`Tucson.Main.develop.Release_56`** (2014-05-01)
   * **`Tucson.Main.feature-Giga.Release_51`** (2014-04-22, +giga-events)
   * **`Tucson.Main.release-20140415.Release_46`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=321391)
-    * _"spruced up a few things" (Twitter, 1828 UTC)_
+    * [Release Notes - April 15, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=321391)
+      * _"spruced up a few things" (Twitter, 1828 UTC)_
   * **`Tucson.Main.hotfix-20140408-avg.Release_33`** (seen 2014-04-13)
-    * _no release notes available (no modifications to the site)_
     * 2pm~8pm PST downtime for server upgrade (announced on Twitter)
   * **`Tucson.Main.master.Release_12`** (2014-03-25)
-    * _CR partially removed (reverted later)_
+      * _CR partially removed (reverted later)_
   * **`Web.HotFix_20140314.1`** (2014-03-15)
   * **`Web.HotFix_20140311.2`** (2014-03-12)
   * **`Web.HotFix_20140303.1`** (2014-03-04)
   * **`Web.HotFix_20140227.1`**
   * **`Web.HotFix_20140225.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=320086)
-  * _"the ever-present round of bug extermination"_ (no details)
+    * [Release Notes - February 25, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=320086)
+      * _"the ever-present round of bug extermination"_ (no details)
   * **`Web.HotFix_20140213.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=319732)
-    * _"a combination of bug fixes, text updates and other cool stuff"_ (no details)
+    * [Release Notes - February 12, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=319732)
+      * _"a combination of bug fixes, text updates and other cool stuff"_ (no details)
   * **`Web.HotFix_20140127.5`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=319292)
+    * [Release Notes - January 28, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=319292)
   * **`Web.HotFix_20140113.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=318865)
-    * _Issue 297: trailing whitespace in patterns (owner, coordinates)_
+    * [Release Notes - January 14, 2014](http://forums.groundspeak.com/GC/index.php?showtopic=318865)
+      * _Issue 297: trailing whitespace in patterns (owner, coordinates)_
 
 ---
 
 ### 2013 ###
 
   * **`Web.HotFix_20131204.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=317890)
-    * _"Special site release"_(show/hide souvenirs)
+    * [Special Site Release - December 5, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=317890)
+      * _show/hide souvenirs_
   * **`Web.HotFix_20131203.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=317837)
-    * _"groundwork for future improvements"_(no details)
+    * [Release Notes - December 3, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=317837)
+      * _"groundwork for future improvements"_ (no details)
   * **`Web.HotFix_20131118.1`** (more Google Analytics)
   * **`Web.HotFix_20131115.2`**
   * **`Web.HotFix_20131114.1`**
-    * _(no release notes)_
-    * [(see also)](http://forums.groundspeak.com/GC/index.php?showtopic=317409&view=findpost&p=5321222)
-    * ["Change to the account service"](http://forums.groundspeak.com/GC/index.php?showtopic=316971&view=findpost&p=5320945)
+      * [(see also)](http://forums.groundspeak.com/GC/index.php?showtopic=317409&view=findpost&p=5321222)
+      * ["Change to the account service"](http://forums.groundspeak.com/GC/index.php?showtopic=316971&view=findpost&p=5320945)
   * (?)
     * 2013-10-31 (~2200 UTC, 3pm Seattle time) "performance update" (announced on Twitter)
   * **`Web.HotFix_20131029.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=316971)
-    * _"a lot of behind-the-scenes activity", map stuff_
+    * [Release Notes - October 29, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=316971)
+      * _"a lot of behind-the-scenes activity", map stuff_
   * **`Web.HotFix_20131022.3`** (seen 2013-10-24)
   * **`Web.HotFix_20131016.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=316664)
-    * _"some more love for geocache owners"_
+    * [Release Notes - October, 16, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=316664)
+      * _"some more love for geocache owners"_
   * **`Web.HotFix_20131002.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=316229)
+    * [Release Notes - October 1, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=316229)
   * **`Web.HotFix_20130917.3`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=315801)
+    * [Release Notes - September 17, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=315801)
   * **`Web.HotFix_20130904.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=315346)
+    * [Release Notes - September 4, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=315346)
   * **`Web.HotFix_20130826.2`** (2013-08-27/28)
   * **`Web.HotFix_20130821.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=314787)
-    * /seek/cache\_details.aspx?wp=${wid} page now redirects to /geocache/${wid}[_${titlestring}[?guid=${guid}]]
-    * _Issue 277: due to lack of GUID in search results, printable pages mostly inaccessible_
-  * **`Web.Release_20130809.3`** (not before 2013-08-12/13)
-    * _not sure whether this is a reaction to [connection issues](http://forums.groundspeak.com/GC/?showtopic=314287)_
-  * **`Web.Release_20130801.5`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=314020)
-    * Twitter: "Check out the new clean look..."
+    * [Release Notes - August 21, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314787)
+      * /seek/cache\_details.aspx?wp=${wid} page now redirects to /geocache/${wid}[_${titlestring}[?guid=${guid}]]
+      * _Issue 277: due to lack of GUID in search results, printable pages mostly inaccessible_
   * (?)
-    * "Geocaching.com ... site update on Wednesday, July 24, 2013 ... 3pm PDT" (2200 UTC)
+    * [Geocaching Labs: Mega-Event Caches - August 14, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314497)  
+  * **`Web.Release_20130809.3`** (not before 2013-08-12/13)
+      * _not sure whether this is a reaction to [connection issues](http://forums.groundspeak.com/GC/?showtopic=314287)_
+  * **`Web.Release_20130801.5`**
+    * [Release Notes - August 2, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314020)
+      * Twitter: "Check out the new clean look..."
   * **`Web.Release_20130723.6`**
+    * "Geocaching.com ... site update on Wednesday, July 24, 2013 ... 3pm PDT" (2200 UTC)
   * **`Web.HotFix_20130710.1`**
   * **`Web.HotFix_20130709.1`**
     * "Geocaching.com ... site update on Tuesday, July 9th, 2013 ... 7pm PDT" (0200 next day UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=313067)
-    * _added Danish_
-    * _clicking "View Logbook" returns "No logs found"_ (doesn't harm GeoToad)
+    * [Release Notes - July 9, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=313067)
+      * _added Danish_
+      * _clicking "View Logbook" returns "No logs found"_ (doesn't harm GeoToad)
   * **`Web.HotFix_20130625.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=312550)
-    * No change to the served pages? Others report changed look of cache pages...
+    * [Release Notes - June 25, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=312550)
+      * No change to the served pages? Others report changed look of cache pages...
   * **`Web.HotFix_20130611.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=312017)
-    * _GC still working on new cache details page, will affect WID and GUID queries_
+    * [Geocaching.com site update June 11th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=312017)
+      * _GC still working on new cache details page, will affect WID and GUID queries_
   * **`Web.HotFix_20130606.1`** (seen on 2013-06-07)
   * **`Web.HotFix_20130531.2`** (seen after 2013-06-03)
   * **`Web.HotFix_20130514.1`** (for some time in between)
   * **`Web.HotFix_20130530.3`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=311557)
-    * _"new a geocache listing page design" for selected users_
-    *  (coord.info/GC21WMZ redirects to http://www.geocaching.com/geocache/GC21WMZ_kultur-kultur-kultur)
+    * [Geocaching.com site update May 30th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=311557)
+      * _"new a geocache listing page design" for selected users_
+      *  (coord.info/GC21WMZ redirects to http://www.geocaching.com/geocache/GC21WMZ_kultur-kultur-kultur)
   * **`Web.HotFix_20130514.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=310953)
+    * [Geocaching.com site update May 14th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=310953)
   * **`Web.HotFix_20130507.1`**
-    * _reverts presentation of D/T/size and dist/dir to old (pre-2011) style_ (issue 273)
+      * _reverts presentation of D/T/size and dist/dir to old (pre-2011) style_ (issue 273)
   * **`Web.HotFix_20130430.4`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=310452)
+    * [Geocaching.com site update April 30th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=310452)
   * **`Web.Release_20130424.1`**
-    * _"Now keyword searches only search the first term in a geocache's name"_
+      * _"Now keyword searches only search the first term in a geocache's name"_
   * **`Web.HotFix_20130417.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=309945)
+    * [Geocaching.com site update April 17th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=309945)
   * **`Web.HotFix_20130409.1`**
-    * _Japanese language added_
+      * _Japanese language added_
   * **`Web.HotFix_20130402.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=309327)
+    * [Geocaching.com site update April 2nd 2013](http://forums.groundspeak.com/GC/index.php?showtopic=309327)
   * **`Web.HotFix_20130327.1`**
-    * (notification on Twitter, ~0300-0630 UTC), **no release notes**
-    * _"boosting site and app stability"_ (@GoGeocaching)
+    * (notification on Twitter, ~0300-0630 UTC)
+      * _"boosting site and app stability"_ (@GoGeocaching)
   * **`Web.Release_20130319.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=308782)
+    * [Geocaching.com site update March 19th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=308782)
     * (notified _after_ update on Twitter, 1948 UTC)
   * **`Web.HotFix_20130312.1`**
-    * _removed 2-million countdown_
-    * _now allowed: Emoji (encoded as "Unicode-16 surrogates" - causing issue 262)_
+      * _removed 2-million countdown_
+      * _now allowed: Emoji (encoded as "Unicode-16 surrogates" - causing issue 262)_
   * **`Web.HotFix_20130305.1`**
     * "Geocaching.com ... site update on Tuesday, March 5th, 2013 ... 8pm PST"
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=308259)
+    * [Geocaching.com site update March 5th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=308259)
   * **`Web.HotFix_20130220.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=307712)
-    * _"Some significant polish is applied to your experience logging into your account"_
+    * [Geocaching.com site update February 20th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=307712)
+      * _"Some significant polish is applied to your experience logging into your account"_
   * **`Web.HotFix_20130205.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=307159)
-    * _print page uses new map with additional waypoints_
+    * [Geocaching.com site update February 5th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=307159)
+      * _print page uses new map with additional waypoints_
   * **`Web.HotFix_20130122.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=306667)
+    * [Geocaching.com site update January 22nd 2013](http://forums.groundspeak.com/GC/index.php?showtopic=306667)
   * **`Web.HotFix_20130107.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=306136)
-    * _parsing placed date fails_
+    * [Geocaching.com site update January 8th 2013](http://forums.groundspeak.com/GC/index.php?showtopic=306136)
+      * _parsing placed date fails_
 
 ---
 
 ### 2012 ###
 
   * **`Web.HotFix_20121211.1`**
-    * _no more challenges, changed icons -> issue 259_
+      * _no more challenges, changed icons -> issue 259_
   * **`Web.HotFix_20121204.1`**
   * **`Web.HotFix_20121113.1`**
   * (?)
     * _"Geocaching.com ... maintenance on Tuesday, November 6, 2012 ... 6pm PST"_ (0200 next day UTC)
   * **`Web.HotFix_20121030.1`**
     * _"Geocaching.com ... site update on Tuesday, October 30, 2012 ... 6pm PDT"_ (0100 next day UTC)
-    * **no release notes**
   * **`Web.HotFix_20121016.3`**
-    * _"tackling a lot of technical website debt"_
+      * _"tackling a lot of technical website debt"_
   * **`Web.HotFix_20121004.4`**
   * **`Web.HotFix_20120918.5`**
   * **`Web.HotFix_20120904.3`**
@@ -512,52 +501,51 @@ _** sort order: latest first **_
   * (?)
     * _"Geocaching.com ... site maintenance on Thursday, August 2, 2012 ... 11am PST"_ (1800 UTC)
   * **`Web.HotFix_20120723.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=299057)
+    * [Geocaching.com site update July 24th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=299057)
   * **`Web.HotFix_20120710.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=298460)
+    * [Geocaching.com site update July 7th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=298460)
     * _(announced on Twitter on July 10, perhaps erroneously named "July 7")_
   * **`Web.HotFix_20120627.4`**
-    * _different "keywords" for cache sizes? "medium" instead of "small" in cache\_details.aspx (issue 249)_
+      * _different "keywords" for cache sizes? "medium" instead of "small" in cache\_details.aspx (issue 249)_
   * **`Web.HotFix_20120626.4`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=297776)
+    * [Geocaching.com site update June 26th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=297776)
   * **`Web.HotFix_20120607.1`**
-    * _Twitter/Facebook integration_
+      * _Twitter/Facebook integration_
   * **`Web.HotFix_20120606.3`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=296863)
+    * [Geocaching.com site update June 6th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=296863)
   * **`Web.HotFix_20120523.2`**
-    * _Google Maps for Premium Members_
+      * _Google Maps for Premium Members_
   * **`Web.HotFix_20120522.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=296071)
+    * [Geocaching.com site update May 22nd 2012](http://forums.groundspeak.com/GC/index.php?showtopic=296071)
   * (?)
     * _"Geocaching.com ...  site update on Tuesday, May 15, 2012 ... 5pm PDT"_ (midnight UTC)
   * **`Web.HotFix_20120509.1`**
   * **`Web.HotFix_20120508.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=295312)
-    * wid codes removed from map links for Premium Members only(?)
+    * [Geocaching.com site update May 8th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=295312)
+      * wid codes removed from map links for Premium Members only(?)
   * **`Web.HotFix_20120423.2`**
     * _"Geocaching.com ... site update on Tuesday, April 24, 2012 ... 10am PDT"_ (1700 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=294569)
+    * [Geocaching.com Release Notes April 24th, 2012](http://forums.groundspeak.com/GC/index.php?showtopic=294569)
   * **`Web.HotFix_20120326.1`**
     * _"Geocaching.com ... site update on Tuesday, March 27, 2012 ... 10am PDT"_ (1700 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=292927)
+    * [Geocaching.com site update March 27th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=292927)
   * **`Web.HotFix_20120313.1`**
     * _"Geocaching.com ... site update on Tuesday, March 13th, 2012 ... 10am PDT"_ (1700 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=292150)
+    * [Geocaching.com site update March 13th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=292150)
   * **`Web.HotFix_20120301.3`**
   * **`Web.HotFix_20120227.2`**
     * _"Geocaching.com ... site update on Tuesday, February 28th, 2012 ... 10am PST"_ (1800 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=291269)
+    * [Geocaching.com site update Feb 28th, 2012](http://forums.groundspeak.com/GC/index.php?showtopic=291269)
   * **`Web.HotFix_20120221.1`**
-    * _GeoToad misinterprets some lines as "last found" dates_ **fixed by 3.14.8/3.15.4**
+      * _GeoToad misinterprets some lines as "last found" dates_ **fixed by 3.14.8/3.15.4**
   * **`Web.HotFix_20120217.2`**
   * **`Web.HotFix_20120216.2`**
   * **`Web.HotFix_20120214.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=290410)
+    * [Geocaching.com site update Feb 14th, 2012](http://forums.groundspeak.com/GC/index.php?showtopic=290410)
   * **`Web.HotFix_20120117.2`**
     * _"Geocaching.com ... site update on Tuesday, January 17th, 2012 ... 11am PDT"_ (1900 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=288931)
+    * [Geocaching.com site update Jan 17th 2012](http://forums.groundspeak.com/GC/index.php?showtopic=288931)
   * _"Geocaching.com ... site update on Wednesday, January 04, 2012 ... 11am PDT"_ (1900 UTC)
-    * (no release notes)
 
 ---
 
@@ -565,79 +553,146 @@ _** sort order: latest first **_
 
   * _"Forums.groundspeak.com ... site update ... December 27, 2011 ... 5pm PDT"_
   * _"site update on Friday, December 16, 2011 ... 3pm PDT"_ (2300 UTC but: D?)
-    * (no release notes)
   * **`Web.HotFix_20111212.1`** (minor HTML classes cleanup)
   * **`Web.HotFix_20111205.3`**
     * _"site update on Tuesday, December 06, 2011 ... 11am PST"_ (1900 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=286643)
+    * [Geocaching.com site update Dec 6th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=286643)
   * **`HotFix_20111108.2`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=285002)
+    * [Geocaching.com site update 11/08/11](http://forums.groundspeak.com/GC/index.php?showtopic=285002)
   * **`HotFix_20111006.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=283162)
+    * [Geocaching.com site update October 6th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=283162)
     * _"site update on Thursday, October 6, 2011 ..."_ (1800 UTC)
-    * _login/cookies no longer work_ (issue 219) **fixed in 3.14.6/3.15.1** (released 2011-10-12)
-    * _WID parsing no longer works (undetected for 3 months...)_
+      * _login/cookies no longer work_ (issue 219) **fixed in 3.14.6/3.15.1** (released 2011-10-12)
+      * _WID parsing no longer works (undetected for 3 months...)_
   * **`Challenges_HFIII_20110920.1`**
-    * _logs now loaded dynamically (cache\_details.aspx invokes cache\_logbook.aspx)_
+      * _logs now loaded dynamically (cache\_details.aspx invokes cache\_logbook.aspx)_
   * **`Challenges_HFIII_20110915.3`**
   * **`Challenges_HFIII_20110915.1`**
     * _"site update on Thursday, September 15, 2011 ... 11am PDT"_ (1800 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=282129)
+    * [Geocaching.com site update September 15th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=282129)
   * **`ChallengesV2_HF_20110901.1`**
     * _"site update on Thursday, September 01, 2011 ... 11am PDT"_ (1800 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=281358)
-    * _mainly challenges-focused_
+    * [Geocaching.com site update September 1st 2011](http://forums.groundspeak.com/GC/index.php?showtopic=281358)
+      * _mainly challenges-focused_
   * (2011-08-22/24)
     * _hotfixes for "site speed and functionality"_ (no new build?)
   * **`S25_HF_20110819.4`** (revert changes to log format)
-    * _introducing "challenges", changed log date format ("about 11 months ago")_
+      * _introducing "challenges", changed log date format ("about 11 months ago")_
   * **`S25_HF_20110817.8`**
     * _"site update on Thursday, August 18, 2011 ... 2pm PDT"_ (2100 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=280337)
+    * [Geocaching.com site update August 18th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=280337)
   * **`S24_HF_20110803.1`**
     * _"site update on Tuesday, August 02, 2011 ... 11am PDT"_ (1800 UTC)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=279237)
-    * _a few new attributes_
+    * [Geocaching.com site update August 2nd 2011](http://forums.groundspeak.com/GC/index.php?showtopic=279237)
+      * _a few new attributes_
   * **`S23_HF_20110707.2`**
   * **`S23_HF_20110627.4`**
     * _"site update on Tuesday, June 28, 2011 ... 11am PDT (GMT -7)"_
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=276982)
-    * summary of changes also [here](http://www.geolemminge.de/2011/06/gc-com-siteupdate-vom-28-6-erste-cgeo-probleme/)
+    * [Geocaching.com site update June 28th](http://forums.groundspeak.com/GC/index.php?showtopic=276982)
+      * summary of changes also [here](http://www.geolemminge.de/2011/06/gc-com-siteupdate-vom-28-6-erste-cgeo-probleme/)
   * **`SC_HF_20110608.2`**
     * _"site update on Thursday, June 09, 2011 ... 11am PDT (GMT -7)"_
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=275795)
-    * _user found order seems to be restored_
+    * [Geocaching.com site update June 9th](http://forums.groundspeak.com/GC/index.php?showtopic=275795)
+      * _user found order seems to be restored_
   * **`SC_HF_20110524.3`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=274780)
+    * [Geocaching.com site update May 24th](http://forums.groundspeak.com/GC/index.php?showtopic=274780)
   * **`Release_20110513.4`**
-    * _nearest.aspx?ul=ABC returns daily found caches in lexicographic order, not in reverse log id sorting_ (issue 205)
+      * _nearest.aspx?ul=ABC returns daily found caches in lexicographic order, not in reverse log id sorting_ (issue 205)
   * **`S22_HF_20110506.3`**
   * **`S22_HF_20110504.2`**
     * _"site update on Wednesday, May 04, 2011 ... 9am PDT (GMT -7)"_
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=273473)
-    * _search pages changed, login uses https_ (issue 201) **fixed in 3.14.4** (released 2011-05-07)
+    * [Geocaching.com site update May 4th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=273473)
+      * _search pages changed, login uses https_ (issue 201) **fixed in 3.14.4** (released 2011-05-07)
   * **`S21_HF_20110324.4`**
-  * **`S20_HF_xxxxxxxx.x`** (details unknown, probably in late Jan/early Feb 2011?):
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=268051)
+  * (?)
+    * [Geocaching.com site update March 8th 2011](http://forums.groundspeak.com/GC/index.php?showtopic=269950)
+  * (S20_?)
+    * [Geocaching.com site update Feb 1st 2011](http://forums.groundspeak.com/GC/index.php?showtopic=268051)
 
 ---
 
 ### 2010 ###
 
   * **`S19_HF_20101222.1`**
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=265627)
-    * _update replaced text for difficulty, terrain, and cache size by image_ (issue 183)
-    * _image code is valid for a few minutes only, also distance and direction texts are replaced by image_
-    * _partially handled in GeoToad by re-ordering filters_ **fixed in 3.14.3** (released 2011-01-12)
+    * [Geocaching.com site update Dec 21st 2010](http://forums.groundspeak.com/GC/index.php?showtopic=265627)
+      * _update replaced text for difficulty, terrain, and cache size by image_ (issue 183)
+      * _image code is valid for a few minutes only, also distance and direction texts are replaced by image_
+      * _partially handled in GeoToad by re-ordering filters_ **fixed in 3.14.3** (released 2011-01-12)
   * (unknown) 2010-11-09 (?)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=263469)
-    * issue 161, issue 171, and more
+    * [Geocaching.com site update Nov 9th 2010](http://forums.groundspeak.com/GC/index.php?showtopic=263469)
+      * issue 161, issue 171, and more
   * (unknown) 2010-10-05 (?)
-    * [release notes](http://forums.groundspeak.com/GC/index.php?showtopic=261247)
-    * issue 152, and more
+    * [Geocaching.com site update Oct 5th 2010](http://forums.groundspeak.com/GC/index.php?showtopic=261247)
+      * issue 152, and more
 
 ---
 
 (no records before Oct 2010)
+    * [Release Notes Archive (through Oct 2010)](http://forums.groundspeak.com/GC/index.php?showtopic=183544)
+
+---
+
+### App Release Notes ###
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=342697)  13 Jan 2017   Release Notes (Geocaching® app) - January 13, 2017
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=340477)  27 Jul 2016   Release Notes (Geocaching® apps) July 27, 2016
+[](http://forums.groundspeak.com/GC/index.php?showtopic=339955)  28 Jun 2016   Release Notes (Website and Geocaching Classic iPhone app) - June 28, 2016
+[](http://forums.groundspeak.com/GC/index.php?showtopic=339622)  09 Jun 2016   Release Notes (Geocaching® app for Android) - June 9, 2016
+[](http://forums.groundspeak.com/GC/index.php?showtopic=339621)  09 Jun 2016   Release Notes (Geocaching® app for iPhone) - June 9, 2016
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=327516)  31 Oct 2014   Geocaching Intro App for iPhone 2.6.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=327066)  16 Oct 2014   Release Notes - Geocaching Intro App for iPhone and Android
+[](http://forums.groundspeak.com/GC/index.php?showtopic=325302)  19 Aug 2014   Geocaching Intro app for iPhone 2.5 and Android 2.1
+[](http://forums.groundspeak.com/GC/index.php?showtopic=323170)  10 Jun 2014   Geocaching Intro App for Android 2.0
+[](http://forums.groundspeak.com/GC/index.php?showtopic=321851)  28 Apr 2014   Geocaching for iPhone 6.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=320265)  04 Mar 2014   Geocaching for Android 3.3.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=319706)  11 Feb 2014   Geocaching for Android 3.3 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=318658)  07 Jan 2014   Geocaching for Android  3.2 Release Notes
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=317994)  10 Dec 2013   Geocaching Intro App for iPhone 2.2.1
+[](http://forums.groundspeak.com/GC/index.php?showtopic=317804)  02 Dec 2013   Geocaching Intro App for iPhone 2.2
+[](http://forums.groundspeak.com/GC/index.php?showtopic=316745)  20 Oct 2013   Geocaching Intro App for iPhone 2.1
+[](http://forums.groundspeak.com/GC/index.php?showtopic=315391)  05 Sep 2013   Geocaching for Android 3.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=315037)  27 Aug 2013   Geocaching Intro App for iPhone
+[](http://forums.groundspeak.com/GC/index.php?showtopic=314413)  12 Aug 2013   Geocaching for Android 3.0.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=314238)  07 Aug 2013   Geocaching for Android 3.0 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=311796)  05 Jun 2013   Geocaching for iPhone 6.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=310512)  02 May 2013   Geocaching for iPhone 6.0 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=308479)  11 Mar 2013   Geocaching for Iphone 5.1.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=307494)  14 Feb 2013   Geocaching for Iphone 5.1 Release Notes
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=304625)  27 Nov 2012   Geocaching for Android  2.5.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=303370)  24 Oct 2012   Geocaching for Android  2.5 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=301864)  18 Sep 2012   Geocaching for Iphone 5.0.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=300322)  17 Aug 2012   Geocaching for Iphone 5.0 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=295719)  16 May 2012   Geocaching Intro for iPhone v1.3.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=292278)  15 Mar 2012   Android v2.3.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=291226)  27 Feb 2012   Android v2.3 Release Notes
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=287102)  15 Dec 2011   Android v2.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=287047)  14 Dec 2011   iPhone v4.5.9 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=286950)  12 Dec 2011   Windows Phone 7 v2.5 Release
+[](http://forums.groundspeak.com/GC/index.php?showtopic=286431)  02 Dec 2011   Windows Phone 7 v2.4 Release
+[](http://forums.groundspeak.com/GC/index.php?showtopic=283642)  14 Oct 2011   Android v2.1.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=282730)  27 Sep 2011   Android v2.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=282472)  22 Sep 2011   iPhone v4.5.6 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=281220)  30 Aug 2011   Windows Phone 7 v2.3 Release
+[](http://forums.groundspeak.com/GC/index.php?showtopic=280687)  22 Aug 2011   Android v2.0.6 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=280486)  19 Aug 2011   iPhone v4.5.5 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=280371)  18 Aug 2011   Android v2.0.5 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=279894)  11 Aug 2011   iPhone v4.5.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=279654)  08 Aug 2011   Android v2.0.4 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=277833)  11 Jul 2011   iPhone v4.5.1 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=277444)  05 Jul 2011   iPhone v4.5 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=276520)  21 Jun 2011   Android v2.0.3 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=276270)  17 Jun 2011   Android v2.0.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=275419)  03 Jun 2011   Android v2.01 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=274429)  18 May 2011   Android v2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=271443)  01 Apr 2011   Windows Phone 7 v2.2 Release
+
+[](http://forums.groundspeak.com/GC/index.php?showtopic=264961)  06 Dec 2010   WP7 v2.0 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=264002)  17 Nov 2010   iPhone v4.2 Release Notes
+[](http://forums.groundspeak.com/GC/index.php?showtopic=263041)  02 Nov 2010   Android v1.1 Release Notes
 
 ---
