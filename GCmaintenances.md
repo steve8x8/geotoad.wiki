@@ -11,6 +11,7 @@
     * [2012](#2012)
     * [2011](#2011)
     * [2010](#2010)
+    * [App Release Notes](#app_release_notes)
 
 ## Introduction ##
 
@@ -33,7 +34,11 @@ _** sort order: latest first **_
 
 ### 2017 ###
 
-  * ...
+  * **`release-20170207.1.Release_1634`**
+  * **`release-20170124.1.Release_1602`**
+  * **`release-20170119.Release_1587`**
+  * **`feature-cachelogging.Release_1578`** (2017-01-18, rolled back after a few hours)
+      * _Tucson, Arizona - are you OK?_
 
 ---
 
@@ -423,6 +428,7 @@ _** sort order: latest first **_
   * **`Web.Release_20130723.6`**
     * "Geocaching.com ... site update on Wednesday, July 24, 2013 ... 3pm PDT" (2200 UTC)
   * **`Web.HotFix_20130710.1`**
+      * _fixes Logbook problem_
   * **`Web.HotFix_20130709.1`**
     * "Geocaching.com ... site update on Tuesday, July 9th, 2013 ... 7pm PDT" (0200 next day UTC)
     * [Release Notes - July 9, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=313067)
@@ -634,65 +640,66 @@ _** sort order: latest first **_
 
 ### App Release Notes ###
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=342697)  13 Jan 2017   Release Notes (Geocaching® app) - January 13, 2017
+[Release Notes (Geocaching® app) - February 8, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=342994)  08 Feb 2017
+[Release Notes (Geocaching® app) - January 13, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=342697)  13 Jan 2017
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=340477)  27 Jul 2016   Release Notes (Geocaching® apps) July 27, 2016
-[](http://forums.groundspeak.com/GC/index.php?showtopic=339955)  28 Jun 2016   Release Notes (Website and Geocaching Classic iPhone app) - June 28, 2016
-[](http://forums.groundspeak.com/GC/index.php?showtopic=339622)  09 Jun 2016   Release Notes (Geocaching® app for Android) - June 9, 2016
-[](http://forums.groundspeak.com/GC/index.php?showtopic=339621)  09 Jun 2016   Release Notes (Geocaching® app for iPhone) - June 9, 2016
+[Release Notes (Geocaching® apps) July 27, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=340477)  27 Jul 2016
+[Release Notes (Website and Geocaching Classic iPhone app) - June 28, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339955)  28 Jun 2016
+[Release Notes (Geocaching® app for Android) - June 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339622)  09 Jun 2016
+[Release Notes (Geocaching® app for iPhone) - June 9, 2016](http://forums.groundspeak.com/GC/index.php?showtopic=339621)  09 Jun 2016
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=327516)  31 Oct 2014   Geocaching Intro App for iPhone 2.6.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=327066)  16 Oct 2014   Release Notes - Geocaching Intro App for iPhone and Android
-[](http://forums.groundspeak.com/GC/index.php?showtopic=325302)  19 Aug 2014   Geocaching Intro app for iPhone 2.5 and Android 2.1
-[](http://forums.groundspeak.com/GC/index.php?showtopic=323170)  10 Jun 2014   Geocaching Intro App for Android 2.0
-[](http://forums.groundspeak.com/GC/index.php?showtopic=321851)  28 Apr 2014   Geocaching for iPhone 6.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=320265)  04 Mar 2014   Geocaching for Android 3.3.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=319706)  11 Feb 2014   Geocaching for Android 3.3 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=318658)  07 Jan 2014   Geocaching for Android  3.2 Release Notes
+[Geocaching Intro App for iPhone 2.6.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=327516)  31 Oct 2014
+[Release Notes - Geocaching Intro App for iPhone and Android](http://forums.groundspeak.com/GC/index.php?showtopic=327066)  16 Oct 2014
+[Geocaching Intro app for iPhone 2.5 and Android 2.1](http://forums.groundspeak.com/GC/index.php?showtopic=325302)  19 Aug 2014
+[Geocaching Intro App for Android 2.0](http://forums.groundspeak.com/GC/index.php?showtopic=323170)  10 Jun 2014
+[Geocaching for iPhone 6.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=321851)  28 Apr 2014
+[Geocaching for Android 3.3.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=320265)  04 Mar 2014
+[Geocaching for Android 3.3 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=319706)  11 Feb 2014
+[Geocaching for Android  3.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=318658)  07 Jan 2014
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=317994)  10 Dec 2013   Geocaching Intro App for iPhone 2.2.1
-[](http://forums.groundspeak.com/GC/index.php?showtopic=317804)  02 Dec 2013   Geocaching Intro App for iPhone 2.2
-[](http://forums.groundspeak.com/GC/index.php?showtopic=316745)  20 Oct 2013   Geocaching Intro App for iPhone 2.1
-[](http://forums.groundspeak.com/GC/index.php?showtopic=315391)  05 Sep 2013   Geocaching for Android 3.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=315037)  27 Aug 2013   Geocaching Intro App for iPhone
-[](http://forums.groundspeak.com/GC/index.php?showtopic=314413)  12 Aug 2013   Geocaching for Android 3.0.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=314238)  07 Aug 2013   Geocaching for Android 3.0 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=311796)  05 Jun 2013   Geocaching for iPhone 6.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=310512)  02 May 2013   Geocaching for iPhone 6.0 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=308479)  11 Mar 2013   Geocaching for Iphone 5.1.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=307494)  14 Feb 2013   Geocaching for Iphone 5.1 Release Notes
+[Geocaching Intro App for iPhone 2.2.1](http://forums.groundspeak.com/GC/index.php?showtopic=317994)  10 Dec 2013
+[Geocaching Intro App for iPhone 2.2](http://forums.groundspeak.com/GC/index.php?showtopic=317804)  02 Dec 2013
+[Geocaching Intro App for iPhone 2.1](http://forums.groundspeak.com/GC/index.php?showtopic=316745)  20 Oct 2013
+[Geocaching for Android 3.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=315391)  05 Sep 2013
+[Geocaching Intro App for iPhone](http://forums.groundspeak.com/GC/index.php?showtopic=315037)  27 Aug 2013
+[Geocaching for Android 3.0.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=314413)  12 Aug 2013
+[Geocaching for Android 3.0 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=314238)  07 Aug 2013
+[Geocaching for iPhone 6.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=311796)  05 Jun 2013
+[Geocaching for iPhone 6.0 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=310512)  02 May 2013
+[Geocaching for Iphone 5.1.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=308479)  11 Mar 2013
+[Geocaching for Iphone 5.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=307494)  14 Feb 2013
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=304625)  27 Nov 2012   Geocaching for Android  2.5.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=303370)  24 Oct 2012   Geocaching for Android  2.5 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=301864)  18 Sep 2012   Geocaching for Iphone 5.0.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=300322)  17 Aug 2012   Geocaching for Iphone 5.0 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=295719)  16 May 2012   Geocaching Intro for iPhone v1.3.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=292278)  15 Mar 2012   Android v2.3.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=291226)  27 Feb 2012   Android v2.3 Release Notes
+[Geocaching for Android  2.5.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=304625)  27 Nov 2012
+[Geocaching for Android  2.5 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=303370)  24 Oct 2012
+[Geocaching for Iphone 5.0.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=301864)  18 Sep 2012
+[Geocaching for Iphone 5.0 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=300322)  17 Aug 2012
+[Geocaching Intro for iPhone v1.3.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=295719)  16 May 2012
+[Android v2.3.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=292278)  15 Mar 2012
+[Android v2.3 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=291226)  27 Feb 2012
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=287102)  15 Dec 2011   Android v2.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=287047)  14 Dec 2011   iPhone v4.5.9 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=286950)  12 Dec 2011   Windows Phone 7 v2.5 Release
-[](http://forums.groundspeak.com/GC/index.php?showtopic=286431)  02 Dec 2011   Windows Phone 7 v2.4 Release
-[](http://forums.groundspeak.com/GC/index.php?showtopic=283642)  14 Oct 2011   Android v2.1.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=282730)  27 Sep 2011   Android v2.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=282472)  22 Sep 2011   iPhone v4.5.6 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=281220)  30 Aug 2011   Windows Phone 7 v2.3 Release
-[](http://forums.groundspeak.com/GC/index.php?showtopic=280687)  22 Aug 2011   Android v2.0.6 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=280486)  19 Aug 2011   iPhone v4.5.5 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=280371)  18 Aug 2011   Android v2.0.5 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=279894)  11 Aug 2011   iPhone v4.5.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=279654)  08 Aug 2011   Android v2.0.4 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=277833)  11 Jul 2011   iPhone v4.5.1 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=277444)  05 Jul 2011   iPhone v4.5 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=276520)  21 Jun 2011   Android v2.0.3 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=276270)  17 Jun 2011   Android v2.0.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=275419)  03 Jun 2011   Android v2.01 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=274429)  18 May 2011   Android v2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=271443)  01 Apr 2011   Windows Phone 7 v2.2 Release
+[Android v2.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=287102)  15 Dec 2011
+[iPhone v4.5.9 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=287047)  14 Dec 2011
+[Windows Phone 7 v2.5 Release](http://forums.groundspeak.com/GC/index.php?showtopic=286950)  12 Dec 2011
+[Windows Phone 7 v2.4 Release](http://forums.groundspeak.com/GC/index.php?showtopic=286431)  02 Dec 2011
+[Android v2.1.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=283642)  14 Oct 2011
+[Android v2.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=282730)  27 Sep 2011
+[iPhone v4.5.6 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=282472)  22 Sep 2011
+[Windows Phone 7 v2.3 Release](http://forums.groundspeak.com/GC/index.php?showtopic=281220)  30 Aug 2011
+[Android v2.0.6 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=280687)  22 Aug 2011
+[iPhone v4.5.5 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=280486)  19 Aug 2011
+[Android v2.0.5 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=280371)  18 Aug 2011
+[iPhone v4.5.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=279894)  11 Aug 2011
+[Android v2.0.4 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=279654)  08 Aug 2011
+[iPhone v4.5.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=277833)  11 Jul 2011
+[iPhone v4.5 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=277444)  05 Jul 2011
+[Android v2.0.3 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=276520)  21 Jun 2011
+[Android v2.0.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=276270)  17 Jun 2011
+[Android v2.01 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=275419)  03 Jun 2011
+[Android v2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=274429)  18 May 2011
+[Windows Phone 7 v2.2 Release](http://forums.groundspeak.com/GC/index.php?showtopic=271443)  01 Apr 2011
 
-[](http://forums.groundspeak.com/GC/index.php?showtopic=264961)  06 Dec 2010   WP7 v2.0 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=264002)  17 Nov 2010   iPhone v4.2 Release Notes
-[](http://forums.groundspeak.com/GC/index.php?showtopic=263041)  02 Nov 2010   Android v1.1 Release Notes
+[WP7 v2.0 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=264961)  06 Dec 2010
+[iPhone v4.2 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=264002)  17 Nov 2010
+[Android v1.1 Release Notes](http://forums.groundspeak.com/GC/index.php?showtopic=263041)  02 Nov 2010
 
 ---
