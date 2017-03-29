@@ -1,4 +1,4 @@
-# GeoToad 3.26.2 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2016 #
+# GeoToad 3.27.0 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2017 #
 
 ## Table of Contents: ##
   * [About GeoToad](#about-geotoad)

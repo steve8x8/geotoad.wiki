@@ -1,9 +1,25 @@
-version=3.26.2
+version=3.27.0*
 
-# "..." release (Dec 14, 2016) #
+# "Bell book and token" release (Mar 29, 2017) #
+
+# What's new in 3.27.0? #
+  * major code cleanup: logic expressions, dead code and comments, etc.
+  * experimental features: logbook entries, gallery image list, output condition, ...
+
+## Issues addressed: ##
+  * Issue 283, possible fix?: Use local TZ for date-only timestamps
+  * Issue 348: get country and state IDs from static list
+  * Issue 349: capitalize container size in GPX output
+  * Issue 350: changed login, token and cookies
+
+## Download location: ##
+  * https://goo.gl/h7KYFH
+
+----
+
 
 # What's new in 3.26.2? #
-  * nicknamed "..." (running out of nicknanes for now)
+  * nicknamed "..." (running out of nicknames for now)
   * last release for 2016
 
 ## Issues addressed: ##
