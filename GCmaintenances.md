@@ -34,10 +34,38 @@ _** sort order: latest first **_
 
 ### 2017 ###
 
+  * **`release-20170503.1.Release_2015`** (2017-05-03 21:00 UTC)
+  * **`release-20170501.2.Release_2007`** (2017-05-02 05:00 UTC)
+  * **`release-20170501.1.Release_2004`** (2017-05-02 00:00 UTC)
+  * **`release-20170428.2.Release_1997`** (2017-04-29 05:00 UTC)
+  * **`release-20170428.1.Release_1995`** (2017-04-28 21:00 UTC)
+  * **`feature-newLogPageLinks.Release_1991`** (2017-04-28 05:00 UTC)
+  * **`feature-newLogPageLinks.Release_1989`** (2017-04-28 00:00 UTC)
+    * [Release Notes (Website only) - April 27, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344084)
+      * _New Log page also from cache page, "Opt Out" still possible_
+  * **`release-20170425.Release_1978`**
+  * **`release-20170424.1.Release_1974`** (2017-04-25 05:00 UTC)
+  * **`feature-insights.Release_1970`** (2017-04-24 21:00 UTC)
+  * **`feature-enablenewdrafts.Release_1968`** (2017-04-24 19:30 UTC)
+    * [Release Notes (Website and Geocaching® app) - April 24, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344009)
+      * _new draft log page, makes logging from fieldnotes almost impossible_
+  * **`feature-insights.Release_1958`** (2017-04-22 00:00 UTC)
+  * **`release-20170421.1.Release_1956`**
+  * **`release-20170420.1.Release_1950`**
+  * **`release-20170419.1.Release_1947`** (2017-04-20 05:00 UTC)
+  * **`release-20170418.Release_1941`** (2017-04-19 21:00 UTC)
+  * **`release-20170411.1.Release_1927`**
+  * **`release-20170410.2.Release_1916`**
+    * [Release Notes (Website only) - April 10, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=343784)
+      * _"Send to Garmin" for PM only_
+  * **`release-20170407.1.Release_1901`**
+  * **`release-20170405.Release_1896`**
+  * **`release-20170404.Release_1891`**
+  * **`release-20170331.1.Release_1872`**
   * **`feature-userwaypoints.Release_1849`** (2017-03-24 21:00 UTC)
     * [Release Notes (Website only) - March 24, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=343546)
       * _yellow dot indicates "drafts"_
-  * **`release-20170323.2.Release_1842`** (shows up 2017-03-23 22:00 UTC; alternating with 1834)
+  * **`release-20170323.2.Release_1842`** (shows up first 2017-03-23 22:00 UTC; alternating with 1834)
   * **`release-20170321.1.Release_1834`** (2017-03-22 01:00 UTC)
   * **`feature-insights.Release_1817`** (2017-03-17 22:00 UTC)
   * **`feature-insights.Release_1813`** (2017-03-17 18:00 UTC)
