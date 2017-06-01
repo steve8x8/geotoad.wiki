@@ -34,6 +34,26 @@ _** sort order: latest first **_
 
 ### 2017 ###
 
+  * **`release-20170530.1.Release_2109`** (2017-05-30 19:00 UTC)
+  * **`release-20170525.1.Release_2097`** (2017-05-25 22:45 UTC)
+  * **`release-20170523.4.Release_2088`** (2017-05-24 05:00 UTC)
+  * **`release-20170523.3.Release_2087`** (2017-05-24 00:00 UTC)
+  * **`release-20170523.1.Release_2084`** (2017-05-23 21:00 UTC)
+  * **`release-20170517.2.Release_2067`** (2017-05-18 00:00 UTC)
+  * **`feature-insights.Release_2061  `** (2017-05-17 11:00 UTC, temp rolled back by 14:00?)
+  * **`release-20170516.1.Release_2059`** (2017-05-17 00:00 UTC)
+    * [Release Notes (Website only) - May 16, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344389)
+      * _new "my" (profile) design_
+  * **`release-20170515.1.Release_2050`** (2017-05-15 21:00 UTC)
+    * [Release Notes (Website only) - May 15, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344378)
+      * _upload up to 20 photos, without captions_
+  * **`feature-insights.Release_2040  `** (2017-05-13 17:00 UTC, rolled back by 21:00?)
+  * (?)
+    * [Release Notes (Website only) - May 10, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344303)
+  * **`release-20170509.1.Release_2030`** (2017-05-09 21:00 UTC)
+  * **`feature-logtypes.Release_2025  `** (2017-05-09 00:00 UTC)
+    * [Release Notes - May 8, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344276)
+      * _enforcing logging rules, timezone handling_
   * **`release-20170503.1.Release_2015`** (2017-05-03 21:00 UTC)
   * **`release-20170501.2.Release_2007`** (2017-05-02 05:00 UTC)
   * **`release-20170501.1.Release_2004`** (2017-05-02 00:00 UTC)
@@ -694,6 +714,9 @@ _** sort order: latest first **_
 ---
 
 ### App Release Notes ###
+[Release Notes (Geocaching® app) - May 17, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344403)
+[Release Notes - May 8, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344276)
+[Release Notes (Website and Geocaching® app) - April 24, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344009)
 [Release Notes (Geocaching® app) - March 21, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=343515)
 [Release Notes (Website and Geocaching® app) - March 9, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=343337)  09 Mar 2017
 [Release Notes (Geocaching® app) - February 8, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=342994)  08 Feb 2017
