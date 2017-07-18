@@ -34,6 +34,15 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2017 ###
 
+  * **`release-20170717.1.Release_2280`** (2017-07-18 01:00)
+    * _Mary Hyde week 1 (?)_
+    * [Release Notes (Geocaching Forums)- July 17, 2017](https://forums.geocaching.com/GC/index.php?/topic/345144-release-notes-geocaching-forums-july-17-2017/)
+      * _new URL style for forum topics (old groundspeak.com style still works)_
+  * **`release-20170713.1.Release_2268`** (2017-07-13 20:00)
+  * **`release-20170712.1.Release_2264`** (2017-07-12 21:00)
+    * [Release Notes (Geocaching.com) - July 11, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=345118)
+      * _Friend league: summer souvenirs_
+  * **`release-20170710.1.Release_2258`** (2017-07-10 20:00)
   * (...)
     * [Release Notes (Website only) - July 5, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=345042)
       * _Logged-in homepage updates_
@@ -517,9 +526,9 @@ _** sort order: latest first -- all times in UTC **_
       * /seek/cache\_details.aspx?wp=${wid} page now redirects to /geocache/${wid}[_${titlestring}[?guid=${guid}]]
       * _Issue 277: due to lack of GUID in search results, printable pages mostly inaccessible_
   * (?)
-    * [Geocaching Labs: Mega-Event Caches - August 14, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314497)  
+    * [Geocaching Labs: Mega-Event Caches - August 14, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314497)
   * **`Web.Release_20130809.3`** (not before 2013-08-12/13)
-      * _not sure whether this is a reaction to [connection issues](http://forums.groundspeak.com/GC/?showtopic=314287)_
+      * _not sure whether this is a reaction to [connection issues](http://forums.groundspeak.com/GC/index?showtopic=314287)_
   * **`Web.Release_20130801.5`**
     * [Release Notes - August 2, 2013](http://forums.groundspeak.com/GC/index.php?showtopic=314020)
       * Twitter: "Check out the new clean look..."
@@ -738,6 +747,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+[Release Notes (Geocaching® app) - July 11, 2017](Release Notes (Geocaching® app) - July 11, 2017)
 [Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344929)
 [Release Notes (Geocaching® app) - June 27, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344901)
 [Release Notes (Geocaching® app) - June 8, 2017](http://forums.groundspeak.com/GC/index.php?showtopic=344662)
