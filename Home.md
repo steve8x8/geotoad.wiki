@@ -1,4 +1,4 @@
-# GeoToad - Version 3.27.0 #
+# GeoToad - Version 3.27.1 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
@@ -14,7 +14,7 @@
 ## Important News ##
   * Vitor Galvao has added [HomeBrew support](https://github.com/vitorgalvao/homebrew-geotoad)
   * For now, there is no Windows installer anymore (install Ruby >= 2.1, and use the tarball instead).
-  * Ruby <2.0 is considered obsolete and will cause warnings or even errors.
+  * Ruby < 2.0 is considered obsolete and will cause warnings or even errors.
   * TLSv1 is no longer accepted, TLSv1_2 is required.
   * It is required (for Windows users at least) to install a root certificate chain for HTTPS to work properly (see manual page).
   * Watch the [CurrentVersion wiki page](CurrentVersion) for news about releases!

@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.27.1",
+        "changes": "Changes here and there. More code cleanups. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://goo.gl/cKWyBP",
+        "published": "2017-07-19T09:00:00+00:00"
+      },
+      {
         "version": "3.27.0",
         "changes": "New login code. New and experimental features: logbook, gallery, command-line output condition. Lots of code cleanups. See Wiki:CurrentVersion for more.",
         "scope": "major release",

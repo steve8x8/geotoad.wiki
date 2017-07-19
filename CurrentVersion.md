@@ -1,8 +1,20 @@
-version=3.27.0*
+version=3.27.1
 
-# "Bell book and token" release (Mar 29, 2017) #
+# "Geocaching vacation 2017" release (Jul 19, 2017) #
+
+# What's new in 3.27.1? #
+  * Update country and state lists (as of Apr 25, 2017)
+  * Log count limit relaxed
+  * Minor stuff here and there
+
+## Download location: ##
+  * https://goo.gl/cKWyBP
+
+----
+
 
 # What's new in 3.27.0? #
+  * nicknamed "Bell book and token"
   * major code cleanup: logic expressions, dead code and comments, etc.
   * experimental features: logbook entries, gallery image list, output condition, ...
 
