@@ -11,7 +11,7 @@
     * [2012](#2012)
     * [2011](#2011)
     * [2010](#2010)
-    * [App Release Notes](#app_release_notes)
+    * [App Release Notes](#app-release-notes)
 
 ## Introduction ##
 
@@ -34,14 +34,46 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2017 ###
 
+  * **`release-20170828.4.Release_2466`** (2017-08-29 03:00)
+  * **`release-20170828.1.Release_2460`** (2017-08-29 00:00)
+  * **`release-20170825.7.Release_2456`** (2017-08-26 02:00)
+  * **`release-20170825.5.Release_2453`** (2017-08-26 01:00)
+  * **`release-20170825.3.Release_2449`** (2017-08-25 21:00)
+  * **`release-20170824.1.Release_2444`** (2017-08-24 22:00)
+  * **`feature-insightsupgrade.Release_2442`** (2017-08-24 08:00, revoked?)
+  * **`release-20170821.4.Release_2439`** (2017-08-21 23:00)
+    * [Release Notes (Website: Events Calendar) - August 17, 2017](https://forums.geocaching.com/GC/index.php?/topic/345631-release-notes-website-events-calendar-august-17-2017/)
+  * **`hotfix-20170815.Release_2416   `** (2017-08-15 23:00)
+    * [Release Notes (Website: Trackable Page) - August 15, 2017](https://forums.geocaching.com/GC/index.php?/topic/345594-release-notes-website-trackable-page-august-15-2017/)
+  * **`release-20170814.4.Release_2412`** (2017-08-14 23:00, rolled back)
+  * **`release-20170814.1.Release_2405`** (2017-08-14 19:00)
+    * [Release Notes (Website only: Header updates) - August 14, 2017](https://forums.geocaching.com/GC/index.php?/topic/345575-release-notes-website-only-header-updates-august-14-2017/)
+      * _forum reports massive issues after login_
+      * _breakage to c:geo seems to have happened here_
+  * **`feature-commonjs.Release_2403  `** (2017-08-12 02:00)
+  * **`feature-xor-929-commonjs.Release_2397`** (2017-08-11 17:00)
+  * **`feature-xor-929-commonjs.Release_2392`** (2017-08-11 00:00)
+  * **`feature-xor-929.Release_2381   `** (2017-08-10 20:03)
+  * **`release-20170802.1.Release_2355`** (2017-08-02 23:00)
+  * **`feature-insights.Release_2350  `** (2017-08-02 02:00, revoked or only partially installed?)
+  * **`release-20170731.4.Release_2346`** (2017-08-01 02:00)
+  * **`release-20170731.3.Release_2341`** (2017-07-31 20:00)
+      * _Mary Hyde week 3_
+  * **`release-20170724.2.Release_2324`** (2017-07-24 21:00)
+      * _Mary Hyde week 2_
+  * **`release-20170721.2.Release_2312`** (2017-07-22 00:00)
+  * **`release-20170719.4.Release_2300`** (2017-07-19 22:00)
+  * **`release-20170719.3.Release_2296`** (2017-07-19 21:00)
+  * **`release-20170719.2.Release_2295`** (2017-07-19 19:00)
+    * [Release Notes (Geocaching.com: Photos, Report a problem) - July 19, 2017](https://forums.geocaching.com/GC/index.php?/topic/345188-release-notes-geocachingcom-photos-report-a-problem-july-19-2017/)
   * **`release-20170717.1.Release_2280`** (2017-07-18 01:00)
-    * _Mary Hyde week 1 (?)_
+      * _Mary Hyde week 1_
     * [Release Notes (Geocaching Forums)- July 17, 2017](https://forums.geocaching.com/GC/index.php?/topic/345144-release-notes-geocaching-forums-july-17-2017/)
       * _new URL style for forum topics (old groundspeak.com style still works)_
       * _it's sufficient to use ".../topic/123456-x"_
   * **`release-20170713.1.Release_2268`** (2017-07-13 20:00)
   * **`release-20170712.1.Release_2264`** (2017-07-12 21:00)
-    * [Release Notes (Geocaching.com) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345118-release-notes-geocachingcom-friend-league-july-11-2017/)
+    * [Release Notes (Geocaching.com, Friend League) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345118-release-notes-geocachingcom-friend-league-july-11-2017/)
       * _Friend league: summer souvenirs_
   * **`release-20170710.1.Release_2258`** (2017-07-10 20:00)
   * (...)
@@ -748,7 +780,8 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
-[Release Notes (Geocaching® app) - July 11, 2017](Release Notes (Geocaching® app) - July 11, 2017)
+[Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
+[Release Notes (Geocaching® app) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345115-release-notes-geocaching%C2%AE-app-souvenirs-july-11-2017/)
 [Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](https://forums.geocaching.com/GC/index.php?/topic/344929-release-notes-geocachingcom-and-geocaching%C2%AE-app-for-ios/)
 [Release Notes (Geocaching® app) - June 27, 2017](https://forums.geocaching.com/GC/index.php?/topic/344901-release-notes-geocaching%C2%AE-app-geotours-june-27-2017/)
 [Release Notes (Geocaching® app) - June 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/344662-release-notes-geocaching%C2%AE-app-dnfs-attributes-june-8-2017/)
