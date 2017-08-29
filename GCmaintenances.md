@@ -780,76 +780,76 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
-[Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
-[Release Notes (Geocaching® app) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345115-release-notes-geocaching%C2%AE-app-souvenirs-july-11-2017/)
-[Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](https://forums.geocaching.com/GC/index.php?/topic/344929-release-notes-geocachingcom-and-geocaching%C2%AE-app-for-ios/)
-[Release Notes (Geocaching® app) - June 27, 2017](https://forums.geocaching.com/GC/index.php?/topic/344901-release-notes-geocaching%C2%AE-app-geotours-june-27-2017/)
-[Release Notes (Geocaching® app) - June 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/344662-release-notes-geocaching%C2%AE-app-dnfs-attributes-june-8-2017/)
-[Release Notes (Geocaching® app) - May 17, 2017](https://forums.geocaching.com/GC/index.php?/topic/344403-release-notes-geocaching%C2%AE-app-may-17-2017/)
-[Release Notes - May 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/344276-release-notes-may-8-2017/)
-[Release Notes (Website and Geocaching® app) - April 24, 2017](https://forums.geocaching.com/GC/index.php?/topic/344009-release-notes-website-and-geocaching%C2%AE-app-april-24-2017/)
-[Release Notes (Geocaching® app) - March 21, 2017](https://forums.geocaching.com/GC/index.php?/topic/343515-release-notes-geocaching%C2%AE-app-march-21-2017/)
-[Release Notes (Website and Geocaching® app) - March 9, 2017](https://forums.geocaching.com/GC/index.php?/topic/343337-release-notes-website-and-geocaching%C2%AE-app-march-9-2017/)  09 Mar 2017
-[Release Notes (Geocaching® app) - February 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/342994-release-notes-geocaching%C2%AE-app-february-8-2017/)  08 Feb 2017
-[Release Notes (Geocaching® app) - January 13, 2017](https://forums.geocaching.com/GC/index.php?/topic/342697-release-notes-geocaching%C2%AE-app-january-13-2017/)  13 Jan 2017
+  * [Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
+  * [Release Notes (Geocaching® app) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345115-release-notes-geocaching%C2%AE-app-souvenirs-july-11-2017/)
+  * [Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](https://forums.geocaching.com/GC/index.php?/topic/344929-release-notes-geocachingcom-and-geocaching%C2%AE-app-for-ios/)
+  * [Release Notes (Geocaching® app) - June 27, 2017](https://forums.geocaching.com/GC/index.php?/topic/344901-release-notes-geocaching%C2%AE-app-geotours-june-27-2017/)
+  * [Release Notes (Geocaching® app) - June 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/344662-release-notes-geocaching%C2%AE-app-dnfs-attributes-june-8-2017/)
+  * [Release Notes (Geocaching® app) - May 17, 2017](https://forums.geocaching.com/GC/index.php?/topic/344403-release-notes-geocaching%C2%AE-app-may-17-2017/)
+  * [Release Notes - May 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/344276-release-notes-may-8-2017/)
+  * [Release Notes (Website and Geocaching® app) - April 24, 2017](https://forums.geocaching.com/GC/index.php?/topic/344009-release-notes-website-and-geocaching%C2%AE-app-april-24-2017/)
+  * [Release Notes (Geocaching® app) - March 21, 2017](https://forums.geocaching.com/GC/index.php?/topic/343515-release-notes-geocaching%C2%AE-app-march-21-2017/)
+  * [Release Notes (Website and Geocaching® app) - March 9, 2017](https://forums.geocaching.com/GC/index.php?/topic/343337-release-notes-website-and-geocaching%C2%AE-app-march-9-2017/)  09 Mar 2017
+  * [Release Notes (Geocaching® app) - February 8, 2017](https://forums.geocaching.com/GC/index.php?/topic/342994-release-notes-geocaching%C2%AE-app-february-8-2017/)  08 Feb 2017
+  * [Release Notes (Geocaching® app) - January 13, 2017](https://forums.geocaching.com/GC/index.php?/topic/342697-release-notes-geocaching%C2%AE-app-january-13-2017/)  13 Jan 2017
 
-[Release Notes (Geocaching® apps) July 27, 2016](https://forums.geocaching.com/GC/index.php?/topic/340477-release-notes-geocaching%C2%AE-apps-july-27-2016/)  27 Jul 2016
-[Release Notes (Website and Geocaching Classic iPhone app) - June 28, 2016](https://forums.geocaching.com/GC/index.php?/topic/339955-release-notes-website-and-geocaching-classic-iphone-app-june-28-2016/)  28 Jun 2016
-[Release Notes (Geocaching® app for Android) - June 9, 2016](https://forums.geocaching.com/GC/index.php?/topic/339622-release-notes-geocaching%C2%AE-app-for-android-june-9-2016/)  09 Jun 2016
-[Release Notes (Geocaching® app for iPhone) - June 9, 2016](https://forums.geocaching.com/GC/index.php?/topic/339621-release-notes-geocaching%C2%AE-app-for-iphone-june-9-2016/)  09 Jun 2016
+  * [Release Notes (Geocaching® apps) July 27, 2016](https://forums.geocaching.com/GC/index.php?/topic/340477-release-notes-geocaching%C2%AE-apps-july-27-2016/)  27 Jul 2016
+  * [Release Notes (Website and Geocaching Classic iPhone app) - June 28, 2016](https://forums.geocaching.com/GC/index.php?/topic/339955-release-notes-website-and-geocaching-classic-iphone-app-june-28-2016/)  28 Jun 2016
+  * [Release Notes (Geocaching® app for Android) - June 9, 2016](https://forums.geocaching.com/GC/index.php?/topic/339622-release-notes-geocaching%C2%AE-app-for-android-june-9-2016/)  09 Jun 2016
+  * [Release Notes (Geocaching® app for iPhone) - June 9, 2016](https://forums.geocaching.com/GC/index.php?/topic/339621-release-notes-geocaching%C2%AE-app-for-iphone-june-9-2016/)  09 Jun 2016
 
-[Geocaching Intro App for iPhone 2.6.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/327516-geocaching-intro-app-for-iphone-261-release-notes/)  31 Oct 2014
-[Release Notes - Geocaching Intro App for iPhone and Android](https://forums.geocaching.com/GC/index.php?/topic/327066-release-notes-geocaching-intro-app-for-iphone-and-android/)  16 Oct 2014
-[Geocaching Intro app for iPhone 2.5 and Android 2.1](https://forums.geocaching.com/GC/index.php?/topic/325302-geocaching-intro-app-for-iphone-25-and-android-21/)  19 Aug 2014
-[Geocaching Intro App for Android 2.0](https://forums.geocaching.com/GC/index.php?/topic/323170-geocaching-intro-app-for-android-20/)  10 Jun 2014
-[Geocaching for iPhone 6.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/321851-geocaching-for-iphone-62-release-notes/)  28 Apr 2014
-[Geocaching for Android 3.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/320265-geocaching-for-android-331-release-notes/)  04 Mar 2014
-[Geocaching for Android 3.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/319706-geocaching-for-android-33-release-notes/)  11 Feb 2014
-[Geocaching for Android  3.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/318658-geocaching-for-android-32-release-notes/)  07 Jan 2014
+  * [Geocaching Intro App for iPhone 2.6.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/327516-geocaching-intro-app-for-iphone-261-release-notes/)  31 Oct 2014
+  * [Release Notes - Geocaching Intro App for iPhone and Android](https://forums.geocaching.com/GC/index.php?/topic/327066-release-notes-geocaching-intro-app-for-iphone-and-android/)  16 Oct 2014
+  * [Geocaching Intro app for iPhone 2.5 and Android 2.1](https://forums.geocaching.com/GC/index.php?/topic/325302-geocaching-intro-app-for-iphone-25-and-android-21/)  19 Aug 2014
+  * [Geocaching Intro App for Android 2.0](https://forums.geocaching.com/GC/index.php?/topic/323170-geocaching-intro-app-for-android-20/)  10 Jun 2014
+  * [Geocaching for iPhone 6.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/321851-geocaching-for-iphone-62-release-notes/)  28 Apr 2014
+  * [Geocaching for Android 3.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/320265-geocaching-for-android-331-release-notes/)  04 Mar 2014
+  * [Geocaching for Android 3.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/319706-geocaching-for-android-33-release-notes/)  11 Feb 2014
+  * [Geocaching for Android  3.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/318658-geocaching-for-android-32-release-notes/)  07 Jan 2014
 
-[Geocaching Intro App for iPhone 2.2.1](https://forums.geocaching.com/GC/index.php?/topic/317994-geocaching-intro-app-for-iphone-221/)  10 Dec 2013
-[Geocaching Intro App for iPhone 2.2](https://forums.geocaching.com/GC/index.php?/topic/317804-geocaching-intro-app-for-iphone-22/)  02 Dec 2013
-[Geocaching Intro App for iPhone 2.1](https://forums.geocaching.com/GC/index.php?/topic/316745-geocaching-intro-app-for-iphone-21/)  20 Oct 2013
-[Geocaching for Android 3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/315391-geocaching-for-android-31-release-notes/)  05 Sep 2013
-[Geocaching Intro App for iPhone](https://forums.geocaching.com/GC/index.php?/topic/315037-geocaching-intro-app-for-iphone/)  27 Aug 2013
-[Geocaching for Android 3.0.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/314413-geocaching-for-android-301-release-notes/)  12 Aug 2013
-[Geocaching for Android 3.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/314238-geocaching-for-android-30-release-notes/)  07 Aug 2013
-[Geocaching for iPhone 6.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/311796-geocaching-for-iphone-61-release-notes/)  05 Jun 2013
-[Geocaching for iPhone 6.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/310512-geocaching-for-iphone-60-release-notes/)  02 May 2013
-[Geocaching for Iphone 5.1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/308479-geocaching-for-iphone-511-release-notes/)  11 Mar 2013
-[Geocaching for Iphone 5.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/307494-geocaching-for-iphone-51-release-notes/)  14 Feb 2013
+  * [Geocaching Intro App for iPhone 2.2.1](https://forums.geocaching.com/GC/index.php?/topic/317994-geocaching-intro-app-for-iphone-221/)  10 Dec 2013
+  * [Geocaching Intro App for iPhone 2.2](https://forums.geocaching.com/GC/index.php?/topic/317804-geocaching-intro-app-for-iphone-22/)  02 Dec 2013
+  * [Geocaching Intro App for iPhone 2.1](https://forums.geocaching.com/GC/index.php?/topic/316745-geocaching-intro-app-for-iphone-21/)  20 Oct 2013
+  * [Geocaching for Android 3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/315391-geocaching-for-android-31-release-notes/)  05 Sep 2013
+  * [Geocaching Intro App for iPhone](https://forums.geocaching.com/GC/index.php?/topic/315037-geocaching-intro-app-for-iphone/)  27 Aug 2013
+  * [Geocaching for Android 3.0.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/314413-geocaching-for-android-301-release-notes/)  12 Aug 2013
+  * [Geocaching for Android 3.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/314238-geocaching-for-android-30-release-notes/)  07 Aug 2013
+  * [Geocaching for iPhone 6.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/311796-geocaching-for-iphone-61-release-notes/)  05 Jun 2013
+  * [Geocaching for iPhone 6.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/310512-geocaching-for-iphone-60-release-notes/)  02 May 2013
+  * [Geocaching for Iphone 5.1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/308479-geocaching-for-iphone-511-release-notes/)  11 Mar 2013
+  * [Geocaching for Iphone 5.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/307494-geocaching-for-iphone-51-release-notes/)  14 Feb 2013
 
-[Geocaching for Android  2.5.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/304625-geocaching-for-android-252-release-notes/)  27 Nov 2012
-[Geocaching for Android  2.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/303370-geocaching-for-android-25-release-notes/)  24 Oct 2012
-[Geocaching for Iphone 5.0.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/301864-geocaching-for-iphone-501-release-notes/)  18 Sep 2012
-[Geocaching for Iphone 5.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/300322-geocaching-for-iphone-50-release-notes/)  17 Aug 2012
-[Geocaching Intro for iPhone v1.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/295719-geocaching-intro-for-iphone-v131-release-notes/)  16 May 2012
-[Android v2.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/292278-android-v231-release-notes/)  15 Mar 2012
-[Android v2.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/291226-android-v23-release-notes/)  27 Feb 2012
+  * [Geocaching for Android  2.5.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/304625-geocaching-for-android-252-release-notes/)  27 Nov 2012
+  * [Geocaching for Android  2.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/303370-geocaching-for-android-25-release-notes/)  24 Oct 2012
+  * [Geocaching for Iphone 5.0.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/301864-geocaching-for-iphone-501-release-notes/)  18 Sep 2012
+  * [Geocaching for Iphone 5.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/300322-geocaching-for-iphone-50-release-notes/)  17 Aug 2012
+  * [Geocaching Intro for iPhone v1.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/295719-geocaching-intro-for-iphone-v131-release-notes/)  16 May 2012
+  * [Android v2.3.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/292278-android-v231-release-notes/)  15 Mar 2012
+  * [Android v2.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/291226-android-v23-release-notes/)  27 Feb 2012
 
-[Android v2.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/287102-android-v22-release-notes/)  15 Dec 2011
-[iPhone v4.5.9 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/287047-iphone-v459-release-notes/)  14 Dec 2011
-[Windows Phone 7 v2.5 Release](https://forums.geocaching.com/GC/index.php?/topic/286950-windows-phone-7-v25-release/)  12 Dec 2011
-[Windows Phone 7 v2.4 Release](https://forums.geocaching.com/GC/index.php?/topic/286431-windows-phone-7-v24-release/)  02 Dec 2011
-[Android v2.1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/283642-android-v211-release-notes/)  14 Oct 2011
-[Android v2.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/282730-android-v21-release-notes/)  27 Sep 2011
-[iPhone v4.5.6 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/282472-iphone-v456-release-notes/)  22 Sep 2011
-[Windows Phone 7 v2.3 Release](https://forums.geocaching.com/GC/index.php?/topic/281220-windows-phone-7-v23-release/)  30 Aug 2011
-[Android v2.0.6 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280687-android-v206-release-notes/)  22 Aug 2011
-[iPhone v4.5.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280486-iphone-v455-release-notes/)  19 Aug 2011
-[Android v2.0.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280371-android-v205-release-notes/)  18 Aug 2011
-[iPhone v4.5.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/279894-iphone-v452-release-notes/)  11 Aug 2011
-[Android v2.0.4 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/279654-android-v204-release-notes/)  08 Aug 2011
-[iPhone v4.5.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/277833-iphone-v451-release-notes/)  11 Jul 2011
-[iPhone v4.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/277444-iphone-v45-release-notes/)  05 Jul 2011
-[Android v2.0.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/276520-android-v203-release-notes/)  21 Jun 2011
-[Android v2.0.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/276270-android-v202-release-notes/)  17 Jun 2011
-[Android v2.01 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/275419-android-v201-release-notes/)  03 Jun 2011
-[Android v2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/274429-android-v2-release-notes/)  18 May 2011
-[Windows Phone 7 v2.2 Release](https://forums.geocaching.com/GC/index.php?/topic/271443-windows-phone-7-v22-release/)  01 Apr 2011
+  * [Android v2.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/287102-android-v22-release-notes/)  15 Dec 2011
+  * [iPhone v4.5.9 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/287047-iphone-v459-release-notes/)  14 Dec 2011
+  * [Windows Phone 7 v2.5 Release](https://forums.geocaching.com/GC/index.php?/topic/286950-windows-phone-7-v25-release/)  12 Dec 2011
+  * [Windows Phone 7 v2.4 Release](https://forums.geocaching.com/GC/index.php?/topic/286431-windows-phone-7-v24-release/)  02 Dec 2011
+  * [Android v2.1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/283642-android-v211-release-notes/)  14 Oct 2011
+  * [Android v2.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/282730-android-v21-release-notes/)  27 Sep 2011
+  * [iPhone v4.5.6 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/282472-iphone-v456-release-notes/)  22 Sep 2011
+  * [Windows Phone 7 v2.3 Release](https://forums.geocaching.com/GC/index.php?/topic/281220-windows-phone-7-v23-release/)  30 Aug 2011
+  * [Android v2.0.6 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280687-android-v206-release-notes/)  22 Aug 2011
+  * [iPhone v4.5.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280486-iphone-v455-release-notes/)  19 Aug 2011
+  * [Android v2.0.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/280371-android-v205-release-notes/)  18 Aug 2011
+  * [iPhone v4.5.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/279894-iphone-v452-release-notes/)  11 Aug 2011
+  * [Android v2.0.4 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/279654-android-v204-release-notes/)  08 Aug 2011
+  * [iPhone v4.5.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/277833-iphone-v451-release-notes/)  11 Jul 2011
+  * [iPhone v4.5 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/277444-iphone-v45-release-notes/)  05 Jul 2011
+  * [Android v2.0.3 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/276520-android-v203-release-notes/)  21 Jun 2011
+  * [Android v2.0.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/276270-android-v202-release-notes/)  17 Jun 2011
+  * [Android v2.01 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/275419-android-v201-release-notes/)  03 Jun 2011
+  * [Android v2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/274429-android-v2-release-notes/)  18 May 2011
+  * [Windows Phone 7 v2.2 Release](https://forums.geocaching.com/GC/index.php?/topic/271443-windows-phone-7-v22-release/)  01 Apr 2011
 
-[WP7 v2.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/264961-wp7-v20-release-notes/)  06 Dec 2010
-[iPhone v4.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/264002-iphone-v42-release-notes/)  17 Nov 2010
-[Android v1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/263041-android-v11-release-notes/)  02 Nov 2010
+  * [WP7 v2.0 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/264961-wp7-v20-release-notes/)  06 Dec 2010
+  * [iPhone v4.2 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/264002-iphone-v42-release-notes/)  17 Nov 2010
+  * [Android v1.1 Release Notes](https://forums.geocaching.com/GC/index.php?/topic/263041-android-v11-release-notes/)  02 Nov 2010
 
 ---
