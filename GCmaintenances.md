@@ -30,10 +30,35 @@ See also [Release Notes in Geocaching Forums](https://forums.geocaching.com/GC/i
 
 _** sort order: latest first -- all times in UTC **_
 
-**List may be incomplete as versions often get replaced/bugfixed very quickly!**
+**List is incomplete as versions often get replaced/bugfixed very quickly!**
 
 ### 2017 ###
 
+  * **`release-20170928.1.Release_2595`** (2017-09-28 23:00)
+  * **`release-20170921.1.Release_2577`** (2017-09-21 18:00)
+    * [Release Notes (Website: Dashboard activity feed) - September 21, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/346050-release-notes-website-dashboard-activity-feed-september-21-2017/)
+  * **`release-20170918.2.Release_2562`** (2017-09-18 19:00)
+  * **`release-20170911.1.Release_2541`** (2017-09-11 17:00)
+  * **`release-20170908.1.Release_2533`** (2017-09-09 00:00)
+  * **`hotfix-buildersvc.Release_2532 `** (2017-09-08 23:00)
+  * **`feature-buildersvc.Release_2523`** (2017-09-08 17:00 - 2nd rollout, rolled back to 2521)
+  * **`release-20170905.2.Release_2521`** (2017-09-07 21:00 - 2nd rollout)
+  * **`release-20170901.3.Release_2507`** (2017-09-07 01:00 - rollback!)
+  * **`release-20170906.1.Release_2526`** (2017-09-07 00:00)
+  * **`feature-buildersvc.Release_2523`** (2017-09-05 22:00)
+  * **`release-20170905.2.Release_2521`** (2017-09-05 20:00)
+    * [Release Notes (Updated Geocache Hiding Guidelines)](https://forums.geocaching.com/GC/index.php?/topic/345902-release-notes-updated-geocache-hiding-guidelines/)
+  * **`release-20170901.3.Release_2507`** (2017-09-01 23:00)
+  * **`release-20170901.2.Release_2504`** (2017-09-01 22:00)
+  * **`release-20170831.8.Release_2499`** (2017-09-01 03:00)
+  * **`release-20170831.7.Release_2497`** (2017-09-01 01:00)
+  * **`release-20170831.3.Release_2490`** (2017-08-31 19:00)
+  * **`release-20170830.1.Release_2482`** (2017-08-30 23:00)
+  * **`feature-acctv6.Release_2481    `** (2017-08-30 18:00)
+  * **`feature-acctv6.Release_2480    `** (2017-08-30 17:00)
+  * **`feature-acctv6.Release_2475    `** (2017-08-30 02:00)
+  * **`release-20170829.4.Release_2474`** (2017-08-30 01:00)
+  * **`release-20170829.1.Release_2470`** (2017-08-30 00:00)
   * **`release-20170828.4.Release_2466`** (2017-08-29 03:00)
   * **`release-20170828.1.Release_2460`** (2017-08-29 00:00)
   * **`release-20170825.7.Release_2456`** (2017-08-26 02:00)
