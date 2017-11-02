@@ -34,9 +34,30 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2017 ###
 
+  * **`release-20171101.1.Release_2739`** (2017-11-01 22:00)
+  * **`release-20171031.1.Release_2736`** (2017-10-31 19:00)
+    * [Release Notes (Website: Message Center) - October 30, 2017](https://forums.geocaching.com/GC/index.php?/topic/346440-release-notes-website-message-center-october-30-2017/)
+  * **`release-20171025.2.Release_2716`** (2017-10-26 00:00)
+  * **`release-20171024.2.Release_2707`** (2017-10-24 23:00)
+  * **`release-20171020.1.Release_2691`** (2017-10-20 21:00)
+  * **`release-20171019.2.Release_2685`** (2017-10-19 20:00)
+    * [Release Notes (Website: Solution Checker) - October 19, 2017](https://forums.geocaching.com/GC/index.php?/topic/346313-release-notes-website-solution-checker-october-19-2017/)
+  * **`release-20171016.4.Release_2670`** (2017-10-17 04:00)
+  * **`release-20171016.2.Release_2666`** (2017-10-17 03:00)
+  * **`feature-refactorinsights.Release_2665`** (2017-10-17 02:00)
+  * **`release-20171016.1.Release_2662`** (2017-10-16 18:00)
+  * **`release-20171012.1.Release_2653`** (2017-10-12 23:00)
+  * **`release-20171010.1.Release_2643`** (2017-10-11 00:00)
+  * **`release-20171010.Release_2639  `** (2017-10-10 23:00)
+  * **`release-20171004.3.Release_2627`** (2017-10-04 22:00)
+  * **`release-20171004.2.Release_2621`** (2017-10-04 21:00)
+  * **`release-20171003.3.Release_2614`** (2017-10-04 01:00)
+  * **`release-20171003.1.Release_2609`** (2017-10-03 21:00)
+  * **`release-20171002.3.Release_2603`** (2017-10-02 22:00)
+  * **`release-20171002.1.Release_2599`** (2017.10.02 19:00)
   * **`release-20170928.1.Release_2595`** (2017-09-28 23:00)
   * **`release-20170921.1.Release_2577`** (2017-09-21 18:00)
-    * [Release Notes (Website: Dashboard activity feed) - September 21, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/346050-release-notes-website-dashboard-activity-feed-september-21-2017/)
+    * [Release Notes (Website: Dashboard activity feed) - September 21, 2017](https://forums.geocaching.com/GC/index.php?/topic/346050-release-notes-website-dashboard-activity-feed-september-21-2017/)
   * **`release-20170918.2.Release_2562`** (2017-09-18 19:00)
   * **`release-20170911.1.Release_2541`** (2017-09-11 17:00)
   * **`release-20170908.1.Release_2533`** (2017-09-09 00:00)
@@ -805,6 +826,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Geocaching® app: Updated onboarding) - October 2, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/346163-release-notes-geocaching%C2%AE-app-updated-onboarding-october-2-2017/)
   * [Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
   * [Release Notes (Geocaching® app) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345115-release-notes-geocaching%C2%AE-app-souvenirs-july-11-2017/)
   * [Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](https://forums.geocaching.com/GC/index.php?/topic/344929-release-notes-geocachingcom-and-geocaching%C2%AE-app-for-ios/)
