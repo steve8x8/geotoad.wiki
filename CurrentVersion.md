@@ -1,8 +1,25 @@
-version=3.27.1
+version=3.27.2
 
-# "Geocaching vacation 2017" release (Jul 19, 2017) #
+
+# "Santa Wishlist 2017" release (Dec 18, 2017) #
+
+
+# What's new in 3.27.2? #
+  * Improved --conditionWP (command line option) handling, catch syntax errors
+  * Fixed handling of image "alt" tags
+  * Convert new icons
+  * Issue 352: Untangle nested hyperlinks
+  * Issue 354 quick-fix: case-sensitivity in cache type detection
+  * Minor stuff here and there
+
+## Download location: ##
+  * https://goo.gl/6oqzdt
+
+----
+
 
 # What's new in 3.27.1? #
+  * nicknamed "Geocaching vacation 2017"
   * Update country and state lists (as of Apr 25, 2017)
   * Log count limit relaxed
   * Minor stuff here and there
