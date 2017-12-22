@@ -34,6 +34,25 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2017 ###
 
+  * **`release-20171220.1.Release_2949`** (2017-12-21 01:00)
+  * **`release-20171220.2.Release_2950`** (2017-12-20 19:00)
+  * **`release-20171218.1.Release_2940`** (2017-12-18 23:00)
+  * **`release-20171215.2.Release_2925`** (2017-12-15 22:00)
+  * **`release-20171212.1.Release_2902`** (2017-12-15 20:00)
+  * **`release-20171215.1.Release_2922`** (2017-12-15 19:00)
+   * _Issue 354_
+  * **`release-20171212.1.Release_2902`** (2017-12-12 19:00)
+  * **`release-20171211.4.Release_2898`** (2017-12-11 23:00)
+  * **`release-20171211.1.Release_2895`** (2017-12-11 20:00)
+    * [Release Notes (Website: Profile & Dashboard) - December 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/346800-release-notes-website-profile-dashboard-december-11-2017/)
+  * **`release-20171207.1.Release_2880`** (2017-12-07 20:00)
+  * **`release-20171206.4.Release_2877`** (2017-12-07 02:00)
+  * **`release-20171206.1.Release_2868`** (2017-12-06 19:00)
+  * **`release-20171205.4.Release_2865`** (2017-12-06 05:00)
+  * **`release-20171205.3.Release_2862`** (2017-12-06 01:00)
+  * **`release-20171205.1.Release_2857`** (2017-12-05 21:00)
+    * [Release Notes (Website: Edit Cache Listing page) - December 5, 2017](https://forums.geocaching.com/GC/index.php?/topic/346756-release-notes-website-edit-cache-listing-page-december-5-2017/)
+  * **`release-20171204.2.Release_2850`** (2017-12-04 23:00)
   * **`release-20171130.1.Release_2833`** (2017-11-30 23:00)
   * **`release-20171121.1.Release_2807`** (2017-11-21 23:00)
     * [Release Notes (Website: Dashboard, owner maintenance tool) - November 21, 2017](https://forums.geocaching.com/GC/index.php?/topic/346655-release-notes-website-dashboard-owner-maintenance-tool-november-21-2017/)
@@ -837,8 +856,10 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
-  * [Release Notes (Geocaching® app: Updated onboarding) - October 2, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/346163-release-notes-geocaching%C2%AE-app-updated-onboarding-october-2-2017/)
-  * [Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017 ](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
+  * [Release Notes (Geocaching® app) - December 20, 2017](https://forums.geocaching.com/GC/index.php?/topic/346869-release-notes-geocaching%C2%AE-app-december-20-2017/)
+  * [Release Notes (Geocaching® app) - December 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/346798-release-notes-geocaching%C2%AE-app-december-11-2017/)
+  * [Release Notes (Geocaching® app: Updated onboarding) - October 2, 2017](https://forums.geocaching.com/GC/index.php?/topic/346163-release-notes-geocaching%C2%AE-app-updated-onboarding-october-2-2017/)
+  * [Release Notes (Geocaching® app: Android solved coords on map, iOS bug fixes) - August 7, 2017](https://forums.geocaching.com/GC/index.php?/topic/345478-release-notes-geocaching%C2%AE-app-android-solved-coords-on-map-ios-bug-fixes-august-7-2017/)
   * [Release Notes (Geocaching® app) - July 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/345115-release-notes-geocaching%C2%AE-app-souvenirs-july-11-2017/)
   * [Release Notes (Geocaching.com and Geocaching® app for iOS) - June 29, 2017](https://forums.geocaching.com/GC/index.php?/topic/344929-release-notes-geocachingcom-and-geocaching%C2%AE-app-for-ios/)
   * [Release Notes (Geocaching® app) - June 27, 2017](https://forums.geocaching.com/GC/index.php?/topic/344901-release-notes-geocaching%C2%AE-app-geotours-june-27-2017/)
