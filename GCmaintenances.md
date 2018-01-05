@@ -3,6 +3,7 @@
 ## Table of Contents: ##
   * [Introduction](#introduction)
   * [Details](#details)
+    * [2018](#2018)
     * [2017](#2017)
     * [2016](#2016)
     * [2015](#2015)
@@ -32,9 +33,13 @@ _** sort order: latest first -- all times in UTC **_
 
 **List is incomplete as versions often get replaced/bugfixed very quickly!**
 
+### 2018 ###
+
+  * **`release-20180102.2.Release_2978`** (2018-01-03 01:00)
+
 ### 2017 ###
 
-  * **`release-20171220.1.Release_2949`** (2017-12-21 01:00)
+  * **`release-20171220.1.Release_2949`** (2017-12-21 01:00) (in this order!)
   * **`release-20171220.2.Release_2950`** (2017-12-20 19:00)
   * **`release-20171218.1.Release_2940`** (2017-12-18 23:00)
   * **`release-20171215.2.Release_2925`** (2017-12-15 22:00)
