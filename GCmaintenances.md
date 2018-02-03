@@ -35,6 +35,24 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180202.2.Release_3165`** (2018-02-03 00:00)
+  * **`release-20180202.1.Release_3159`** (2018-02-02 19:00)
+  * **`release-20180126.1.Release_3119`** (2018-02-02 01:00) (rollback)
+  * **`feature-redis.Release_3154     `** (2018-02-02 00:00)
+  * **`release-20180126.1.Release_3119`** (2018-01-26 22:00)
+  * **`release-20180125.2.Release_3112`** (2018-01-25 23:00)
+  * **`release-20180125.1.Release_3110`** (2018-01-25 22:00)
+  * **`feature-timepublish.Release_3094`** (2018-01-25 04:00)
+  * **`feature-timepublish.Release_3087`** (2018-01-25 01:00)
+  * **`release-20180124.2.Release_3086`** (2018-01-25 00:00)
+  * **`release-20180124.1.Release_3080`** (2018-01-24 20:00)
+    * [Release Notes (Website: Copy Lists) - January 24, 2018](https://forums.geocaching.com/GC/index.php?/topic/347190-release-notes-website-copy-lists-january-24-2018/)
+  * **`release-20180123.1.Release_3071`** (2018-01-23 19:00)
+  * **`release-20180122.2.Release_3066`** (2018-01-23 01:00)
+  * **`release-20180122.1.Release_3060`** (2018-01-23 00:00)
+  * **`release-20180111.1.Release_3017`** (2018-01-11 18:00)
+  * **`release-20180110.2.Release_3011`** (2018-01-10 19:00)
+  * **`release-20180108.1.Release_3000`** (2018-01-08 23:00)
   * **`release-20180102.2.Release_2978`** (2018-01-03 01:00)
 
 ### 2017 ###
@@ -861,6 +879,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Geocaching® app) - January 22, 2018](https://forums.geocaching.com/GC/index.php?/topic/347171-release-notes-geocaching%C2%AE-app-january-22-2018/)
   * [Release Notes (Geocaching® app) - December 20, 2017](https://forums.geocaching.com/GC/index.php?/topic/346869-release-notes-geocaching%C2%AE-app-december-20-2017/)
   * [Release Notes (Geocaching® app) - December 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/346798-release-notes-geocaching%C2%AE-app-december-11-2017/)
   * [Release Notes (Geocaching® app: Updated onboarding) - October 2, 2017](https://forums.geocaching.com/GC/index.php?/topic/346163-release-notes-geocaching%C2%AE-app-updated-onboarding-october-2-2017/)
