@@ -35,8 +35,17 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180222.1.Release_3249`** (2018-02-22 23:00)
+  * **`release-20180216.1.Release_3233`** (2018-02-16 20:00)
+  * **`release-20180215.3.Release_3227`** (2018-02-16 01:00)
+  * **`release-20180215.2.Release_3222`** (2018-02-15 19:00)
+  * **`release-20180214.2.Release_3218`** (2018-02-15 00:00)
+  * **`release-20180208.2.Release_3192`** (2018-02-09 00:00)
+  * **`feature-redis.Release_3185     `** (2018-02-08 17:00)
+  * **`release-20180207.1.Release_3181`** (2018-02-08 01:00)
   * **`release-20180202.2.Release_3165`** (2018-02-03 00:00)
   * **`release-20180202.1.Release_3159`** (2018-02-02 19:00)
+    * _yet another Additional Waypoints table redesign_
   * **`release-20180126.1.Release_3119`** (2018-02-02 01:00) (rollback)
   * **`feature-redis.Release_3154     `** (2018-02-02 00:00)
   * **`release-20180126.1.Release_3119`** (2018-01-26 22:00)
@@ -53,6 +62,7 @@ _** sort order: latest first -- all times in UTC **_
   * **`release-20180111.1.Release_3017`** (2018-01-11 18:00)
   * **`release-20180110.2.Release_3011`** (2018-01-10 19:00)
   * **`release-20180108.1.Release_3000`** (2018-01-08 23:00)
+    * _between Jan 4 (2978) and Jan 11 (3011), Additional Waypoints table was redesigned - Issue #356_
   * **`release-20180102.2.Release_2978`** (2018-01-03 01:00)
 
 ### 2017 ###
