@@ -1,4 +1,4 @@
-# GeoToad 3.27.2 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2017 #
+# GeoToad 3.28.0 by Thomas Stromberg and The GeoToad Project (c) 2002 - 2017 #
 
 ## Table of Contents: ##
   * [About GeoToad](#about-geotoad)
@@ -38,7 +38,7 @@ You will then see a screen that looks similar to this:
 ```
 
 ==============================================================================
-:::                // GeoToad 3.27.2 Text User Interface //                :::
+:::                // GeoToad 3.28.0 Text User Interface //                :::
 ==============================================================================
 (1)  GC.com login [REQUIRED         ] | (2)  search type          [location  ]
 (3)  location     [Dead Sea         ] | (4)  distance maximum (km)  [      25]

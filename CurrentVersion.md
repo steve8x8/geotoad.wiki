@@ -1,10 +1,22 @@
-version=3.27.2
+version=3.28.0
 
+# "2018.0" release (Mar 06, 2018) #
 
-# "Santa Wishlist 2017" release (Dec 18, 2017) #
+## Issues addressed: ##
+  * Issue 352: Clickable links, again
+  * Issue 355: Detect page count changes while running multi-page query
+  * Issue 356: Waypoint table format changes in early 2018
+  * Unreported: Attributes no longer detected after 2018-03-05 webpage changes
+  * Minor stuff here and there
+
+## Download location: ##
+  * https://goo.gl/LvX58t
+
+----
 
 
 # What's new in 3.27.2? #
+  * nicknamed "Santa Wishlist 2017"
   * Improved --conditionWP (command line option) handling, catch syntax errors
   * Fixed handling of image "alt" tags
   * Convert new icons

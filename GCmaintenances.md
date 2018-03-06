@@ -35,6 +35,11 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180305.1.Release_3285`** (2018-03-05 22:00)
+    * [Release Notes (Website: Attributes) - March 5, 2018](https://forums.geocaching.com/GC/index.php?/topic/347592-release-notes-website-attributes-march-5-2018/)
+      * _attribute icons are now .png_
+  * **`release-20180301.4.Release_3278`** (2018-03-02 01:00)
+  * **`release-20180301.2.Release_3273`** (2018-03-01 21:00)
   * **`release-20180222.1.Release_3249`** (2018-02-22 23:00)
   * **`release-20180216.1.Release_3233`** (2018-02-16 20:00)
   * **`release-20180215.3.Release_3227`** (2018-02-16 01:00)

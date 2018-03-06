@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.28.0",
+        "changes": "Some issues addressed. Restore functionality after website changes. See Wiki:CurrentVersion for more.",
+        "scope": "major release",
+        "state": "mature",
+        "download": "https://goo.gl/LvX58t",
+        "published": "2018-03-06T19:00:00+00:00"
+      },
+      {
         "version": "3.27.2",
         "changes": "Changes here and there. A few issues addressed. See Wiki:CurrentVersion for more.",
         "scope": "minor release",
