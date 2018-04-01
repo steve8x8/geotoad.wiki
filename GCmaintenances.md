@@ -35,6 +35,16 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180330.1.Release_3349`** (2018-03-30 23:00)
+  * **`release-20170327.2.Release_3344`** (2018-03-27 20:00)
+  * **`release-20180327.1.Release_3341`** (2018-03-27 19:00)
+  * **`release-20180326.4.Release_3338`** (2018-03-27 00:00)
+  * **`release-20180326.3.Release_3335`** (2018-03-26 21:00)
+  * **`release-20180319.1.Release_3322`** (2018-03-19 18:00)
+  * **`release-20180316.1.Release_3316`** (2018-03-16 17:00)
+  * **`release-20180308.1.Release_3293`** (2018-03-08 19:00)
+    * [Release Notes (Website: Create and Map Lists) - March 8, 2018](https://forums.geocaching.com/GC/index.php?/topic/347616-release-notes-website-create-and-map-lists-march-8-2018/)
+  * **`release-20180306.1.Release_3289`** (2018-03-07 00:00)
   * **`release-20180305.1.Release_3285`** (2018-03-05 22:00)
     * [Release Notes (Website: Attributes) - March 5, 2018](https://forums.geocaching.com/GC/index.php?/topic/347592-release-notes-website-attributes-march-5-2018/)
       * _attribute icons are now .png_
