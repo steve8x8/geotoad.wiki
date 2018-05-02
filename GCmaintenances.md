@@ -35,6 +35,24 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180430.3.Release_3420`** (2018-04-30 22:00)
+  * **`release-20180427.1.Release_3409`** (2018-04-30 21:00) (rollback)
+  * **`release-20180430.2.Release_3418`** (2018-04-30 20:00) (reverted)
+  * **`release-20180427.1.Release_3409`** (2018-04-27 18:00)
+  * **`release-20180424.2.Release_3399`** (2018-04-24 19:00)
+  * **`release-20180419.1.Release_3387`** (2018-04-20 00:00)
+    * [New details page (app only?)](https://twitter.com/GoGeocaching/status/987086648440737792)
+  * **`release-20180417.1.Release_3382`** (2018-04-17 16:00)
+  * **`release-20180412.2.Release_3379`** (2018-04-13 00:00)
+  * **`release-20180411.2.Release_3376`** (2018-04-11 19:00)
+  * **`release-20180410.1.Release_3371`** (2018-04-10 18:00)
+    * [Release Notes (Website: Solution Checker) - April 10, 2018](https://forums.geocaching.com/GC/index.php?/topic/348009-release-notes-website-solution-checker-april-10-2018/)
+  * **`release-20180409.4.Release_3368`** (2018-04-09 23:00)
+  * **`release-20180409.1.Release_3362`** (2018-04-09 18:00)
+  * (?)
+    * ["technical problems" - 2018-04-08 16:03-18:41](https://twitter.com/GoGeocaching/status/983039982121209857)
+    * ["working on fixing" an issue with planetarypursuit scores - 2018-04-04 19:41](https://twitter.com/GoGeocaching/status/980947846622056448)
+    * ["technical difficulties" - 2018-04-02 14:53-22:02](https://twitter.com/GoGeocaching/status/980820419887357954)
   * **`release-20180330.1.Release_3349`** (2018-03-30 23:00)
   * **`release-20170327.2.Release_3344`** (2018-03-27 20:00)
   * **`release-20180327.1.Release_3341`** (2018-03-27 19:00)
@@ -904,6 +922,8 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Geocaching® app) - April 30, 2018](https://forums.geocaching.com/GC/index.php?/topic/348257-release-notes-geocaching%C2%AE-app-april-30-2018/)
+  * [Release Notes (Geocaching® app) - April 17, 2018](https://forums.geocaching.com/GC/index.php?/topic/348094-release-notes-geocaching%C2%AE-app-april-17-2018/)
   * [Release Notes (Geocaching® app) - January 22, 2018](https://forums.geocaching.com/GC/index.php?/topic/347171-release-notes-geocaching%C2%AE-app-january-22-2018/)
   * [Release Notes (Geocaching® app) - December 20, 2017](https://forums.geocaching.com/GC/index.php?/topic/346869-release-notes-geocaching%C2%AE-app-december-20-2017/)
   * [Release Notes (Geocaching® app) - December 11, 2017](https://forums.geocaching.com/GC/index.php?/topic/346798-release-notes-geocaching%C2%AE-app-december-11-2017/)
