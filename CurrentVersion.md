@@ -1,8 +1,19 @@
-version=3.28.0
+version=3.28.1
 
-# "2018.0" release (Mar 06, 2018) #
+# "2018.1" release (May 08, 2018) #
 
-## Issues addressed: ##
+## What's new in 3.28.1? ##
+  * Exit codes (may re-run on rc >= 8)
+  * More (detailed) HTML error codes
+  * Minor stuff (typo fixes, cleanups, etc) here and there
+
+## Download location: ##
+  * https://goo.gl/1mycP6
+
+----
+
+
+# What's new in 3.28.0? #
   * Issue 352: Clickable links, again
   * Issue 355: Detect page count changes while running multi-page query
   * Issue 356: Waypoint table format changes in early 2018
