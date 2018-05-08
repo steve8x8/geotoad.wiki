@@ -35,6 +35,11 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20180507.3.Release_3435`** (2018-05-08 00:00)
+  * **`feature-gtsouvenirs.Release_3430`** (2018-05-03 17:00)
+    * [Release Notes (Website and Geocaching® app: Maps styling) - May 3, 2018](https://forums.geocaching.com/GC/index.php?/topic/348289-release-notes-website-and-geocaching%C2%AE-app-maps-styling-may-3-2018/)
+  * **`release-20180502.2.Release_3427`** (2018-05-02 23:00)
+  * **`release-20180502.1.Release_3423`** (2018-05-02 17:00)
   * **`release-20180430.3.Release_3420`** (2018-04-30 22:00)
   * **`release-20180427.1.Release_3409`** (2018-04-30 21:00) (rollback)
   * **`release-20180430.2.Release_3418`** (2018-04-30 20:00) (reverted)
@@ -922,6 +927,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Website and Geocaching® app: Maps styling) - May 3, 2018](https://forums.geocaching.com/GC/index.php?/topic/348289-release-notes-website-and-geocaching%C2%AE-app-maps-styling-may-3-2018/)
   * [Release Notes (Geocaching® app) - April 30, 2018](https://forums.geocaching.com/GC/index.php?/topic/348257-release-notes-geocaching%C2%AE-app-april-30-2018/)
   * [Release Notes (Geocaching® app) - April 17, 2018](https://forums.geocaching.com/GC/index.php?/topic/348094-release-notes-geocaching%C2%AE-app-april-17-2018/)
   * [Release Notes (Geocaching® app) - January 22, 2018](https://forums.geocaching.com/GC/index.php?/topic/347171-release-notes-geocaching%C2%AE-app-january-22-2018/)
