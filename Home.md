@@ -1,4 +1,4 @@
-# GeoToad - Version 3.28.1 #
+# GeoToad - Version 3.28.2 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
@@ -8,8 +8,9 @@
 
 ## GeoToad now lives on GitHub. ##
   * `git clone https://github.com/steve8x8/geotoad`
-  * Google Drive downloads will stay functional as long as possible.
+  * There will be no new Google Drive downloads but the old ones will stay functional as long as possible.
   * [All versions](https://goo.gl/rZrZKB)
+  * Use https://github.com/steve8x8/geotoad/releases/
 
 ## Important News ##
   * Vitor Galvao has added [HomeBrew support](https://github.com/vitorgalvao/homebrew-geotoad)

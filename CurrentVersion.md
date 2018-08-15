@@ -1,64 +1,19 @@
-version=3.28.1
+version=3.28.2
 
-# "2018.1" release (May 08, 2018) #
+# "2018.2" release (Aug 15, 2018) #
 
-## What's new in 3.28.1? ##
-  * Exit codes (may re-run on rc >= 8)
-  * More (detailed) HTML error codes
-  * Minor stuff (typo fixes, cleanups, etc) here and there
+## What's new in 3.28.2? ##
+  * TLS 1.2 only
+  * Use signin page for login
+  * Windows build ideas (not working yet)
 
 ## Download location: ##
-  * https://goo.gl/1mycP6
+  * https://drive.google.com/open?id=1gIwtg6tiZFFPBrNjUZaL8_p_HcZFE4O-
 
 ----
 
 
-# What's new in 3.28.0? #
-  * Issue 352: Clickable links, again
-  * Issue 355: Detect page count changes while running multi-page query
-  * Issue 356: Waypoint table format changes in early 2018
-  * Unreported: Attributes no longer detected after 2018-03-05 webpage changes
-  * Minor stuff here and there
-
-## Download location: ##
-  * https://goo.gl/LvX58t
-
-----
-
-
-# What's new in 3.27.2? #
-  * nicknamed "Santa Wishlist 2017"
-  * Improved --conditionWP (command line option) handling, catch syntax errors
-  * Fixed handling of image "alt" tags
-  * Convert new icons
-  * Issue 352: Untangle nested hyperlinks
-  * Issue 354 quick-fix: case-sensitivity in cache type detection
-  * Minor stuff here and there
-
-## Download location: ##
-  * https://goo.gl/6oqzdt
-
-----
-
-
-# What's new in 3.27.1? #
-  * nicknamed "Geocaching vacation 2017"
-  * Update country and state lists (as of Apr 25, 2017)
-  * Log count limit relaxed
-  * Minor stuff here and there
-
-## Download location: ##
-  * https://goo.gl/cKWyBP
-
-----
-
-
-# What's new in 3.27.0? #
-  * nicknamed "Bell book and token"
-  * major code cleanup: logic expressions, dead code and comments, etc.
-  * experimental features: logbook entries, gallery image list, output condition, ...
-
-## Issues addressed: ##
+# What's new in 3.28.1? #
   * Issue 283, possible fix?: Use local TZ for date-only timestamps
   * Issue 348: get country and state IDs from static list
   * Issue 349: capitalize container size in GPX output
