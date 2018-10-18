@@ -35,7 +35,12 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
-
+  * **`release-20181017.1.Release_3745`** (2018-10-17 18:00)
+  * **`release-20181016.1.Release_3740`** (2018-10-17 01:00)
+    * _2018-10-13: Issue 361. Rename parameter Username -> UsernameOrEmail_
+  * **`release-20181011.2.Release_3726`** (2018-10-11 21:00)
+  * **`release-20181009.2.Release_3720`** (2018-10-09 23:00)
+  * **`release-20181009.1.Release_3717`** (2018-10-09 20:00)
   * **`release-20181001.1.Release_3711`** (2018-10-01 18:00)
   * **`release-20180926.2.Release_3707`** (2018-09-26 23:00)
   * **`release-20180924.1.Release_3700`** (2018-09-24 15:00)
