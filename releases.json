@@ -8,9 +8,17 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
-        "version": "3.28.3",
+        "version": "3.28.4",
         "changes": "Some quirks addressed, some features enhanced. See Wiki:CurrentVersion for more.",
         "scope": "minor release",
+        "state": "mature",
+        "download": "https://drive.google.com/open?id=1aTN7k4TaEhIBDSARn_3plJ2XJj9MCTBL",
+        "published": "2018-12-27T18:00:00+00:00"
+      },
+      {
+        "version": "3.28.3",
+        "changes": "Some quirks addressed, some features enhanced. Login issue resolved. Handle compressed logbooks. A few cleanups. See Wiki:CurrentVersion for more.",
+        "scope": "major bugfix",
         "state": "mature",
         "download": "https://drive.google.com/open?id=1NV6RKhouK-gkG5j4JM0g4xE5PylU6MoZ",
         "published": "2018-10-18T09:00:00+00:00"

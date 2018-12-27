@@ -1,14 +1,22 @@
-version=3.28.3
+version=3.28.4
 
-# "2018.3" release (Oct 17, 2018) #
+# "Good-bye 2018 (2018.4)" release (Dec 27, 2018) #
 
-## What's new in 3.28.3? ##
-  * Issue 357: Warn if non-standard language or date format set
-  * Issue 360: Uncompress "gzip" encoded content
-  * Allow "gzip" compression for all HTTP traffic, store uncompressed
-  * Issue 361: (Critical) Use "UsernameOrEmail" parameter for login
-  * Review lifetimes of cached files
-  * Remove unused poll stub
+## What's new in 3.28.4? ##
+  * Fix cache and trackable log counts (-M/-W options)
+
+## Download location: ##
+  * https://drive.google.com/open?id=1aTN7k4TaEhIBDSARn_3plJ2XJj9MCTBL
+
+----
+
+
+# What's new in 3.28.3? #
+  * Issue 283, possible fix?: Use local TZ for date-only timestamps
+  * Issue 348: get country and state IDs from static list
+  * Issue 349: capitalize container size in GPX output
+  * Issue 350: changed login, token and cookies
+
 
 ## Download location: ##
   * https://drive.google.com/open?id=1NV6RKhouK-gkG5j4JM0g4xE5PylU6MoZ
