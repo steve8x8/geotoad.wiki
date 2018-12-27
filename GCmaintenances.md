@@ -35,9 +35,28 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2018 ###
 
+  * **`release-20181219.1.Release_3830`** (2018-12-19 23:00)
+  * **`release-20181217.1.Release_3826`** (2018-12-17 20:00)
+  * **`release-20181206.1.Release_3823`** (2018-12-06 21:00)
+  * **`release-20181204.1.Release_3820`** (2018-12-04 17:00)
+  * **`release-20181129.2.Release_3815`** (2018-11-29 21:00)
+  * **`release-20181113.2.Release_3790`** (2018-11-14 00:00)
+  * **`release-20181113.1.Release_3787`** (2018-11-13 21:00)
+  * **`release-20181108.2.Release_3773`** (2018-11-08 22:00)
+    * [Release Notes (Website: User profiles) - November 8, 2018](https://forums.geocaching.com/GC/index.php?/topic/350446-release-notes-website-user-profiles-november-8-2018/)
+  * **`release-20181105.1.Release_3766`** (2018-11-07 01:00, rollback)
+  * **`release-20181106.1.Release_3767`** (2018-11-07 00:00)
+  * **`release-20181105.1.Release_3766`** (2018-11-05 21:00)
+  * **`release-20181031.1.Release_3762`** (2018-10-31 23:00)
+  * **`release-20181026.1.Release_3755`** (2018-10-30 22:00, rollback)
+  * **`release-20181030.1.Release_3760`** (2018-11-30 21:00)
+  * **`release-20181026.1.Release_3755`** (2018-11-26 17:00)
+  * **`release-20181023.3.Release_3752`** (2018-10-24 17:00)
+  * **`release-20181023.1.Release_3750`** (2018-10-23 20:00)
+    * 2018-10-21 ~noon PDT (19:00): [technical issues](https://twitter.com/GoGeocaching/status/1054088906621308929)
   * **`release-20181017.1.Release_3745`** (2018-10-17 18:00)
   * **`release-20181016.1.Release_3740`** (2018-10-17 01:00)
-    * _2018-10-13: Issue 361. Rename parameter Username -> UsernameOrEmail_
+    * _2018-10-13: Issue 361: Rename parameter Username -> UsernameOrEmail_
   * **`release-20181011.2.Release_3726`** (2018-10-11 21:00)
   * **`release-20181009.2.Release_3720`** (2018-10-09 23:00)
   * **`release-20181009.1.Release_3717`** (2018-10-09 20:00)
@@ -997,6 +1016,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Geocaching® app: navigation) - November 13, 2018](https://forums.geocaching.com/GC/index.php?/topic/350501-release-notes-geocaching%C2%AE-app-navigation-november-13-2018/)
   * [Release Notes (Geocaching® app) - June 14, 2018](https://forums.geocaching.com/GC/index.php?/topic/348740-release-notes-geocaching%C2%AE-app-june-14-2018/)
   * [Release Notes (Geocaching® app) - May 10, 2018](https://forums.geocaching.com/GC/index.php?/topic/348364-release-notes-geocaching%C2%AE-app-may-10-2018/)
   * [Release Notes (Website and Geocaching® app: Maps styling) - May 3, 2018](https://forums.geocaching.com/GC/index.php?/topic/348289-release-notes-website-and-geocaching%C2%AE-app-maps-styling-may-3-2018/)
