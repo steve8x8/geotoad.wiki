@@ -3,6 +3,7 @@
 ## Table of Contents: ##
   * [Introduction](#introduction)
   * [Details](#details)
+    * [2019](#2019)
     * [2018](#2018)
     * [2017](#2017)
     * [2016](#2016)
@@ -32,6 +33,29 @@ See also [Release Notes in Geocaching Forums](https://forums.geocaching.com/GC/i
 _** sort order: latest first -- all times in UTC **_
 
 **List is incomplete as versions often get replaced/bugfixed very quickly!**
+
+### 2019 ###
+
+  * **`release-20190215.1.Release_3903`** (2019-02-15 20:00)
+    * _long description change breaks c:geo (#7291)_
+  * **`release-20190214.1.Release_3899`** (2019-02-14 19:00)
+  * **`release-20190212.2.Release_3892`** (2019-02-13 22:00)
+  * **`release-20190212.1.Release_3890`** (2019-02-13 21:00)
+  * **`release-20190212.2.Release_3892`** (2019-02-13 19:00)
+  * **`release-20190212.1.Release_3890`** (2019-02-12 23:00)
+  * **`release-20190211.2.Release_3888`** (2019-02-11 22:00)
+  * **`release-20190211.1.Release_3885`** (2019-02-11 21:00)
+  * **`release-20190208.2.Release_3883`** (2019-02-08 22:00)
+  * **`release-20190208.1.Release_3881`** (2019-02-08 20:00)
+  * **`release-20190207.5.Release_3878`** (2019-02-07 23:00)
+  * **`release-20190130.1.Release_3860`** (2019-01-30 22:00)
+  * **`release-20190118.1.Release_3854`** (2019-01-18 21:00)
+    * [Release Notes (Website: new Search/Map) - January 17, 2019](https://forums.geocaching.com/GC/index.php?/topic/351038-release-notes-website-new-searchmap-%EF%BB%BF-january-17-2019/)
+  * **`release-20190115.2.Release_3851`** (2019-01-16 01:00)
+    * [Release Notes (Website: Event start and end times) - January 15, 2019](https://forums.geocaching.com/GC/index.php?/topic/351014-release-notes-website-event-start-and-end-times-january-15-2019/)
+  * **`release-20190110.2.Release_3847`** (2019-01-10 21:00)
+  * **`release-20190108.1.Release_3841`** (2019-01-08 19:00)
+  * **`release-20190102.1.Release_3835`** (2019-01-02 23:00)
 
 ### 2018 ###
 
