@@ -36,6 +36,21 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2019 ###
 
+  * **`release-20190403.1.Release_3951`** (2019-04-03 17:00)
+  * **`release-20190402.1.Release_3949`** (2019-04-02 19:00)
+  * **`release-20190326.3.Release_3946`** (2019-03-31 18:00)
+  * **`release-20190320.1.Release_3938`** (2019-03-31 17:00 - ???)
+  * **`release-20190326.3.Release_3946`** (2019-03-26 23:00)
+  * **`release-20190325.1.Release_3941`** (2019-03-25 23:00)
+    * [Release Notes (Adventure Labs) - March 26, 2019](https://forums.geocaching.com/GC/index.php?/topic/351597-release-notes-adventure-labs-march-26-2019/)
+  * **`release-20190320.1.Release_3938`** (2019-03-20 22:00)
+  * **`release-20190319.1.Release_3936`** (2019-03-19 18:00)
+  * **`release-20190314.1.Release_3931`** (2019-03-14 22:00)
+    * _new encoding of cache type for PMO cache details page_
+  * **`release-20190306.1.Release_3926`** (2019-03-06 22:00)
+  * **`release-20190227.1.Release_3920`** (2019-02-27 21:00)
+  * **`release-20190225.2.Release_3917`** (2019-02-26 01:00)
+  * **`release-20190225.1.Release_3914`** (2019-02-25 19:00)
   * **`release-20190215.1.Release_3903`** (2019-02-15 20:00)
     * _long description change breaks c:geo (#7291)_
   * **`release-20190214.1.Release_3899`** (2019-02-14 19:00)

@@ -1,12 +1,31 @@
-version=3.28.4
+version=3.29.0
 
-# "Good-bye 2018 (2018.4)" release (Dec 27, 2018) #
+# "Spring 2019 (2019.0)" release (Apr 09, 2019) #
 
-## What's new in 3.28.4? ##
-  * Fix cache and trackable log counts (-M/-W options)
+## What's new in 3.29.0? ##
+  * Extend copyright into 2019
+  * New CA bundle from curl, 2019-01-21
+  * Wording of non-English warning
+  * Fx extraction of WID from GUID page, pattern adjusted
+  * Own caches, pending submission or review, also after edit (WID list required)
+  * Fix failure to extract cache type from PMO cache details page
+  * Fix insufficient handling of <big> HTML tags
+  * Miscellaneous changes and additions
 
 ## Download location: ##
-  * https://drive.google.com/open?id=1aTN7k4TaEhIBDSARn_3plJ2XJj9MCTBL
+  * https://drive.google.com/open?id=13EechroeryilOt2oM-liwEyz_MYfOjkI
+
+----
+
+
+# What's new in 3.28.4? #
+  * Issue 283, possible fix?: Use local TZ for date-only timestamps
+  * Issue 348: get country and state IDs from static list
+  * Issue 349: capitalize container size in GPX output
+  * Issue 350: changed login, token and cookies
+
+## Download location: ##
+  * https://goo.gl/h7KYFH
 
 ----
 
