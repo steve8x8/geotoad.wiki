@@ -1,6 +1,15 @@
-version=3.29.0
+version=3.29.1
 
-# "Spring 2019 (2019.0)" release (Apr 09, 2019) #
+# "Summer 2019 (2019.1)" release (Jun 30, 2019) #
+
+## What's new in 3.29.1? ##
+  * Issue 362: Switch from Google Geocode API to OSM Nominatim
+  * Miscellaneous changes and additions
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1Xs-pybAtJgkHdOr3cDkwXi6StEfH9ucQ
+
+----
 
 ## What's new in 3.29.0? ##
   * Extend copyright into 2019
@@ -13,59 +22,53 @@ version=3.29.0
   * Miscellaneous changes and additions
 
 ## Download location: ##
-  * https://drive.google.com/open?id=13EechroeryilOt2oM-liwEyz_MYfOjkI
+  * https://drive.google.com/drive/folders/13EechroeryilOt2oM-liwEyz_MYfOjkI
 
 ----
 
-
-# What's new in 3.28.4? #
-  * Issue 283, possible fix?: Use local TZ for date-only timestamps
-  * Issue 348: get country and state IDs from static list
-  * Issue 349: capitalize container size in GPX output
-  * Issue 350: changed login, token and cookies
+## What's new in 3.28.4? ##
+  * Fix cache and trackable log counts (-M/-W options)
 
 ## Download location: ##
-  * https://goo.gl/h7KYFH
+  * https://drive.google.com/open?id=1aTN7k4TaEhIBDSARn_3plJ2XJj9MCTBL
 
 ----
 
-
-# What's new in 3.28.3? #
-  * Issue 283, possible fix?: Use local TZ for date-only timestamps
-  * Issue 348: get country and state IDs from static list
-  * Issue 349: capitalize container size in GPX output
-  * Issue 350: changed login, token and cookies
-
+## What's new in 3.28.3? ##
+  * Issue 357: Warn if non-standard language or date format set
+  * Issue 360: Uncompress "gzip" encoded content
+  * Allow "gzip" compression for all HTTP traffic, store uncompressed
+  * Issue 361: (Critical) Use "UsernameOrEmail" parameter for login
+  * Review lifetimes of cached files
+  * Remove unused poll stub
 
 ## Download location: ##
   * https://drive.google.com/open?id=1NV6RKhouK-gkG5j4JM0g4xE5PylU6MoZ
 
 ----
 
-
-# What's new in 3.28.2? #
-  * Issue 344: Implementation of 'bookmark' query, first attempt
-  * Issue 345: Don't keep invalid preferences
+## What's new in 3.28.2? ##
+  * TLS 1.2 only
+  * Use signin page for login
+  * Windows build ideas (not working yet)
 
 ## Download location: ##
-  * https://goo.gl/rXjjTa
+  * https://drive.google.com/open?id=1gIwtg6tiZFFPBrNjUZaL8_p_HcZFE4O-
+
+----
+
+## What's new in 3.28.1? ##
+  * Exit codes (may re-run on rc >= 8)
+  * More (detailed) HTML error codes
+  * Minor stuff (typo fixes, cleanups, etc) here and there
+
+## Download location: ##
+  * https://goo.gl/1mycP6
 
 ----
 
 
-# What's new in 3.28.1? #
-  * Issue 283, possible fix?: Use local TZ for date-only timestamps
-  * Issue 348: get country and state IDs from static list
-  * Issue 349: capitalize container size in GPX output
-  * Issue 350: changed login, token and cookies
-
-## Download location: ##
-  * https://goo.gl/h7KYFH
-
-----
-
-
-# What's new in 3.28.0? #
+## What's new in 3.28.0? ##
   * Issue 352: Clickable links, again
   * Issue 355: Detect page count changes while running multi-page query
   * Issue 356: Waypoint table format changes in early 2018
@@ -194,8 +197,6 @@ version=3.29.0
   * https://goo.gl/aMYDcm
 
 ----
-
-Happy Easter everyone! Find the Easter Egg!
 
 # What's new in 3.25.3? #
   * nicknamed "Bunny hop"

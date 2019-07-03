@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.29.1",
+        "changes": "Switch from Google Geocode API to OSM Nominatim for location queries",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://drive.google.com/drive/folders/1Xs-pybAtJgkHdOr3cDkwXi6StEfH9ucQ",
+        "published": "2019-07-03T18:00:00+00:00"
+      },
+      {
         "version": "3.29.0",
         "changes": "Some quirks addressed, some features enhanced. See Wiki:CurrentVersion for more.",
         "scope": "major release",
