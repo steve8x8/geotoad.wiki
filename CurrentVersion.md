@@ -1,8 +1,21 @@
-version=3.29.1
+version=3.29.2
 
-# "Summer 2019 (2019.1)" release (Jun 30, 2019) #
+# "Fall 2019 (2019.2)" release (Oct 27, 2019) #
 
-## What's new in 3.29.1? ##
+## What's new in 3.29.2? ##
+  * Issue 364: Waypoint tables can contain multiple lines per entry
+  * Better parsing of logbook JSON
+  * Obfuscate more (all?) cookies
+  * New cache types (untested!)
+  * Create md5sums.txt ignoring nonexistence of Windows build
+  * This and that, here and there...
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1wf87ZV_id1s__KmdmEsZ5_AnV8j5-b04
+
+----
+
+## What's new in 3.29.1? "Summer 2019 (2019.1)" release (Jun 30, 2019) ##
   * Issue 362: Switch from Google Geocode API to OSM Nominatim
   * Miscellaneous changes and additions
 
