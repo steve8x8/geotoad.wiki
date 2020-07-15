@@ -1,21 +1,32 @@
-version=3.29.2
+version=3.30.0
 
-# "Fall 2019 (2019.2)" release (Oct 27, 2019) #
+# "Coronation - Summer 2020 (2020.0)" release (Jul 14, 2020) #
 
-## What's new in 3.29.2? ##
-  * Issue 364: Waypoint tables can contain multiple lines per entry
-  * Better parsing of logbook JSON
-  * Obfuscate more (all?) cookies
-  * New cache types (untested!)
-  * Create md5sums.txt ignoring nonexistence of Windows build
-  * This and that, here and there...
+## What's new in 3.30.0? ##
+  * Fix "Community Celebration Event" bug
+  * Sync CacheTypes from c:geo, keep old types
+  * Do not build for Windows
+  * Better handling of some fetch errors
+  * Extend copyright into 2020
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1ZK-2Etdoizl7l7hJdLQNG_5zzB7BMOh6
+
+----
+
+
+## What's new in 3.29.2? - "Fall 2019 (2019.2)" release (Oct 27, 2019) ##
+  * Issue 283, possible fix?: Use local TZ for date-only timestamps
+  * Issue 348: get country and state IDs from static list
+  * Issue 349: capitalize container size in GPX output
+  * Issue 350: changed login, token and cookies
 
 ## Download location: ##
   * https://drive.google.com/drive/folders/1wf87ZV_id1s__KmdmEsZ5_AnV8j5-b04
 
 ----
 
-## What's new in 3.29.1? "Summer 2019 (2019.1)" release (Jun 30, 2019) ##
+## What's new in 3.29.1? - "Summer 2019 (2019.1)" release (Jun 30, 2019) ##
   * Issue 362: Switch from Google Geocode API to OSM Nominatim
   * Miscellaneous changes and additions
 

@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.30.0",
+        "changes": "New cache types, minor enhancements. See Wiki:CurrentVersion for more.",
+        "scope": "major release",
+        "state": "mature",
+        "download": "https://drive.google.com/drive/folders/1ZK-2Etdoizl7l7hJdLQNG_5zzB7BMOh6",
+        "published": "2020-07-15T06:30:00+00:00"
+      },
+      {
         "version": "3.29.2",
         "changes": "Some quirks addressed, some features enhanced. See Wiki:CurrentVersion for more.",
         "scope": "minor release",
