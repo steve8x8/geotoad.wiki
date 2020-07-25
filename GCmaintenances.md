@@ -37,6 +37,9 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2020 ###
 
+  * **`release-20200720.1.Release_4812`** (2020-07-20 20:00)
+    * _Issue 365: Changed attribute description texts break GPX output_
+  * **`release-20200715.1.Release_4808`** (2020-07-15 21:00)
   * **`release-20200714.1.Release_4804`** (2020-07-14 18:00)
   * **`release-20200706.2.Release_4787`** (2020-07-06 21:00)
   * **`release-20200706.1.Release_4784`** (2020-07-06 18:00)

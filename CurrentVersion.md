@@ -1,8 +1,19 @@
-version=3.30.0
+version=3.30.1*
 
-# "Coronation - Summer 2020 (2020.0)" release (Jul 14, 2020) #
+# "First bugfix release - Summer 2020 (2020.1)" #
 
-## What's new in 3.30.0? ##
+## What's new in 3.30.1? ##
+  * Fix issue 365: Changes in attribute descriptions break GPX output
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1lV_qevG9-J3u8AWeuGRb3KK0R8Hi8uos
+
+----
+
+## What's new in 3.30.0? 
+  * nicknamed "Coronation - Summer 2020 (2020.0)" release (for obvious reasons)
+
+## Issues addressed: ##
   * Fix "Community Celebration Event" bug
   * Sync CacheTypes from c:geo, keep old types
   * Do not build for Windows
@@ -13,7 +24,6 @@ version=3.30.0
   * https://drive.google.com/drive/folders/1ZK-2Etdoizl7l7hJdLQNG_5zzB7BMOh6
 
 ----
-
 
 ## What's new in 3.29.2? - "Fall 2019 (2019.2)" release (Oct 27, 2019) ##
   * Issue 283, possible fix?: Use local TZ for date-only timestamps
@@ -91,7 +101,6 @@ version=3.30.0
 
 ----
 
-
 ## What's new in 3.28.0? ##
   * Issue 352: Clickable links, again
   * Issue 355: Detect page count changes while running multi-page query
@@ -103,7 +112,6 @@ version=3.30.0
   * https://goo.gl/LvX58t
 
 ----
-
 
 # What's new in 3.27.2? #
   * nicknamed "Santa Wishlist 2017"
@@ -119,7 +127,6 @@ version=3.30.0
 
 ----
 
-
 # What's new in 3.27.1? #
   * nicknamed "Geocaching vacation 2017"
   * Update country and state lists (as of Apr 25, 2017)
@@ -130,7 +137,6 @@ version=3.30.0
   * https://goo.gl/cKWyBP
 
 ----
-
 
 # What's new in 3.27.0? #
   * nicknamed "Bell book and token"
@@ -148,7 +154,6 @@ version=3.30.0
 
 ----
 
-
 # What's new in 3.26.2? #
   * nicknamed "..." (running out of nicknames for now)
   * last release for 2016
@@ -162,7 +167,6 @@ version=3.30.0
 
 ----
 
-
 # What's new in 3.26.1? #
   * nicknamed "Free Fall 2016"
   * maintenance release to fix a single issue
@@ -175,7 +179,6 @@ version=3.30.0
   * https://goo.gl/MgWCQf
 
 ----
-
 
 # What's new in 3.26.0? #
   * nicknamed "Fall 2016" - summer is gone :(((
@@ -359,7 +362,7 @@ version=3.30.0
 ## Download location: ##
   * https://drive.google.com/folderview?id=0B214JJmar6j-ZjNsUFp4M2tsMG8
 
----
+----
 
 # What's new in 3.22.3? #
   * nicknamed "Go CreaTe!"
@@ -372,7 +375,7 @@ version=3.30.0
 ## Download location: ##
   * https://drive.google.com/folderview?id=0B214JJmar6j-cGY3T1hYSFlidDQ
 
----
+----
 
 # What's new in 3.22.2? #
   * nicknamed "Happy 2015"
@@ -385,7 +388,7 @@ version=3.30.0
   * https://drive.google.com/folderview?id=0B214JJmar6j-TzRtdnRhdEhNYUE
   * no Debian/Ubuntu repository anymore
 
----
+----
 
 # What's new in 3.22.1? #
   * nicknamed "Mary X"
@@ -397,7 +400,7 @@ version=3.30.0
   * Manual page reformatted
   * Minor stuff
 
----
+----
 
 # What's new in 3.22.0? #
   * Nicknamed "Autumn Fall"
@@ -410,7 +413,7 @@ version=3.30.0
 
 ## Please upgrade! ##
 
----
+----
 
 # What's new in 3.21.2? #
   * nicknamed "September Blues" (yes, I got it)
@@ -419,7 +422,7 @@ version=3.30.0
   * Maintenance release to cure some ill side-effects of 20140826 site update
   * Minor additions and fixes
 
----
+----
 
 # What's new in 3.21.1? #
   * nicknamed "Happy Birthday"
@@ -436,7 +439,7 @@ version=3.30.0
   * Experimental: Inverse cache type filtering
   * Minor stuff
 
----
+----
 
 # What's new in 3.21.0? #
   * nicknamed "Summer '14"
@@ -449,7 +452,7 @@ version=3.30.0
   * Addition of Russian and Finnish
   * Minor additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.20.2? #
   * nicknamed "Spring ahead"
@@ -466,7 +469,7 @@ version=3.30.0
   * Emergency server is slow, and may be unaccessible due to DSL problems.
   * ~~Debian/Ubuntu users: see the updated DebianUbuntuRepository article.~~
 
----
+----
 
 # What's new in 3.20.1? #
   * nicknamed "Dame Myra" (to celebrate the birthday of pianist Myra Hess)
@@ -478,7 +481,7 @@ version=3.30.0
   * Issue 296: Add "wherigo" stub (extract cartridge CGUID). Plus script to fill gaps.
   * Minor additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.20.0? #
   * nicknamed "No fun" (Fun factors no longer supported)
@@ -492,7 +495,7 @@ version=3.30.0
   * 283 (GC statistics and GCStatistic, different weekday distribution)
   * Minor additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.19.2? #
   * nicknamed "Final fun" (last release to support fun factors)
@@ -506,7 +509,7 @@ version=3.30.0
   * EasyName generation now more UTF-8 aware
   * Minor additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.19.1? #
   * nicknamed "Santa 13" (Merry Christmas everyone!)
@@ -526,7 +529,7 @@ version=3.30.0
 ```
   * Numerous minor additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.19.0? #
   * nicknamed "Cookie monster" (it resolves the cookie issue)
@@ -540,7 +543,7 @@ version=3.30.0
   * Country/state searches more robust now
   * Some unavoidable additions, modifications, cleanups, and bug fixes
 
----
+----
 
 # What's new in 3.18.1? #
   * nicknamed "Noble and priceless" (Alfred Nobel's 180 birthday)
@@ -552,7 +555,7 @@ version=3.30.0
   * Issue 281: avoid colliding date representations
   * Lots of minor additions, modifications and bug fixes
 
----
+----
 
 # What's new in 3.18.0? #
   * nicknamed "Beyond the horizon" (and still no end)
@@ -570,7 +573,7 @@ version=3.30.0
 ## IMPORTANT ##
   * There will be no more devel releases (for a while at least)!
 
----
+----
 
 # What's new in 3.17.11? #
   * nicknamed "Speeding up" (fix issues towards 3.18.0)
@@ -586,7 +589,7 @@ version=3.30.0
   * Issue 275: support for own templates
   * Issue 277: issue with new GC design (cache page, search results) partially fixed
 
----
+----
 
 # What's new in 3.16.9? #
   * nicknamed "Good-bye Ruby 1.8 Tuesday" as support will be dropped
@@ -604,7 +607,7 @@ version=3.30.0
 # 3.16.8 was revoked because of a nasty bug that somehow passed QA #
   * Apologies for that
 
----
+----
 
 # What's new in 3.16.7? #
   * nicknamed "M'aidez!" (clearly an emergency bugfix release)
@@ -618,7 +621,7 @@ version=3.30.0
   * Deliberately reduced amount of debugging information
   * Some minor fixes
 
----
+----
 
 # What's new in 3.16.6? #
   * nicknamed "Tree Blossom Festival" (just look out of the window!)
@@ -630,7 +633,7 @@ version=3.30.0
   * Issue 265: convert smileys in log entries back to BB [...] code
   * Some minor fixes
 
----
+----
 
 # What's new in 3.16.5? #
   * nicknamed "Women's Day" (get some flowers for her!)
@@ -640,7 +643,7 @@ version=3.30.0
   * Issue 261: Some debugging added to narrow down the problem
   * Some minor fixes (encoding, cookies, login, Portuguese)
 
----
+----
 
 # What's new in 3.16.4? #
   * nicknamed "Seven Squared" (do the math)
@@ -652,7 +655,7 @@ version=3.30.0
   * Language support for Latvia and Italia
   * Some minor fixes
 
----
+----
 
 # What's new in 3.16.3? #
   * nicknamed "World's End" (as it might be the last release ever)
@@ -663,7 +666,7 @@ version=3.30.0
   * Issue 258: better handling for caches without logs (error 500)
   * Issue 259: parse logs with old and new GS icons
 
----
+----
 
 # What's new in 3.16.2? #
   * nicknamed "E=m*c^2" referring to Einstein's paper in 1905
@@ -679,7 +682,7 @@ version=3.30.0
   * Remote fetches now progressively delayed, starting with 1 second
   * Some minor other stuff
 
----
+----
 
 # What's new in 3.16.1? #
   * nicknamed "Jean-Jacques" because it was released on Rousseau's 300th birthday
@@ -691,7 +694,7 @@ version=3.30.0
   * Issue 249: Replace "medium" back with "regular"
   * Minor other stuff
 
----
+----
 
 # What's new in 3.16.0? #
   * Version 3.16.0 ("Towel Day") was derived from development version 3.15.5.
@@ -712,7 +715,7 @@ enough to form the basis for a new stable series.
   * Issue 239: Ampersands not properly escaped in rare situations
   * Minor other stuff
 
----
+----
 
 # Get it: #
   * _GeoToad will tell you that a new version is available._
