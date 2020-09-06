@@ -37,13 +37,32 @@ _** sort order: latest first -- all times in UTC **_
 
 ### 2020 ###
 
+  * **`release-20200902.1.Release_4881`** (2020-09-02 20:00)
+  * **`release-20200831.2.Release_4873`** (2020-09-02 18:00)
+  * **`release-20200902.1.Release_4881`** (2020-09-02 17:00)
+  * **`release-20200901.2.Release_4878`** (2020-09-01 16:00)
+  * **`release-20200901.1.Release_4875`** (2020-09-01 15:00)
+  * **`release-20200831.2.Release_4873`** (2020-08-31 22:00)
+    * [Release Notes (New Attributes) - August 31, 2020](https://forums.geocaching.com/GC/index.php?/topic/358304-release-notes-new-attributes-august-31-2020/)
+    * [Release Notes (Website: Attribute search filters) - August 31, 2020](https://forums.geocaching.com/GC/index.php?/topic/358303-release-notes-website-attribute-search-filters-august-31-2020/)
+  * **`release-20200826.2.Release_4863`** (2020-08-26 15:00)
+  * **`release-20200825.2.Release_4859`** (2020-08-26 00:00)
+  * **`release-20200825.1.Release_4856`** (2020-08-25 22:00)
+  * **`release-20200820.1.Release_4843`** (2020-08-20 15:00)
+  * **`release-20200813.1.Release_4836`** (2020-08-14 02:00)
+  * **`release-20200812.1.Release_4832`** (2020-08-12 23:00)
+  * **`release-20200806.2.Release_4830`** (2020-08-06 19:00)
+  * **`release-20200805.1.Release_4827`** (2020-08-05 23:00)
+  * **`release-20200730.1.Release_4822`** (2020-07-30 17:00)
+    * [Release Notes (Website: Bulk add GC codes to Lists) - July 29, 2020](https://forums.geocaching.com/GC/index.php?/topic/357654-release-notes-website-bulk-add-gc-codes-to-lists-july-29-2020/)
+  * **`release-20200727.1.Release_4816`** (2020-07-27 18:00)
   * **`release-20200720.1.Release_4812`** (2020-07-20 20:00)
     * _Issue 365: Changed attribute description texts break GPX output_
   * **`release-20200715.1.Release_4808`** (2020-07-15 21:00)
   * **`release-20200714.1.Release_4804`** (2020-07-14 18:00)
   * **`release-20200706.2.Release_4787`** (2020-07-06 21:00)
   * **`release-20200706.1.Release_4784`** (2020-07-06 18:00)
-    *[Release Notes (Website: New cache owner dashboard) - July 6, 2020](https://forums.geocaching.com/GC/index.php?/topic/357286-release-notes-website-new-cache-owner-dashboard-july-6-2020/)
+    * [Release Notes (Website: New cache owner dashboard) - July 6, 2020](https://forums.geocaching.com/GC/index.php?/topic/357286-release-notes-website-new-cache-owner-dashboard-july-6-2020/)
   * **`release-20200630.1.Release_4774`** (2020-06-30 18:00)
   * **`release-20200626.3.Release_4771`** (2020-06-26 23:00)
   * **`release-20200626.2.Release_4769`** (2020-06-26 19:00)
@@ -1255,6 +1274,7 @@ _** sort order: latest first -- all times in UTC **_
 
 ### App Release Notes ###
 
+  * [Release Notes (Geocaching® app: attribute filters) - August 31, 2020](https://forums.geocaching.com/GC/index.php?/topic/358302-release-notes-geocaching%C2%AE-app-attribute-filters-august-31-2020/)
   * [Release Notes (Geocaching® app: iPad optimization) - February 6, 2020](https://forums.geocaching.com/GC/index.php?/topic/355138-release-notes-geocaching%C2%AE-app-ipad-optimization-february-6-2020/)
   * [Release Notes (Geocaching® app: navigation) - November 13, 2018](https://forums.geocaching.com/GC/index.php?/topic/350501-release-notes-geocaching%C2%AE-app-navigation-november-13-2018/)
   * [Release Notes (Geocaching® app) - June 14, 2018](https://forums.geocaching.com/GC/index.php?/topic/348740-release-notes-geocaching%C2%AE-app-june-14-2018/)
