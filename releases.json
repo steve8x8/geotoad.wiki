@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.30.2",
+        "changes": "New attributes. See Wiki:CurrentVersion for more.",
+        "scope": "minor release",
+        "state": "mature",
+        "download": "https://drive.google.com/drive/folders/1YeMRReWzmpwwZoHL9OwLmlgLj3CwicJO",
+        "published": "2020-09-20T18:00:00+00:00"
+      },
+      {
         "version": "3.30.1",
         "changes": "Fix for attribute description changes",
         "scope": "minor release",

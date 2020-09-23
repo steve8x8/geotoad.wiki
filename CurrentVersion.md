@@ -1,6 +1,15 @@
-version=3.30.1*
+version=3.30.2
 
-# "First bugfix release - Summer 2020 (2020.1)" #
+# "Second bugfix - Summer 2020 (2020.2)" release (Sep 20, 2020) #
+
+## What's new in 3.30.2? ##
+  * Issue 365: Changes in attribute descriptions break GPX output
+  * New attributes: bonus cache, power trail, challenge cache, solution checker
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1YeMRReWzmpwwZoHL9OwLmlgLj3CwicJO
+
+----
 
 ## What's new in 3.30.1? ##
   * Fix issue 365: Changes in attribute descriptions break GPX output
@@ -10,10 +19,7 @@ version=3.30.1*
 
 ----
 
-## What's new in 3.30.0? 
-  * nicknamed "Coronation - Summer 2020 (2020.0)" release (for obvious reasons)
-
-## Issues addressed: ##
+## What's new in 3.30.0? - "Coronation - Summer 2020 (2020.0)" release ##
   * Fix "Community Celebration Event" bug
   * Sync CacheTypes from c:geo, keep old types
   * Do not build for Windows
