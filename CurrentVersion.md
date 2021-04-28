@@ -1,8 +1,17 @@
-version=3.30.2
+version=3.31.0
 
-# "Second bugfix - Summer 2020 (2020.2)" release (Sep 20, 2020) #
+## WHat's new? ##
 
-## What's new in 3.30.2? ##
+  * Fixed extraction of found-count number (after April 2021 GC changes)
+  * Copyright renewed
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/14nKVyNFZTuCbNfKPpcInTxu2VJhBkaz_
+
+----
+
+## What's new in 3.30.2? - "Second bugfix - Summer 2020 (2020.2)" release (Sep 20, 2020) ##
+
   * Issue 365: Changes in attribute descriptions break GPX output
   * New attributes: bonus cache, power trail, challenge cache, solution checker
 
