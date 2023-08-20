@@ -1,9 +1,28 @@
-version=3.31.0
+version=3.33.3
 
-## WHat's new? ##
+## What's new? ##
+
+  * New version 3.33.3, "GeoToad post-Covid retoaded"
+  * Copyright extended to 2023
+  * Detection of bad pages: check for HTML and patterns
+  * Issue 366/367: Ruby 3 support
+  * Issue 368: Server may deliver "empty" query pages randomly
+  * Issue 369: Nominatim API
+  * New country and state lists & search logic
+  * all* = *+ searches
+  * Code style: number formatting, blocks, white space etc.
+  * TUI brush-up (more to come)
+  * -B option is now default
+  * Code readability improved #:)#
+
+## Download location: ##
+  * https://drive.google.com/drive/folders/1s_4AaJX1WnKzs2aAXPCpQwW6-sagmeEj
+
+----
+
+## What's new in 3.31.0? ##
 
   * Fixed extraction of found-count number (after April 2021 GC changes)
-  * Copyright renewed
 
 ## Download location: ##
   * https://drive.google.com/drive/folders/14nKVyNFZTuCbNfKPpcInTxu2VJhBkaz_

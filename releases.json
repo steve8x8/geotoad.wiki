@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.33.3",
+        "changes": "First post-CoViD release. Several fixes and improvements. See Wiki:CurrentVersion for more.",
+        "scope": "major release",
+        "state": "mature",
+        "download": "https://drive.google.com/drive/folders/1s_4AaJX1WnKzs2aAXPCpQwW6-sagmeEj",
+        "published": "2023-08-20T15:00:00+00:00"
+      },
+      {
         "version": "3.31.0",
         "changes": "First 2021 release. Find count number is correct again. See Wiki:CurrentVersion for more.",
         "scope": "major release",
