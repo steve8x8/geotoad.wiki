@@ -1,4 +1,4 @@
-# GeoToad - Version 3.33.3 #
+# GeoToad - Version 3.34.0 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
@@ -8,22 +8,18 @@
 
 ## GeoToad now lives on GitHub. ##
   * `git clone https://github.com/steve8x8/geotoad`
-  * There will be no new Google Drive downloads but the old ones will stay functional as long as possible.
+  * There may be no new Google Drive downloads but the old ones will stay functional as long as possible.
   * [All versions](https://goo.gl/rZrZKB)
   * Use https://github.com/steve8x8/geotoad/releases/
 
 ## Important News ##
+  * Starting with 3.34.0, the TUI has its items renumbered!
   * Vitor Galvao has added [HomeBrew support](https://github.com/vitorgalvao/homebrew-geotoad)
   * For now, there is no Windows installer anymore (install Ruby >= 2.1, and use the tarball instead).
   * Ruby < 2.0 is considered obsolete and will cause warnings or even errors.
   * TLSv1 is no longer accepted, TLSv1_2 is required.
   * It is required (for Windows users at least) to install a root certificate chain for HTTPS to work properly (see manual page).
   * Watch the [CurrentVersion wiki page](CurrentVersion) for news about releases!
-
-### Work in Progress ###
-  * Work in Progress will be infrequently uploaded [here](http://geotoad.faehrwiese.selfhost.me/work-in-progress/).
-  * The __`patches`__ contain only the distributable part of my own patches.
-  * There may be __`pmopatches`__ some day (when I have found out how to not offend GC and PM-owners).
 
 ---
 

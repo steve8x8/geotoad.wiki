@@ -8,6 +8,14 @@
    "image": "https://github.com/steve8x8/geotoad/raw/master/data/bufos.png",
    "releases": [
       {
+        "version": "3.34.0",
+        "changes": "First release in 2024. Several fixes and improvements. See Wiki:CurrentVersion for more.",
+        "scope": "major release",
+        "state": "mature",
+        "download": "https://drive.google.com/drive/folders/1xTrYanjPPpO7yDDJkaBAOmSQN2N1pzYk",
+        "published": "2024-01-03T19:00:00+00:00"
+      },
+      {
         "version": "3.33.3",
         "changes": "First post-CoViD release. Several fixes and improvements. See Wiki:CurrentVersion for more.",
         "scope": "major release",
