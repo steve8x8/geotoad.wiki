@@ -1,4 +1,4 @@
-# GeoToad - Version 3.34.0 #
+# GeoToad - Version 3.34.1 #
 
 ## Table of Contents: ##
   * [GeoToad now lives on GitHub.](#geotoad-now-lives-on-github)
@@ -10,7 +10,8 @@
   * `git clone https://github.com/steve8x8/geotoad`
   * There may be no new Google Drive downloads but the old ones will stay functional as long as possible.
   * [All versions](https://goo.gl/rZrZKB)
-  * Use https://github.com/steve8x8/geotoad/releases/
+  * Uploading 3.34.1 to GDrive may take a bit longer this time, so please: ...
+  * Use https://github.com/steve8x8/geotoad.git
 
 ## Important News ##
   * Starting with 3.34.0, the TUI has its items renumbered!
